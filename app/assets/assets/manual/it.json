@@ -1,0 +1,1719 @@
+{
+ "chapters": [
+  {
+   "id": "primeros-pasos",
+   "title": "Primi passi",
+   "summary": "Creare l'account e il primo spazio, e muoversi nell'app.",
+   "sections": [
+    {
+     "id": "cuenta",
+     "title": "Creare l'account",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Puoi creare l'account con la tua email e una password, oppure accedere con il tuo account Google."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Apri Nidaly e scegli «Crea account».",
+        "Scrivi nome, email e password. Mentre scrivi, un elenco ti segna cosa manca: 10 caratteri o più, una minuscola, una maiuscola, un numero e un simbolo.",
+        "Indica la tua età: 18 anni o più, oppure da 14 a 17.",
+        "Segui il benvenuto: lingua, cosa puoi fare, privacy e stile dell'app. Puoi saltarlo e rivederlo in Impostazioni."
+       ]
+      },
+      {
+       "type": "warn",
+       "text": "I minori di 14 anni non creano l'account da soli: li aggiunge un adulto della famiglia, che dà il consenso come genitore o tutore."
+      },
+      {
+       "type": "tip",
+       "text": "Se dimentichi la password, tocca «Hai dimenticato la password?» nella schermata di accesso. Riceverai un codice via email per sceglierne una nuova."
+      }
+     ]
+    },
+    {
+     "id": "espacio",
+     "title": "Il tuo primo spazio",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Uno spazio è il gruppo con cui condividi: la tua famiglia, il tuo partner, la casa che dividi… Dopo aver creato l'account, Nidaly ti propone di creare il primo."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Scegli il tipo: familiare o individuale.",
+        "Dagli un nome (per esempio «Casa»).",
+        "Fatto: ne sei l'amministratore e puoi invitare gli altri da Il mio spazio."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Se qualcuno ti ha invitato, tocca «Ho un codice di invito» e scrivi il codice ricevuto via email."
+      }
+     ]
+    },
+    {
+     "id": "moverse",
+     "title": "Muoversi nell'app",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Sul telefono, la barra in basso ha Home, Il mio frigo e Calendario, il pulsante dell'assistente ✨ al centro e «Altro» alla fine, dove c'è tutto il resto. Puoi scegliere i suoi tre pulsanti in Impostazioni › Aspetto."
+      },
+      {
+       "type": "p",
+       "text": "Sul computer, la barra raggruppa le sezioni in blocchi (Organizzazione, Spesa e frigo, Chat e assistente, Finanze, Tempo libero e salute, e Sistema) e ha una ricerca che trova sezioni, attività, note, eventi, viaggi e prodotti. Puoi fissare nella barra le sezioni che usi di più."
+      },
+      {
+       "type": "p",
+       "text": "La chat e Il mio spazio sono anche in alto nella Home, con un numero quando c'è qualcosa di nuovo."
+      },
+      {
+       "type": "tip",
+       "text": "In ogni sezione, il pulsante «?» in alto apre il suo capitolo di questo aiuto."
+      }
+     ]
+    },
+    {
+     "id": "deshacer",
+     "title": "Annullare e ripetere",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dopo aver creato, modificato o eliminato qualcosa compare un breve avviso con «Annulla». Dopo aver annullato, puoi «Ripeti»."
+      },
+      {
+       "type": "list",
+       "items": [
+        "Sul computer: i pulsanti ↶ ↷ nella barra, oppure Ctrl+Z per annullare e Ctrl+Y per ripetere (Cmd su Mac).",
+        "Sul telefono: pulsanti mobili in basso a sinistra finché c'è qualcosa da annullare."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Vengono ricordate le ultime 20 modifiche fatte su quel dispositivo da quando hai aperto l'app."
+      },
+      {
+       "type": "warn",
+       "text": "Non si possono annullare i messaggi della chat già inviati, ciò che si conferma scrivendo una parola (eliminare l'account, azzerare le finanze), i file caricati né ciò che l'app fa da sola."
+      }
+     ]
+    },
+    {
+     "id": "estimaciones",
+     "title": "Dati approssimativi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Alcune funzioni calcolano cifre per te: calorie, consumo dell'auto, suggerimenti di budget, distanze di un viaggio, scadenze lette da una foto… Sono sempre indicate come approssimative."
+      },
+      {
+       "type": "warn",
+       "text": "Nidaly non dà consigli medici, nutrizionali, veterinari né finanziari. In caso di dubbi, rivolgiti a un professionista."
+      }
+     ]
+    },
+    {
+     "id": "contactar",
+     "title": "Scrivere al team",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Se hai un dubbio, qualcosa non funziona o ti viene un'idea, vai in Aiuto › «Scrivi al team», scegli l'argomento e raccontacelo."
+      },
+      {
+       "type": "p",
+       "text": "Ricevi subito un'email con il numero della richiesta. Quando il team di Nidaly risponde, la risposta arriva a quell'indirizzo e la vedi anche in Aiuto › «Le mie richieste», dove puoi rispondere."
+      },
+      {
+       "type": "privacy",
+       "text": "Per chiedere una copia dei tuoi dati, correggerli o cancellarli, scegli l'argomento «Privacy e i miei dati». Le richieste si cancellano da sole un anno dopo l'ultimo messaggio."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inicio",
+   "title": "Home",
+   "summary": "La tua giornata a colpo d'occhio e accessi rapidi a tutto.",
+   "sections": [
+    {
+     "id": "que-ves",
+     "title": "Cosa vedi nella Home",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In alto c'è un saluto con il tuo nome e la data. Sotto, la scheda «La tua giornata» riunisce gli eventi e le attività di oggi."
+      },
+      {
+       "type": "p",
+       "text": "Le altre schede riassumono ogni sezione: prossimi eventi, attività di oggi, lista della spesa, cosa scade presto, progetti, prossimo viaggio, allenamento di oggi e spese del mese. Tocca una scheda per aprire la sua sezione."
+      },
+      {
+       "type": "p",
+       "text": "Durante un viaggio, la sua scheda mostra il giorno in cui sei («Giorno 3 di 7») e la prima cosa prevista per oggi."
+      }
+     ]
+    },
+    {
+     "id": "accesos",
+     "title": "Accessi rapidi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "I pulsanti «Attività» e «Nota» ne creano una nuova senza lasciare la Home, e «Spesa» apre la lista. In alto ci sono la chat e Il mio spazio; la tua foto apre Il mio profilo."
+      }
+     ]
+    },
+    {
+     "id": "personalizar",
+     "title": "Personalizzare la Home",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tocca il pulsante «Personalizza la home» in alto (l'icona delle schede).",
+        "Trascina le schede per cambiare l'ordine.",
+        "Nascondi quelle che non usi con il loro interruttore.",
+        "Per tornare all'inizio, tocca «Ripristina»."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L'ordine viene salvato su quel dispositivo."
+      }
+     ]
+    },
+    {
+     "id": "excursion",
+     "title": "Il tour",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La prima volta che arrivi alla Home, Nidaly ti offre un breve tour che illumina le parti principali. Puoi rifiutarlo, saltarlo quando vuoi o ripeterlo in Impostazioni › «Fai il tour»."
+      }
+     ]
+    }
+   ],
+   "section": "/inicio"
+  },
+  {
+   "id": "tareas",
+   "title": "Attività",
+   "summary": "Cose da fare, da soli o in famiglia, con scadenza, priorità e routine.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Creare un'attività",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tocca «Nuova attività».",
+        "Scrivi il titolo e, se vuoi, dei dettagli.",
+        "Scegli scadenza, priorità e responsabile.",
+        "Decidi chi la vede: «Solo io» o «Tutto lo spazio».",
+        "Salva."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Le attività sono raggruppate in scadute, oggi, prossime, senza data e fatte. Tocca il cerchio per segnarla come fatta."
+      },
+      {
+       "type": "privacy",
+       "text": "Per impostazione predefinita le attività sono condivise con lo spazio. Se è qualcosa di personale, scegli «Solo io»."
+      }
+     ]
+    },
+    {
+     "id": "rutinas",
+     "title": "Routine che si ripetono",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un'attività può ripetersi ogni giorno, ogni settimana o ogni mese. Quando la segni non resta fatta: passa alla data successiva e l'app ti dice «Prossima volta: …»."
+      },
+      {
+       "type": "tip",
+       "text": "Se si ripete ogni mese il giorno 31, nei mesi più corti passa all'ultimo giorno."
+      }
+     ]
+    },
+    {
+     "id": "aviso",
+     "title": "Avviso a un'ora precisa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con l'opzione «Avviso», il giorno della scadenza suona un avviso all'ora che scegli. Suona a chi ha l'attività assegnata o, se non c'è nessuno, a chi l'ha creata."
+      }
+     ]
+    },
+    {
+     "id": "proyecto-presupuesto",
+     "title": "Progetto e budget",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nell'editor dell'attività puoi inserirla in un progetto e darle un budget approssimativo in euro. Vedi il capitolo Progetti."
+      }
+     ]
+    }
+   ],
+   "section": "/tareas"
+  },
+  {
+   "id": "proyectos",
+   "title": "Progetti",
+   "summary": "Raggruppa attività e note e segui l'avanzamento di ogni progetto.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Creare un progetto",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tocca «Nuovo progetto».",
+        "Scrivi il nome, i dettagli e, se vuoi, una data obiettivo e un budget.",
+        "Scegli «Tutto lo spazio» o «Solo io»."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Appena creato si apre, così puoi aggiungere attività."
+      }
+     ]
+    },
+    {
+     "id": "tareas",
+     "title": "Attività del progetto",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dentro il progetto, scrivi un'attività e premi Invio per aggiungerla. Puoi anche scegliere il progetto dall'editor di qualsiasi attività."
+      }
+     ]
+    },
+    {
+     "id": "avance",
+     "title": "Avanzamento",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L'avanzamento può essere «Dalle attività» (attività fatte sul totale, automatico) o «Manuale», con una barra a passi del 5 %. Un progetto finito conta sempre come 100 %."
+      }
+     ]
+    },
+    {
+     "id": "presupuesto",
+     "title": "Budget",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ogni progetto e ogni attività possono avere un budget. Nel progetto vedi quanto è previsto nelle sue attività e quanto resta o quanto sfori."
+      }
+     ]
+    },
+    {
+     "id": "notas",
+     "title": "Note del progetto",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con «Nuova nota» salvi note dentro il progetto. Restano private per impostazione predefinita, come tutte le note."
+      }
+     ]
+    },
+    {
+     "id": "borrar",
+     "title": "Eliminare un progetto",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Quando lo elimini, scegli se le sue attività restano sciolte o vengono eliminate anche loro."
+      }
+     ]
+    }
+   ],
+   "section": "/proyectos"
+  },
+  {
+   "id": "calendario",
+   "title": "Calendario",
+   "summary": "Eventi personali e familiari, ripetizioni e avvisi.",
+   "sections": [
+    {
+     "id": "vista",
+     "title": "Vedere il calendario",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In alto c'è il mese e sotto l'agenda del giorno scelto. I punti segnano i giorni con qualcosa. Nel calendario compaiono anche i viaggi, il menù della settimana di Cucina e gli appuntamenti di Animali."
+      }
+     ]
+    },
+    {
+     "id": "crear",
+     "title": "Creare un evento",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tocca «Nuovo evento», oppure tocca due volte o fai doppio clic su un giorno.",
+        "Scrivi il titolo e scegli se dura tutto il giorno o ha un'ora di inizio e fine.",
+        "Aggiungi luogo e dettagli se vuoi.",
+        "Scegli «Familiare» o «Personale»."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "«Personale» lo vedi solo tu; «Familiare» lo vede tutto lo spazio. In uno spazio familiare, gli eventi nascono familiari."
+      }
+     ]
+    },
+    {
+     "id": "repetir",
+     "title": "Eventi che si ripetono",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un evento può ripetersi ogni giorno, settimana, mese o anno. Modificare o eliminare un evento ripetuto vale per tutta la serie; l'app te lo avvisa prima."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Avvisi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Scegli un «Avviso» all'ora dell'evento, oppure 5, 15 o 30 minuti, 1 ora o 1 giorno prima. Gli eventi familiari avvisano tutto lo spazio; quelli personali, solo te."
+      }
+     ]
+    }
+   ],
+   "section": "/calendario"
+  },
+  {
+   "id": "recordatorios",
+   "title": "Promemoria",
+   "summary": "Promemoria per te, per una persona precisa o per tutti.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Creare un promemoria",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tocca «Nuovo promemoria».",
+        "Scrivi il titolo e, se vuoi, dei dettagli.",
+        "Scegli giorno, ora e se si ripete (ogni giorno, settimana, mese o anno).",
+        "In uno spazio con più persone, scegli per chi è."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Sono ordinati in passati, oggi, prossimi e fatti."
+      }
+     ]
+    },
+    {
+     "id": "para-quien",
+     "title": "Per chi",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "«Solo io»: privato (è la scelta predefinita).",
+        "«Tutti»: lo vedono e lo ricevono tutti nello spazio.",
+        "«Una persona»: lo vedete tu e lei; l'avviso suona a lei, che può segnarlo come fatto ma non modificarlo."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "acciones",
+     "title": "Fatto e rimandare",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Segna un promemoria come fatto (se si ripete, passa alla volta successiva) o rimandalo di 1 ora o a domani."
+      }
+     ]
+    },
+    {
+     "id": "como-suenan",
+     "title": "Come suonano gli avvisi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Gli avvisi li programma ogni dispositivo, quindi suonano anche senza internet. Su telefono e computer suonano ad app chiusa; sul web, solo con la scheda aperta. Scegli quali avvisi vuoi in Impostazioni › Notifiche, dove puoi anche provarne uno."
+      }
+     ]
+    }
+   ],
+   "section": "/recordatorios"
+  },
+  {
+   "id": "notas",
+   "title": "Note",
+   "summary": "Note private o condivise, fissate in alto e con ricerca.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Creare una nota",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tocca «Nuova nota», scrivi il titolo e il testo, e salva. Puoi fissarla in alto per averla sempre a portata di mano."
+      },
+      {
+       "type": "privacy",
+       "text": "Le note sono private per impostazione predefinita. Solo chi crea una nota decide se condividerla con lo spazio."
+      }
+     ]
+    },
+    {
+     "id": "leer",
+     "title": "Leggere e modificare",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Aprendo una nota la leggi (puoi selezionare il testo). Per cambiarla, tocca «Modifica». Da lì puoi anche eliminarla."
+      }
+     ]
+    },
+    {
+     "id": "buscar",
+     "title": "Cercare",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La ricerca in alto trova le note per titolo o per testo."
+      }
+     ]
+    }
+   ],
+   "section": "/notas"
+  },
+  {
+   "id": "archivos",
+   "title": "File",
+   "summary": "Conserva documenti, foto e altri file, in cartelle.",
+   "sections": [
+    {
+     "id": "subir",
+     "title": "Caricare un file",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tocca il pulsante di caricamento.",
+        "Scegli il file (sul telefono puoi anche scattare una foto o scansionare un documento).",
+        "Se vuoi, spostalo in una cartella."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Si può caricare quasi tutto fino a 20 MB: foto, PDF, Word, Excel, testi, zip, audio o brevi video. I programmi (.exe, .apk, .bat…) non sono accettati, per sicurezza. Foto e PDF si vedono nell'app; il resto si scarica."
+      },
+      {
+       "type": "privacy",
+       "text": "Ogni file è privato di chi lo carica e puoi condividerlo con lo spazio."
+      }
+     ]
+    },
+    {
+     "id": "carpetas",
+     "title": "Cartelle",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Crea cartelle di un solo livello, ordina per data o nome e usa la ricerca. Eliminando una cartella, i suoi file restano senza cartella."
+      }
+     ]
+    },
+    {
+     "id": "espacio-usado",
+     "title": "Spazio usato",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L'app mostra quanto occupa lo spazio, con il dettaglio: File, foto della chat, La mia auto, ricette, studio e animali."
+      }
+     ]
+    },
+    {
+     "id": "viajes",
+     "title": "File dei viaggi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "I biglietti delle prenotazioni e le foto del diario di un viaggio si salvano da soli in una cartella con il nome del viaggio."
+      }
+     ]
+    }
+   ],
+   "section": "/archivos"
+  },
+  {
+   "id": "estudios",
+   "title": "Studio",
+   "summary": "Materie, orario, esami, voti, appunti, flashcard e timer.",
+   "sections": [
+    {
+     "id": "asignaturas",
+     "title": "Materie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Crea ogni materia con insegnante, aula, colore e voto obiettivo. Vedrai la media di ciascuna."
+      },
+      {
+       "type": "privacy",
+       "text": "Tutto è privato per impostazione predefinita. Se condividi una materia con la famiglia, vedono orario, esami e voti, ma non possono modificarli. Appunti, flashcard e tempo di studio sono sempre privati."
+      }
+     ]
+    },
+    {
+     "id": "horario",
+     "title": "Orario",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Aggiungi le lezioni per giorno della settimana con ora di inizio, fine e aula. Il giorno di oggi è evidenziato."
+      }
+     ]
+    },
+    {
+     "id": "examenes",
+     "title": "Esami e consegne",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Segna data, ora e programma. Ognuno può avere due avvisi, da 15 minuti a 3 giorni prima. Vedrai il conto alla rovescia («Tra 3 giorni»)."
+      }
+     ]
+    },
+    {
+     "id": "notas",
+     "title": "Voti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Segna ogni voto con «Su» (10 per impostazione predefinita), periodo e data. L'app calcola la media su 10 e quanto ti serve la prossima volta per raggiungere l'obiettivo."
+      }
+     ]
+    },
+    {
+     "id": "apuntes",
+     "title": "Appunti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Scrivi appunti con elenchi e caselle, e aggiungi foto della lavagna o del libro (caricare e vedere foto richiede connessione). Si aprono in lettura; per cambiarli, «Modifica»."
+      }
+     ]
+    },
+    {
+     "id": "tarjetas",
+     "title": "Flashcard",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Crea flashcard con domanda e risposta. Nel ripasso, se la sai sale di scatola (si ripassa dopo 1, 2, 4, 8 o 16 giorni); se no, torna alla prima. «Ricordami di ripassare» ti avvisa nei giorni con flashcard da ripassare."
+      }
+     ]
+    },
+    {
+     "id": "estudiar",
+     "title": "Timer di studio",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Scegli blocchi di 15, 25, 45 o 50 minuti con pause di 5, 10 o 15. Continua a contare anche se cambi schermata e salva il tempo della settimana per materia. «Ricordami di studiare» crea un promemoria giornaliero."
+      }
+     ]
+    }
+   ],
+   "section": "/estudios"
+  },
+  {
+   "id": "compra",
+   "title": "Lista della spesa",
+   "summary": "Liste condivise, catalogo, supermercati e lista dei desideri.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Aggiungere prodotti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Scrivi il prodotto e premi Invio. Se inizi con un numero, è la quantità: «2 latte» ne aggiunge due. L'app riconosce il prodotto nel catalogo e gli assegna reparto ed emoji; se non lo conosce, ti chiede il reparto."
+      },
+      {
+       "type": "p",
+       "text": "Quando compri, spunta il prodotto. «Togli i prodotti comprati» pulisce la lista."
+      },
+      {
+       "type": "tip",
+       "text": "Puoi avere più liste per spazio; sono condivise con tutti per impostazione predefinita."
+      }
+     ]
+    },
+    {
+     "id": "catalogo",
+     "title": "Catalogo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Il pulsante «Catalogo» ha circa 370 prodotti divisi in reparti. Toccane uno per aggiungerlo e di nuovo per toglierlo. In «I miei prodotti» ci sono quelli che crei tu; con «Modifica» cambi nome, emoji o reparto."
+      }
+     ]
+    },
+    {
+     "id": "secciones",
+     "title": "Reparti visibili",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Sopra la lista, scegli quali reparti vedere. La scelta viene ricordata su ogni dispositivo."
+      }
+     ]
+    },
+    {
+     "id": "supermercados",
+     "title": "Supermercati",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ogni prodotto può avere un supermercato. In alto scegli «Tutti» o uno preciso: vedi i suoi prodotti e quelli senza supermercato. L'app ricorda il supermercato abituale di ogni prodotto e puoi aggiungere supermercati propri dello spazio."
+      }
+     ]
+    },
+    {
+     "id": "deseos",
+     "title": "Lista dei desideri",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nella scheda «Desideri» annoti cose che ti piacerebbe avere: nome, link, prezzo approssimativo e nota. Puoi condividere ogni desiderio con lo spazio e gli altri possono segnare «Lo regalo io»."
+      },
+      {
+       "type": "privacy",
+       "text": "Chi esprime il desiderio non vede chi glielo regalerà, per non rovinare la sorpresa."
+      }
+     ]
+    }
+   ],
+   "section": "/compra"
+  },
+  {
+   "id": "nevera",
+   "title": "Il mio frigo smart",
+   "summary": "Cosa c'è in casa, dov'è e quando scade.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Annotare prodotti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Annota ogni prodotto con quantità, unità, scadenza e dove si trova: frigo, congelatore, dispensa o altrove. La lista è ordinata per scadenza con colori: scaduto, oggi, domani o tra qualche giorno."
+      },
+      {
+       "type": "privacy",
+       "text": "Il mio frigo è condiviso con tutto lo spazio."
+      }
+     ]
+    },
+    {
+     "id": "escanear",
+     "title": "Scansionare codici a barre",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Sul telefono, tocca scansiona e inquadra il codice. L'app cerca il prodotto tra quelli già salvati nello spazio e in Open Food Facts, e compila il nome (e la scadenza se il codice la contiene)."
+      },
+      {
+       "type": "p",
+       "text": "Con «Leggi la data da una foto» (app installata) l'app legge la data di scadenza sulla confezione e ti fa scegliere tra quelle trovate."
+      },
+      {
+       "type": "warn",
+       "text": "Le date lette sono approssimative: controlla sempre l'etichetta."
+      }
+     ]
+    },
+    {
+     "id": "ticket",
+     "title": "Leggere uno scontrino",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nell'app installata, «Leggi uno scontrino» legge lo scontrino con il telefono stesso, senza caricare la foto. In «Controlla lo scontrino» segni cosa entra nel frigo, cambi nomi e posti e, se vuoi, registri il totale come spesa in Finanze."
+      }
+     ]
+    },
+    {
+     "id": "gastar",
+     "title": "Consumare e ricomprare",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Usane uno» toglie un'unità; quando finisce, ti propone di aggiungerlo alla spesa. «Aggiungi alla spesa» lo manda alla lista."
+      }
+     ]
+    },
+    {
+     "id": "escaneados",
+     "title": "Prodotti scansionati",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dal pulsante in alto vedi i prodotti salvati con marca, confezione e calorie. Con «Più informazioni» vedi ingredienti, allergeni e nutrienti di Open Food Facts."
+      },
+      {
+       "type": "warn",
+       "text": "I dati di Open Food Facts possono contenere errori e non sono consigli medici né nutrizionali. Guarda sempre l'etichetta, soprattutto in caso di allergie."
+      }
+     ]
+    }
+   ],
+   "section": "/stock"
+  },
+  {
+   "id": "cocina",
+   "title": "Cucina",
+   "summary": "Ricette, menù della settimana e cosa manca per cucinare.",
+   "sections": [
+    {
+     "id": "recetas",
+     "title": "Ricette",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Ricette» ci sono le tue e quelle di Nidaly. Cerca per nome o ingrediente. Una ricetta di Nidaly si può copiare in «Le mie ricette» per modificarla."
+      },
+      {
+       "type": "p",
+       "text": "Per crearne una, aggiungi nome, foto, porzioni, ingredienti e passaggi."
+      },
+      {
+       "type": "privacy",
+       "text": "Le tue ricette sono condivise con lo spazio per impostazione predefinita, come un ricettario di famiglia; ognuna si può rendere privata."
+      }
+     ]
+    },
+    {
+     "id": "menu",
+     "title": "Menù della settimana",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Da lunedì a domenica, scegli colazione, pranzo, merenda e cena con una ricetta o testo libero. Il menù compare anche nel calendario."
+      }
+     ]
+    },
+    {
+     "id": "faltan",
+     "title": "Cosa manca alla spesa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Aggiungi ciò che manca alla spesa» confronta gli ingredienti con Il mio frigo e aggiunge solo ciò che manca, senza ripetere ciò che è già nella lista. Puoi controllare prima."
+      }
+     ]
+    },
+    {
+     "id": "cocinar",
+     "title": "Modalità cucina",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Mostra un passaggio alla volta a caratteri grandi, con lo schermo sempre acceso e i timer. Alla fine, «L'ho cucinata» ti propone cosa togliere da Il mio frigo e cambia solo ciò che lasci spuntato."
+      }
+     ]
+    }
+   ],
+   "section": "/cocina"
+  },
+  {
+   "id": "mercado",
+   "title": "Mercatino",
+   "summary": "Bacheca di annunci dell'usato tra privati.",
+   "sections": [
+    {
+     "id": "que-es",
+     "title": "Cos'è il mercatino",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "È una bacheca di annunci: ognuno pubblica le sue cose e chi è interessato gli scrive. Nidaly non vende, non incassa, non controlla i prodotti e non partecipa alla compravendita."
+      },
+      {
+       "type": "warn",
+       "text": "Controlla il prodotto di persona prima di pagare, non pagare in anticipo né online e non dare mai password né dati bancari."
+      }
+     ]
+    },
+    {
+     "id": "publicar",
+     "title": "Pubblicare un annuncio",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Accetta le regole la prima volta.",
+        "Tocca pubblica e scegli la categoria.",
+        "Aggiungi fino a 8 foto, titolo, descrizione e prezzo (o gratis o trattabile).",
+        "Pubblica. Se il testo sembra dubbio, aspetta la revisione del team di moderazione."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Non si possono inserire telefoni, email né link. Gli altri vedono solo il tuo nome, il comune e da quando usi Nidaly."
+      }
+     ]
+    },
+    {
+     "id": "buscar",
+     "title": "Cercare e scrivere",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Cerca» filtri per categoria; salva in «Preferiti» ciò che ti piace. Scrivi a chi vende dall'annuncio: le conversazioni sono in «Messaggi», separate dalla chat di famiglia."
+      }
+     ]
+    },
+    {
+     "id": "mis-anuncios",
+     "title": "I miei annunci",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un annuncio dura 60 giorni. Puoi rinnovarlo, prenotarlo, segnarlo come venduto, modificarlo o eliminarlo."
+      }
+     ]
+    },
+    {
+     "id": "seguridad",
+     "title": "Segnalare e bloccare",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Se qualcosa non va, usa «Segnala» sull'annuncio o nella conversazione e blocca chi vuoi. Chi modera non può leggere i tuoi messaggi."
+      }
+     ]
+    }
+   ],
+   "section": "/mercado"
+  },
+  {
+   "id": "economia",
+   "title": "Finanze",
+   "summary": "Conti, movimenti, budget, spese fisse e salvadanai.",
+   "sections": [
+    {
+     "id": "cuentas",
+     "title": "Conti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Conti» crea ogni conto con il suo saldo iniziale. Puoi condividerlo con persone precise dello spazio con «Vedere» o «Aggiungere»."
+      },
+      {
+       "type": "privacy",
+       "text": "Le finanze sono private per impostazione predefinita. Non scrivere mai numeri di conto o di carta: Nidaly non ne ha bisogno e non ha campi per loro."
+      }
+     ]
+    },
+    {
+     "id": "movimientos",
+     "title": "Movimenti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Registra spese ed entrate con importo, categoria, data e conto. «Movimenti» mostra il mese con entrate, spese e differenza; «Riepilogo», la spesa per categoria e gli ultimi 6 mesi."
+      }
+     ]
+    },
+    {
+     "id": "presupuestos",
+     "title": "Budget e suggerimenti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Imposta un limite mensile per categoria: vedrai un avviso colorato all'80 % e quando lo superi. La scheda «Suggerimenti» propone budget in base a quanto spendi, e il questionario «Il mio piano di budget» ti aiuta a far quadrare entrate, spese fisse e risparmi."
+      },
+      {
+       "type": "warn",
+       "text": "I suggerimenti sono approssimativi e non sono consulenza finanziaria."
+      }
+     ]
+    },
+    {
+     "id": "fijos",
+     "title": "Spese fisse",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Registra spese o entrate che si ripetono (settimanali, mensili o annuali). Si registrano da sole quando tocca e possono avvisarti il giorno stesso o qualche giorno prima."
+      }
+     ]
+    },
+    {
+     "id": "importar",
+     "title": "Importare dalla banca",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con il pulsante di importazione puoi leggere un file CSV o Excel (.xlsx) scaricato dalla tua banca. Il file si legge sul tuo dispositivo e non viene caricato. L'app non ripete ciò che è già importato e ti avvisa dei possibili duplicati."
+      },
+      {
+       "type": "p",
+       "text": "Se una spesa annotata a mano non corrisponde a quanto addebitato dalla banca, l'app ti fa scegliere: usare l'importo della banca, tenere il tuo o dire che sono spese diverse."
+      }
+     ]
+    },
+    {
+     "id": "banco",
+     "title": "Collegamento con la banca",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Se il tuo conto lo permette, puoi collegare la banca tramite un servizio autorizzato per importare i movimenti senza scriverli. È di sola lettura, il permesso dura fino a 180 giorni e puoi revocarlo quando vuoi. In Impostazioni finanze scegli ogni quanto importarli."
+      },
+      {
+       "type": "privacy",
+       "text": "Nidaly non salva mai le password della banca né i numeri di conto. I minori non possono collegare banche."
+      }
+     ]
+    },
+    {
+     "id": "huchas",
+     "title": "Salvadanai",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un salvadanaio è un conto con un obiettivo e, se vuoi, una data. Vedrai quanto hai risparmiato, quanto manca e quanto mettere da parte ogni mese. «Aggiungi denaro» registra un'entrata; Nidaly non sposta denaro reale."
+      }
+     ]
+    },
+    {
+     "id": "reiniciar",
+     "title": "Azzerare le finanze",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In Impostazioni finanze, «Azzera le finanze» elimina ciò che scegli tra i tuoi dati. Prima ti propone di scaricare i tuoi dati e devi scrivere AZZERA."
+      }
+     ]
+    }
+   ],
+   "section": "/economia"
+  },
+  {
+   "id": "viajes",
+   "title": "Viaggi",
+   "summary": "Itinerario, posti, mappa, prenotazioni, diario, spese e bagaglio.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Creare un viaggio",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tocca «Nuovo viaggio».",
+        "Scrivi nome, destinazione e date (o lascialo senza date).",
+        "Aggiungi un budget se vuoi.",
+        "Scegli con chi condividerlo: ogni persona può «Vedere» o «Modificare»."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Un viaggio lo vedono solo chi lo crea e le persone che aggiunge."
+      }
+     ]
+    },
+    {
+     "id": "itinerario",
+     "title": "Itinerario giorno per giorno",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ogni giorno ha i suoi piani: visita, trasporto, alloggio, pasto o altro, con ora, luogo e note. Puoi spostarli di giorno e cambiarne l'ordine. L'itinerario si consulta senza connessione."
+      }
+     ]
+    },
+    {
+     "id": "sitios-mapa",
+     "title": "Posti da vedere e mappa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Annota idee senza giorno in «Posti da vedere» e spostale su un giorno quando vuoi. Per mettere un punto, tocca la mappa, usa la tua posizione o incolla un link di Google Maps. La mappa del giorno unisce i posti in ordine, con distanze approssimative in linea d'aria; «Ordina per vicinanza» propone un ordine più breve."
+      },
+      {
+       "type": "privacy",
+       "text": "La mappa non si carica finché non la chiedi: prima ti avvisa che OpenStreetMap riceve la zona e l'indirizzo internet del dispositivo."
+      }
+     ]
+    },
+    {
+     "id": "reservas-diario",
+     "title": "Prenotazioni e diario",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Conserva voli, hotel, treni o biglietti con codice, date e biglietti allegati. Una prenotazione può essere «solo io». Nel «Diario di viaggio» scrivete insieme quello che succede ogni giorno, con foto."
+      }
+     ]
+    },
+    {
+     "id": "gastos",
+     "title": "Spese del viaggio",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Aggiungi spesa» crea un movimento di Finanze collegato al viaggio, e la barra del budget mostra quanto è stato speso."
+      },
+      {
+       "type": "p",
+       "text": "Nei viaggi condivisi, «Spese da dividere» tiene conto di chi ha pagato cosa e propone il minor numero di pagamenti per essere pari. «Segna come pagato» lo registra soltanto: Nidaly non sposta denaro."
+      }
+     ]
+    },
+    {
+     "id": "equipaje-chat",
+     "title": "Bagaglio e chat",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Il bagaglio ha una lista comune e una solo tua, con modelli per iniziare. In un viaggio condiviso, «Chat del viaggio» apre un gruppo con tutti i partecipanti."
+      }
+     ]
+    }
+   ],
+   "section": "/viajes"
+  },
+  {
+   "id": "coche",
+   "title": "La mia auto",
+   "summary": "Manutenzione, rifornimenti, parcheggio e documenti dell'auto.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Aggiungere un'auto",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Crea la scheda con nome, targa, chilometri, tipo di carrozzeria e colore (o una tua foto). In alto vedrai a colpo d'occhio la prossima scadenza."
+      },
+      {
+       "type": "privacy",
+       "text": "L'auto è condivisa con lo spazio per impostazione predefinita e si può rendere privata."
+      }
+     ]
+    },
+    {
+     "id": "mantenimiento",
+     "title": "Manutenzione e avvisi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Annota revisione, assicurazione, bollo, tagliando, olio o pneumatici per data o per chilometri. Una barra mostra quanto manca e ti avvisa 30 giorni prima, 7 giorni prima e il giorno stesso. «Fatto» lo salva nello storico e passa alla volta successiva."
+      }
+     ]
+    },
+    {
+     "id": "repostajes",
+     "title": "Rifornimenti e spese",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Annota rifornimenti o ricariche con litri o kWh e prezzo. L'app calcola il consumo medio (approssimativo) e la spesa di questo mese e di quest'anno. Ogni spesa si può anche registrare in Finanze."
+      }
+     ]
+    },
+    {
+     "id": "aparcar",
+     "title": "Dove ho parcheggiato?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tocca «Parcheggiato qui» e annota la via, il piano o il posto, oppure una foto. «Usa la mia posizione attuale» salva il punto esatto; la posizione viene chiesta solo quando lo tocchi. «Non è più qui» lo toglie."
+      }
+     ]
+    },
+    {
+     "id": "papeles",
+     "title": "Documenti dell'auto",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Conserva libretto, scheda tecnica, assicurazione o revisione con foto, scansione o PDF e la loro scadenza."
+      },
+      {
+       "type": "warn",
+       "text": "Per circolare valgono sempre i documenti ufficiali."
+      }
+     ]
+    }
+   ],
+   "section": "/coche"
+  },
+  {
+   "id": "mascotas",
+   "title": "Animali",
+   "summary": "Schede, orario del giorno, appuntamenti, peso e documenti di ogni animale.",
+   "sections": [
+    {
+     "id": "ficha",
+     "title": "Scheda dell'animale",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Crea la scheda con foto, specie, razza, nascita, microchip, allergie e veterinario (con pulsante per chiamare)."
+      },
+      {
+       "type": "privacy",
+       "text": "Gli animali sono condivisi con lo spazio per impostazione predefinita e si possono rendere privati."
+      }
+     ]
+    },
+    {
+     "id": "hoy",
+     "title": "Orario di oggi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Annota pasti, passeggiate e medicine alla loro ora. Chiunque in famiglia tocca «Fatto» e tutti vedono chi l'ha fatto e a che ora."
+      }
+     ]
+    },
+    {
+     "id": "citas",
+     "title": "Appuntamenti e vaccini",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Annota veterinario, vaccini, sverminazione, medicine o toelettatura, con data e ripetizione. «Fatto» lo salva nello storico (con il costo, che puoi registrare in Finanze) e passa alla volta successiva. Gli appuntamenti compaiono anche nel calendario."
+      }
+     ]
+    },
+    {
+     "id": "peso",
+     "title": "Peso, storico e documenti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Annota il peso per vedere il grafico, consulta lo storico con la spesa dell'anno e conserva il libretto sanitario o l'assicurazione."
+      },
+      {
+       "type": "warn",
+       "text": "Nidaly non dà consigli veterinari."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Avvisi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con la campanella di ogni animale decidi se avvisa te. Per impostazione predefinita avvisa solo chi l'ha aggiunto."
+      }
+     ]
+    }
+   ],
+   "section": "/mascotas"
+  },
+  {
+   "id": "deporte",
+   "title": "Sport e alimentazione",
+   "summary": "Allenamenti, pasti, peso, serie, sfide e percorsi.",
+   "sections": [
+    {
+     "id": "consentimiento",
+     "title": "Prima di iniziare",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La prima volta l'app spiega cosa salva e ti chiede il permesso, perché sono dati sulla salute."
+      },
+      {
+       "type": "privacy",
+       "text": "Li vedi solo tu; nemmeno l'amministratore. Puoi revocare il permesso e cancellare tutti i tuoi dati sulla salute quando vuoi."
+      }
+     ]
+    },
+    {
+     "id": "entrenos",
+     "title": "Allenamenti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Registra gli allenamenti fatti (tipo, giorno, minuti, intensità e note) o pianifica i prossimi e segnali come fatti. L'app propone le calorie bruciate con una formula generale; puoi scrivere quelle del tuo orologio."
+      }
+     ]
+    },
+    {
+     "id": "comidas-peso",
+     "title": "Pasti e peso",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Registra cosa mangi a colazione, pranzo, spuntino e cena, con le calorie a mano o con lo scanner del telefono. In «Peso» vedi l'ultimo, la variazione in 30 giorni e il grafico."
+      },
+      {
+       "type": "warn",
+       "text": "Le calorie sono approssimative e non sono dati medici né consigli nutrizionali. Per dubbi sulla salute, rivolgiti a un professionista."
+      }
+     ]
+    },
+    {
+     "id": "resumen",
+     "title": "Riepilogo, serie e record",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Il riepilogo mostra la settimana rispetto ai tuoi obiettivi, le serie di giorni e settimane di allenamento e i tuoi record personali. Quando ne superi uno, compare «Nuovo record!»."
+      }
+     ]
+    },
+    {
+     "id": "rutas",
+     "title": "Registrare un percorso",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Allenamenti», «Registra percorso» misura tempo, distanza e ritmo con il GPS e sul telefono continua a schermo spento. Alla fine si salva come allenamento. Il percorso lo vedi solo tu."
+      }
+     ]
+    },
+    {
+     "id": "retos",
+     "title": "Sfide",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Crea una sfida con persone del tuo spazio o amici (per esempio 5 allenamenti in una settimana). Ognuno accetta prima di entrare e gli altri vedono solo l'avanzamento della sfida, mai i tuoi allenamenti, calorie o peso."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Figli",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Per il ruolo Figlio/a, il contatore di calorie e il registro del peso sono spenti per impostazione predefinita e l'amministratore può attivarli. Gli obiettivi di peso e di calorie non esistono per i minori."
+      }
+     ]
+    }
+   ],
+   "section": "/deporte"
+  },
+  {
+   "id": "chat",
+   "title": "Chat",
+   "summary": "Conversazioni dello spazio, gruppi, amici e foto.",
+   "sections": [
+    {
+     "id": "conversaciones",
+     "title": "Conversazioni",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Il gruppo generale dello spazio è sempre in alto. Con «Nuova conversazione» apri una chat privata con qualcuno dello spazio o un gruppo con un nome. I messaggi si possono scrivere senza connessione e partono quando torna."
+      },
+      {
+       "type": "privacy",
+       "text": "Solo chi partecipa alla conversazione legge i messaggi. L'amministratore non può leggerli."
+      }
+     ]
+    },
+    {
+     "id": "mensajes",
+     "title": "Messaggi e foto",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Sul computer, Invio invia e Maiusc+Invio va a capo. Puoi copiare un messaggio o «Elimina per tutti». Le foto vengono ridotte prima dell'invio e si tolgono i dati nascosti (luogo e modello del telefono); inviarle richiede connessione."
+      }
+     ]
+    },
+    {
+     "id": "grupos",
+     "title": "Gruppi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Puoi vedere i membri, aggiungere persone, rinominare, silenziare o uscire. Dal gruppo generale non si esce: si silenzia."
+      }
+     ]
+    },
+    {
+     "id": "amigos",
+     "title": "Amici",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L'icona delle persone in alto apre «Amici». Condividi il tuo codice con qualcuno fuori dallo spazio; quando accetta la richiesta, potrete scrivervi. Puoi togliere o bloccare un amico. Le amicizie dei figli le approva prima un amministratore, che non legge i loro messaggi."
+      }
+     ]
+    }
+   ],
+   "section": "/chat"
+  },
+  {
+   "id": "asistente",
+   "title": "Assistente IA",
+   "summary": "Fai domande o chiedi modifiche scrivendo; confermi sempre tu.",
+   "sections": [
+    {
+     "id": "que-es",
+     "title": "Cos'è",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L'assistente è un'intelligenza artificiale (Claude, di Anthropic). Può consultare attività, spesa, frigo, note, calendario, finanze, viaggi e altro, e proporti modifiche. Può sbagliare."
+      },
+      {
+       "type": "privacy",
+       "text": "Vede solo ciò che puoi vedere tu. Non vede le chat né i tuoi dati sulla salute. Prima del primo messaggio ti spiega cosa viene inviato all'IA."
+      }
+     ]
+    },
+    {
+     "id": "usar",
+     "title": "Come usarlo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Scrivi ciò che ti serve, per esempio «Aggiungi latte e pane alla spesa» o «Che cosa ho domani?». Ogni modifica proposta compare in una scheda con «Conferma» o «Non farlo»; niente cambia senza il tuo permesso. Ciò che viene creato si può annullare come sempre."
+      }
+     ]
+    },
+    {
+     "id": "limites",
+     "title": "Limiti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La conversazione non viene salvata: si cancella quando esci. C'è un numero di messaggi al giorno per persona. L'assistente non invita né rimuove mai persone e non cambia ruoli o permessi. Per i figli è disattivato."
+      },
+      {
+       "type": "warn",
+       "text": "Le risposte sono approssimative e non sono consigli medici, legali né finanziari."
+      }
+     ]
+    }
+   ],
+   "section": "/asistente"
+  },
+  {
+   "id": "mi-espacio",
+   "title": "Il mio spazio",
+   "summary": "Con chi condividi, inviti, ruoli e permessi.",
+   "sections": [
+    {
+     "id": "espacios",
+     "title": "I tuoi spazi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Puoi avere più spazi separati (Famiglia, Coppia, Amici, Casa condivisa, Lavoro o Altro), ognuno con le sue persone, le sue liste e i suoi permessi. Cambiali con un tocco."
+      }
+     ]
+    },
+    {
+     "id": "invitar",
+     "title": "Invitare qualcuno",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nessuno inserisce un'altra persona in uno spazio a mano. Ci sono due modi per invitare:"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Via email: scrivi la sua email e scegli il ruolo. Riceverà un codice che scade dopo 7 giorni.",
+        "Con QR: crea un QR monouso (15 minuti per impostazione predefinita). La persona lo scansiona da Nidaly, o scrive il codice sotto, e tu accetti o rifiuti la sua richiesta."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Per entrare, l'altra persona va in Il mio spazio › «Unisciti con un codice o QR»."
+      }
+     ]
+    },
+    {
+     "id": "roles",
+     "title": "Ruoli",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Amministratore: gestisce lo spazio, gli inviti e i permessi.",
+        "Adulto/a: usa tutto secondo i permessi.",
+        "Figlio/a: minori; alcune cose sono spente per impostazione predefinita.",
+        "Ospite: accesso limitato; non vede mai le finanze."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "L'amministratore può passare il suo ruolo a un altro adulto con «Rendi amministratore»."
+      }
+     ]
+    },
+    {
+     "id": "permisos",
+     "title": "Permessi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L'amministratore decide, per ogni ruolo, quali sezioni si vedono e in quali si può creare o modificare, e può cambiarlo solo per una persona. «Torna ai permessi del suo ruolo» lo annulla. Ciò che non si vede sparisce dai menu e nemmeno il server lo consegna."
+      },
+      {
+       "type": "privacy",
+       "text": "Ogni adulto decide se l'amministratore può vedere i suoi contenuti privati. L'amministratore non vede mai i contenuti privati dei minori né legge le chat."
+      }
+     ]
+    },
+    {
+     "id": "salir",
+     "title": "Uscire o spostarsi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Chi non amministra può uscire da uno spazio. L'amministratore può proporre a qualcuno di spostarsi in un altro spazio che amministra, e quella persona accetta nel suo Nidaly."
+      }
+     ]
+    }
+   ],
+   "section": "/mi-espacio"
+  },
+  {
+   "id": "dispositivos",
+   "title": "Dispositivi",
+   "summary": "Dove hai fatto l'accesso e come chiudere le sessioni.",
+   "sections": [
+    {
+     "id": "lista",
+     "title": "I tuoi dispositivi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Vedi i dispositivi in cui hai fatto l'accesso, qual è quello attuale e l'ultima connessione. Puoi dare loro un nome."
+      }
+     ]
+    },
+    {
+     "id": "cerrar",
+     "title": "Uscire da un altro dispositivo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tocca «Esci» su uno o «Disconnetti gli altri dispositivi». Il dispositivo disconnesso se ne accorge in meno di 10 minuti, chiude la sessione e cancella i suoi dati locali."
+      },
+      {
+       "type": "tip",
+       "text": "Se perdi il telefono, disconnettilo da qui e cambia la password."
+      }
+     ]
+    }
+   ],
+   "section": "/dispositivos"
+  },
+  {
+   "id": "ajustes",
+   "title": "Impostazioni",
+   "summary": "Profilo, aspetto, lingua, notifiche, sicurezza, sincronizzazione e account.",
+   "sections": [
+    {
+     "id": "perfil",
+     "title": "Il mio profilo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Cambia la tua foto e il tuo nome. Puoi anche dare soprannomi alle persone del tuo spazio («Mia zia»): li vedi solo tu."
+      }
+     ]
+    },
+    {
+     "id": "apariencia",
+     "title": "Aspetto e lingua",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Scegli lo stile (Aurora, Bento chiaro o Grafite neon), modalità chiara, scura o quella del sistema, e i pulsanti della barra in basso del telefono. In «Lingua» scegli tra 7 lingue o quella del dispositivo. Si salva nel tuo profilo."
+      }
+     ]
+    },
+    {
+     "id": "notificaciones",
+     "title": "Notifiche",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Attiva gli avvisi su questo dispositivo, scegli quali tipi vuoi (promemoria, attività, eventi, studio, auto, animali…) e provane uno."
+      }
+     ]
+    },
+    {
+     "id": "seguridad",
+     "title": "Sicurezza",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Cambiare la password.",
+        "Verifica in due passaggi: con un'app di codici (come Google Authenticator). Attivandola ricevi 8 codici di recupero; conservali bene, si vedono una sola volta.",
+        "Blocco dell'app con impronta, volto o Windows Hello, su ogni dispositivo (non sul web)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sincronizacion",
+     "title": "Sincronizzazione e conflitti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Qui vedi se è tutto aggiornato o ci sono modifiche in sospeso. «Sincronizza ora» le invia subito. Se il server rifiuta una modifica, «Vedi le modifiche non accettate» ti dice perché e ti permette di riprovare o scartarla."
+      },
+      {
+       "type": "p",
+       "text": "Se due persone cambiano la stessa cosa nello stesso momento, compare un conflitto: scegli la mia versione, l'altra o entrambe."
+      }
+     ]
+    },
+    {
+     "id": "cuenta",
+     "title": "Il tuo account",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto."
+      }
+     ]
+    },
+    {
+     "id": "mas",
+     "title": "Privacy, note legali e benvenuto",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Privacy e permessi» mostra cosa puoi fare in ogni sezione e lo storico delle attività. «Note legali e termini» riunisce gli avvisi dell'app (riassunto provvisorio). Puoi anche rivedere il benvenuto o fare il tour."
+      }
+     ]
+    }
+   ],
+   "section": "/ajustes"
+  },
+  {
+   "id": "privacidad",
+   "title": "Privacy e i tuoi dati",
+   "summary": "Chi vede cosa, storico, i tuoi diritti e dove si salvano i dati.",
+   "sections": [
+    {
+     "id": "por-defecto",
+     "title": "Cosa è privato per impostazione predefinita",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Privato: note, finanze, salute (sport e alimentazione), appunti ed eventi personali del calendario.",
+        "Condiviso con lo spazio: attività, spesa, Il mio frigo, ricette, auto, animali ed eventi familiari del calendario."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Quasi tutto si può cambiare elemento per elemento."
+      }
+     ]
+    },
+    {
+     "id": "historial",
+     "title": "Storico delle attività",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Registra chi ha fatto cosa e quando, senza il contenuto; per le cose private, nemmeno quale elemento fosse. L'amministratore vede quello dello spazio e ognuno il proprio. Si cancella dopo 3 mesi."
+      }
+     ]
+    },
+    {
+     "id": "derechos",
+     "title": "I tuoi diritti",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Puoi scaricare i tuoi dati in qualsiasi momento ed eliminare l'account da Impostazioni › Il tuo account. I dati sono conservati nell'Unione europea."
+      },
+      {
+       "type": "warn",
+       "text": "I testi legali sono in preparazione e li rivedrà un avvocato prima del lancio."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Minori",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "I minori di 14 anni hanno bisogno del consenso del genitore o tutore. L'amministratore non vede i contenuti privati dei minori."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sin-conexion",
+   "title": "Senza connessione",
+   "summary": "Cosa funziona senza internet e come avviene la sincronizzazione.",
+   "sections": [
+    {
+     "id": "que-funciona",
+     "title": "Cosa funziona senza internet",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Quasi tutto: puoi creare, modificare ed eliminare in tutte le sezioni, e l'itinerario dei viaggi si consulta senza connessione. Richiedono internet la scansione, posizione e mappe, l'IA, foto e file, il mercatino e ciò che è in tempo reale."
+      }
+     ]
+    },
+    {
+     "id": "al-volver",
+     "title": "Quando torna la connessione",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Le modifiche si salvano sul tuo dispositivo e si inviano da sole quando torna internet: all'accesso, ogni minuto e subito dopo ogni modifica. In Impostazioni › Sincronizzazione vedi quante ne restano."
+      }
+     ]
+    },
+    {
+     "id": "conflictos",
+     "title": "Se due persone cambiano la stessa cosa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Se cambiate campi diversi, si uniscono senza chiedere. Nelle cose minori (come spuntare un prodotto comprato) vince la modifica più recente. Se cambiate lo stesso dato importante, compare un avviso per scegliere: la mia versione, l'altra o entrambe."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

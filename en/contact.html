@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Nidaly</title>
+<meta name="description" content="Write to the Nidaly team: questions, problems, ideas or anything about your data.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F2FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D17" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="es" href="https://nidaly-app.github.io/es/contact.html">
+<link rel="alternate" hreflang="en" href="https://nidaly-app.github.io/en/contact.html">
+<link rel="alternate" hreflang="fr" href="https://nidaly-app.github.io/fr/contact.html">
+<link rel="alternate" hreflang="it" href="https://nidaly-app.github.io/it/contact.html">
+<link rel="alternate" hreflang="zh" href="https://nidaly-app.github.io/zh/contact.html">
+<link rel="alternate" hreflang="pl" href="https://nidaly-app.github.io/pl/contact.html">
+<link rel="alternate" hreflang="ru" href="https://nidaly-app.github.io/ru/contact.html">
+<link rel="alternate" hreflang="x-default" href="https://nidaly-app.github.io/">
+<link rel="preload" href="../fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<div class="banner" role="note">Nidaly is in development and isn&#x27;t open to the public yet.</div>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="index.html" aria-label="Nidaly, go to home page">
+      <img src="../icon.svg" alt="" width="36" height="36"><span>Nidaly</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul id="nav-list">
+        <li><a href="index.html#dentro" data-nav="index">Features</a></li>
+        <li><a href="download.html" data-nav="download">Download</a></li>
+        <li><a href="news.html" data-nav="news">News</a></li>
+        <li><a href="contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="top-actions">
+      <details class="langs">
+        <summary aria-label="Language"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span>EN</span></summary>
+        <ul><li><a href="../es/contact.html" lang="es" hreflang="es">Español</a></li><li><a href="../en/contact.html" lang="en" hreflang="en" aria-current="true">English</a></li><li><a href="../fr/contact.html" lang="fr" hreflang="fr">Français</a></li><li><a href="../it/contact.html" lang="it" hreflang="it">Italiano</a></li><li><a href="../zh/contact.html" lang="zh" hreflang="zh">中文</a></li><li><a href="../pl/contact.html" lang="pl" hreflang="pl">Polski</a></li><li><a href="../ru/contact.html" lang="ru" hreflang="ru">Русский</a></li></ul>
+      </details>
+      <a class="btn btn-small" href="../app/">Sign in</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <h1>Talk to the Nidaly team</h1>
+    <p class="lead narrow">Questions, problems, ideas or anything about your data. We&#x27;ll reply by email.</p>
+  </div>
+</section>
+
+<section class="wrap contact">
+  <div class="contact-main">
+    <form class="form" id="contact-form" novalidate>
+      <div class="field">
+        <label for="f-name">Name</label>
+        <input id="f-name" name="name" autocomplete="name" maxlength="80" required>
+        <p class="err" id="e-name"></p>
+      </div>
+      <div class="field">
+        <label for="f-email">Email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" maxlength="160" required>
+        <p class="err" id="e-email"></p>
+      </div>
+      <div class="field">
+        <label for="f-topic">Topic</label>
+        <select id="f-topic" name="topic"><option value="question">A question</option><option value="problem">Something isn&#x27;t working</option><option value="idea">An idea</option><option value="privacy">Privacy and my data</option><option value="other">Something else</option></select>
+      </div>
+      <div class="field">
+        <label for="f-message">Message</label>
+        <textarea id="f-message" name="message" rows="7" maxlength="4000" required aria-describedby="h-message"></textarea>
+        <p class="help" id="h-message">If something isn&#x27;t working, tell us which device you use and what you were doing.</p>
+        <p class="err" id="e-message"></p>
+      </div>
+      <div class="trap" aria-hidden="true">
+        <label for="f-website">Website</label>
+        <input id="f-website" name="website" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="field check">
+        <input id="f-consent" name="consent" type="checkbox" required>
+        <label for="f-consent">I agree that Nidaly may use this data only to reply to me. <a href="privacy.html">How we handle your data</a></label>
+        <p class="err" id="e-consent"></p>
+      </div>
+      <p class="err form-err" id="e-form" role="alert"></p>
+      <button class="btn" type="submit" id="f-send">Send message</button>
+    </form>
+    <div class="sent" id="sent" hidden tabindex="-1"></div>
+    <div class="ticket" id="ticket" hidden></div>
+  </div>
+  <aside class="contact-aside">
+    <h2>Before you write</h2>
+    <p>The app has a Help section that explains everything: tap &quot;?&quot; at the top of any section.</p>
+    <p>If you already use Nidaly, you can also write to us from the app, under Help › Write to the team.</p>
+    <p>To ask for a copy of your data, correct it or delete it, choose the topic &quot;Privacy and my data&quot;.</p>
+  </aside>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <div>
+      <a class="brand" href="index.html"><img src="../icon.svg" alt="" width="28" height="28"><span>Nidaly</span></a>
+      <p>Personal and family organisation, made in Spain.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="download.html">Download</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="legal.html">Legal notice</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p class="foot-copy">© 2026 Nidaly</p>
+  </div>
+</footer>
+<script>window.NIDALY={"lang": "en", "page": "contact", "url": "https://cxagclsjvvoolyvhcfgn.supabase.co", "key": "sb_publishable_-C0ME55gvHzdkxgFJDIPUg_2NFZe0KS", "t": {"hive_hint": "Tap a cell of the hive to see what it does.", "news_empty": "No news yet. Check back soon.", "news_error": "The news couldn't be loaded. Check your connection and reload the page.", "news_loading": "Loading…", "news_back": "All news", "news_read": "Read the story", "dl_open_web": "Open in the browser", "dl_ready": "Ready to use", "dl_get": "Download", "dl_soon": "Coming soon", "dl_version": "Version {v}", "dl_date": "Released on {d}", "dl_notes": "What's new", "dl_history": "Previous versions", "dl_yours_is": "It looks like you're using {pf}.", "dl_store_ios": "View in the App Store", "ct_sending": "Sending…", "ct_send": "Send message", "ct_ok_title": "Message sent", "ct_ok_body": "Your request number is {n}. We've sent a copy to {email} and the reply will arrive at that address.", "ct_err_fields": "Check the highlighted fields.", "ct_err_email": "Enter a valid email address, for example name@mail.com.", "ct_err_short": "Write at least 10 characters.", "ct_err_consent": "Tick the box so we can reply to you.", "ct_err_name": "Enter your name.", "ct_err_rate": "You've sent several messages in a row. Wait a while and try again.", "ct_err_network": "The message couldn't be sent. Check your connection and try again.", "ct_ok_follow": "View my request", "tk_title": "Request {n}", "tk_status_open": "Open", "tk_status_answered": "Answered", "tk_status_closed": "Closed", "tk_you": "You", "tk_team": "Nidaly team", "tk_reply_send": "Send reply", "tk_closed_note": "This request is closed. If you need anything else, send a new message.", "tk_not_found": "This link isn't valid or the request has already been deleted.", "tk_sent": "Reply sent.", "tk_loading": "Loading your request…", "pf_web": "Browser", "pf_android": "Android", "pf_ios": "iPhone and iPad", "pf_windows": "Windows", "pf_macos": "Mac"}};</script>
+<script src="../site.js" defer></script>
+</body>
+</html>

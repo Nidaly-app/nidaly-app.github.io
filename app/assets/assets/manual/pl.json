@@ -1,0 +1,1719 @@
+{
+ "chapters": [
+  {
+   "id": "primeros-pasos",
+   "title": "Pierwsze kroki",
+   "summary": "Załóż konto i pierwszą przestrzeń oraz poznaj aplikację.",
+   "sections": [
+    {
+     "id": "cuenta",
+     "title": "Zakładanie konta",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Konto możesz założyć za pomocą e-maila i hasła albo zalogować się kontem Google."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Otwórz Nidaly i wybierz „Utwórz konto”.",
+        "Wpisz imię, e-mail i hasło. Podczas pisania lista pokazuje, czego brakuje: co najmniej 10 znaków, mała litera, wielka litera, cyfra i symbol.",
+        "Podaj swój wiek: 18 lat lub więcej albo od 14 do 17.",
+        "Przejdź powitanie: język, co możesz robić, prywatność i styl aplikacji. Możesz je pominąć i obejrzeć ponownie w Ustawieniach."
+       ]
+      },
+      {
+       "type": "warn",
+       "text": "Dzieci poniżej 14 lat nie zakładają konta same: dodaje je dorosły z rodziny, który wyraża zgodę jako rodzic lub opiekun."
+      },
+      {
+       "type": "tip",
+       "text": "Jeśli zapomnisz hasła, dotknij „Nie pamiętasz hasła?” na ekranie logowania. Dostaniesz e-mailem kod do ustawienia nowego."
+      }
+     ]
+    },
+    {
+     "id": "espacio",
+     "title": "Twoja pierwsza przestrzeń",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przestrzeń to grupa, z którą się dzielisz: rodzina, partner, współlokatorzy… Po założeniu konta Nidaly zaproponuje utworzenie pierwszej."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Wybierz typ: rodzinna lub indywidualna.",
+        "Nadaj jej nazwę (na przykład „Dom”).",
+        "Gotowe: jesteś jej administratorem i możesz zaprosić innych w Mojej przestrzeni."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Jeśli ktoś cię zaprosił, dotknij „Mam kod zaproszenia” i wpisz kod z e-maila."
+      }
+     ]
+    },
+    {
+     "id": "moverse",
+     "title": "Poruszanie się po aplikacji",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Na telefonie dolny pasek zawiera Start, Moją lodówkę i Kalendarz, przycisk asystenta ✨ pośrodku i „Więcej” na końcu, gdzie jest cała reszta. Jego trzy przyciski wybierzesz w Ustawienia › Wygląd."
+      },
+      {
+       "type": "p",
+       "text": "Na komputerze pasek grupuje sekcje w bloki (Organizacja, Zakupy i lodówka, Czat i asystent, Finanse, Czas wolny i zdrowie oraz System) i ma wyszukiwarkę, która znajduje sekcje, zadania, notatki, wydarzenia, podróże i produkty. Możesz przypiąć do paska sekcje, których używasz najczęściej."
+      },
+      {
+       "type": "p",
+       "text": "Czat i Moja przestrzeń są też na górze ekranu Start, z liczbą, gdy pojawi się coś nowego."
+      },
+      {
+       "type": "tip",
+       "text": "W każdej sekcji przycisk „?” na górze otwiera jej rozdział tej pomocy."
+      }
+     ]
+    },
+    {
+     "id": "deshacer",
+     "title": "Cofanie i ponawianie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Po utworzeniu, zmianie lub usunięciu czegoś pojawia się krótki komunikat z „Cofnij”. Po cofnięciu możesz wybrać „Ponów”."
+      },
+      {
+       "type": "list",
+       "items": [
+        "Na komputerze: przyciski ↶ ↷ na pasku albo Ctrl+Z, by cofnąć, i Ctrl+Y, by ponowić (Cmd na Macu).",
+        "Na telefonie: pływające przyciski w lewym dolnym rogu, dopóki jest coś do cofnięcia."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Zapamiętywanych jest 20 ostatnich zmian zrobionych na tym urządzeniu od otwarcia aplikacji."
+      },
+      {
+       "type": "warn",
+       "text": "Nie da się cofnąć wysłanych wiadomości czatu, działań potwierdzanych wpisaniem słowa (usunięcie konta, wyzerowanie finansów), wgranych plików ani tego, co aplikacja robi sama."
+      }
+     ]
+    },
+    {
+     "id": "estimaciones",
+     "title": "Dane przybliżone",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Niektóre funkcje liczą dla ciebie: kalorie, spalanie samochodu, sugestie budżetu, odległości w podróży, daty ważności odczytane ze zdjęcia… Zawsze są oznaczone jako przybliżone."
+      },
+      {
+       "type": "warn",
+       "text": "Nidaly nie udziela porad medycznych, żywieniowych, weterynaryjnych ani finansowych. W razie wątpliwości skonsultuj się ze specjalistą."
+      }
+     ]
+    },
+    {
+     "id": "contactar",
+     "title": "Napisz do zespołu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Jeśli masz pytanie, coś nie działa albo masz pomysł, wejdź w Pomoc › „Napisz do zespołu”, wybierz temat i opisz sprawę."
+      },
+      {
+       "type": "p",
+       "text": "Od razu dostaniesz e-mail z numerem zgłoszenia. Gdy zespół Nidaly odpowie, odpowiedź przyjdzie na ten adres, a zobaczysz ją też w Pomoc › „Moje zgłoszenia”, gdzie możesz odpisać."
+      },
+      {
+       "type": "privacy",
+       "text": "Aby poprosić o kopię swoich danych, ich poprawienie lub usunięcie, wybierz temat „Prywatność i moje dane”. Zgłoszenia usuwają się same rok po ostatniej wiadomości."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inicio",
+   "title": "Start",
+   "summary": "Twój dzień w skrócie i szybki dostęp do wszystkiego.",
+   "sections": [
+    {
+     "id": "que-ves",
+     "title": "Co widzisz na ekranie Start",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Na górze jest powitanie z twoim imieniem i data. Niżej karta „Twój dzień” zbiera dzisiejsze wydarzenia i zadania."
+      },
+      {
+       "type": "p",
+       "text": "Pozostałe karty podsumowują każdą sekcję: najbliższe wydarzenia, dzisiejsze zadania, listę zakupów, to, co wkrótce traci ważność, projekty, najbliższą podróż, dzisiejszy trening i wydatki z miesiąca. Dotknij karty, by otworzyć jej sekcję."
+      },
+      {
+       "type": "p",
+       "text": "W trakcie podróży jej karta pokazuje, który to dzień („Dzień 3 z 7”), i pierwszy plan na dziś."
+      }
+     ]
+    },
+    {
+     "id": "accesos",
+     "title": "Szybkie skróty",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przyciski „Zadanie” i „Notatka” tworzą nowe bez wychodzenia z ekranu Start, a „Zakup” otwiera listę. Na górze są czat i Moja przestrzeń; twoje zdjęcie otwiera Mój profil."
+      }
+     ]
+    },
+    {
+     "id": "personalizar",
+     "title": "Dostosowanie ekranu Start",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij przycisku „Dostosuj ekran główny” na górze (ikona kart).",
+        "Przeciągaj karty, by zmienić kolejność.",
+        "Ukryj nieużywane karty przełącznikiem.",
+        "Aby wrócić do początku, dotknij „Przywróć domyślne”."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Kolejność zapisuje się na tym urządzeniu."
+      }
+     ]
+    },
+    {
+     "id": "excursion",
+     "title": "Wycieczka",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Gdy pierwszy raz trafisz na ekran Start, Nidaly zaproponuje krótką wycieczkę, która podświetla najważniejsze elementy. Możesz ją odrzucić, pominąć w dowolnej chwili lub powtórzyć w Ustawienia › „Zrób wycieczkę”."
+      }
+     ]
+    }
+   ],
+   "section": "/inicio"
+  },
+  {
+   "id": "tareas",
+   "title": "Zadania",
+   "summary": "Rzeczy do zrobienia, samodzielnie lub z rodziną, z terminem, priorytetem i rutynami.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Tworzenie zadania",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Nowe zadanie”.",
+        "Wpisz tytuł i, jeśli chcesz, szczegóły.",
+        "Wybierz termin, priorytet i osobę odpowiedzialną.",
+        "Zdecyduj, kto je widzi: „Tylko ja” czy „Cała przestrzeń”.",
+        "Zapisz."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Zadania są pogrupowane na zaległe, na dziś, nadchodzące, bez daty i zrobione. Dotknij kółka, by oznaczyć zadanie jako zrobione."
+      },
+      {
+       "type": "privacy",
+       "text": "Domyślnie zadania są udostępniane przestrzeni. Jeśli to coś osobistego, wybierz „Tylko ja”."
+      }
+     ]
+    },
+    {
+     "id": "rutinas",
+     "title": "Powtarzające się rutyny",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zadanie może powtarzać się codziennie, co tydzień lub co miesiąc. Po zaznaczeniu nie zostaje zrobione: przechodzi na następny termin, a aplikacja pokazuje „Następny raz: …”."
+      },
+      {
+       "type": "tip",
+       "text": "Jeśli powtarza się co miesiąc 31. dnia, w krótszych miesiącach przechodzi na ostatni dzień."
+      }
+     ]
+    },
+    {
+     "id": "aviso",
+     "title": "Powiadomienie o wybranej godzinie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Z opcją „Powiadomienie” w dniu terminu dostaniesz powiadomienie o wybranej godzinie. Trafia do osoby przypisanej do zadania, a jeśli nikogo nie ma, do jego autora."
+      }
+     ]
+    },
+    {
+     "id": "proyecto-presupuesto",
+     "title": "Projekt i budżet",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W edytorze zadania możesz dodać je do projektu i ustawić przybliżony budżet w euro. Zobacz rozdział Projekty."
+      }
+     ]
+    }
+   ],
+   "section": "/tareas"
+  },
+  {
+   "id": "proyectos",
+   "title": "Projekty",
+   "summary": "Grupuj zadania i notatki i śledź postęp każdego projektu.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Tworzenie projektu",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Nowy projekt”.",
+        "Wpisz nazwę, szczegóły i, jeśli chcesz, docelową datę i budżet.",
+        "Wybierz „Cała przestrzeń” lub „Tylko ja”."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Po utworzeniu projekt od razu się otwiera, żebyś mógł dodać zadania."
+      }
+     ]
+    },
+    {
+     "id": "tareas",
+     "title": "Zadania projektu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W projekcie wpisz zadanie i naciśnij Enter, by je dodać. Projekt możesz też wybrać w edytorze dowolnego zadania."
+      }
+     ]
+    },
+    {
+     "id": "avance",
+     "title": "Postęp",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Postęp może być „Z zadań” (zrobione zadania względem wszystkich, automatycznie) albo „Ręcznie”, suwakiem co 5 %. Ukończony projekt zawsze liczy się jako 100 %."
+      }
+     ]
+    },
+    {
+     "id": "presupuesto",
+     "title": "Budżet",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Każdy projekt i każde zadanie może mieć budżet. W projekcie widzisz, ile przewidują jego zadania i ile zostało albo o ile go przekraczasz."
+      }
+     ]
+    },
+    {
+     "id": "notas",
+     "title": "Notatki projektu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przyciskiem „Nowa notatka” zapisujesz notatki w projekcie. Domyślnie są prywatne, jak wszystkie notatki."
+      }
+     ]
+    },
+    {
+     "id": "borrar",
+     "title": "Usuwanie projektu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przy usuwaniu wybierasz, czy jego zadania zostają osobno, czy też są usuwane."
+      }
+     ]
+    }
+   ],
+   "section": "/proyectos"
+  },
+  {
+   "id": "calendario",
+   "title": "Kalendarz",
+   "summary": "Wydarzenia osobiste i rodzinne, powtórzenia i powiadomienia.",
+   "sections": [
+    {
+     "id": "vista",
+     "title": "Widok kalendarza",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Na górze jest miesiąc, a pod nim plan wybranego dnia. Kropki oznaczają dni, w których coś się dzieje. W kalendarzu widać też podróże, menu tygodnia z Kuchni i wizyty z Zwierząt."
+      }
+     ]
+    },
+    {
+     "id": "crear",
+     "title": "Tworzenie wydarzenia",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Nowe wydarzenie” albo dotknij dwukrotnie lub kliknij dwukrotnie dzień.",
+        "Wpisz tytuł i wybierz cały dzień albo godzinę rozpoczęcia i zakończenia.",
+        "Dodaj miejsce i szczegóły, jeśli chcesz.",
+        "Wybierz „Rodzinne” lub „Osobiste”."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "„Osobiste” widzisz tylko ty; „Rodzinne” widzi cała przestrzeń. W przestrzeni rodzinnej wydarzenia są domyślnie rodzinne."
+      }
+     ]
+    },
+    {
+     "id": "repetir",
+     "title": "Powtarzające się wydarzenia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wydarzenie może powtarzać się codziennie, co tydzień, co miesiąc lub co rok. Zmiana lub usunięcie powtarzającego się wydarzenia dotyczy całej serii; aplikacja wcześniej o tym ostrzega."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Powiadomienia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wybierz „Powiadomienie” o godzinie wydarzenia albo 5, 15 lub 30 minut, 1 godzinę lub 1 dzień wcześniej. Wydarzenia rodzinne powiadamiają całą przestrzeń, osobiste — tylko ciebie."
+      }
+     ]
+    }
+   ],
+   "section": "/calendario"
+  },
+  {
+   "id": "recordatorios",
+   "title": "Przypomnienia",
+   "summary": "Przypomnienia dla ciebie, dla konkretnej osoby lub dla wszystkich.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Tworzenie przypomnienia",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Nowe przypomnienie”.",
+        "Wpisz tytuł i, jeśli chcesz, szczegóły.",
+        "Wybierz dzień i godzinę oraz czy się powtarza (codziennie, co tydzień, co miesiąc lub co rok).",
+        "W przestrzeni z większą liczbą osób wybierz, dla kogo jest."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Są uporządkowane na minione, dzisiejsze, nadchodzące i zrobione."
+      }
+     ]
+    },
+    {
+     "id": "para-quien",
+     "title": "Dla kogo",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "„Tylko ja”: prywatne (zaznaczone domyślnie).",
+        "„Wszyscy”: widzą je i dostają powiadomienie wszyscy w przestrzeni.",
+        "„Jedna osoba”: widzicie je ty i ona; powiadomienie trafia do niej, a ona może je oznaczyć jako zrobione, ale nie zmienić."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "acciones",
+     "title": "Zrobione i odłożenie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Oznacz przypomnienie jako zrobione (jeśli się powtarza, przejdzie na kolejny raz) albo odłóż je o 1 godzinę lub do jutra."
+      }
+     ]
+    },
+    {
+     "id": "como-suenan",
+     "title": "Jak działają powiadomienia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Powiadomienia planuje każde urządzenie, więc działają nawet bez internetu. Na telefonie i komputerze działają przy zamkniętej aplikacji; w przeglądarce tylko przy otwartej karcie. Wybierz, które powiadomienia chcesz, w Ustawienia › Powiadomienia, gdzie możesz też jedno przetestować."
+      }
+     ]
+    }
+   ],
+   "section": "/recordatorios"
+  },
+  {
+   "id": "notas",
+   "title": "Notatki",
+   "summary": "Notatki prywatne lub wspólne, przypięte na górze i z wyszukiwarką.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Tworzenie notatki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dotknij „Nowa notatka”, wpisz tytuł i treść, a potem zapisz. Możesz ją przypiąć na górze, by mieć ją zawsze pod ręką."
+      },
+      {
+       "type": "privacy",
+       "text": "Notatki są domyślnie prywatne. Tylko autor notatki decyduje, czy udostępnić ją przestrzeni."
+      }
+     ]
+    },
+    {
+     "id": "leer",
+     "title": "Czytanie i edycja",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Otwarta notatka jest w trybie czytania (możesz zaznaczyć tekst). Aby ją zmienić, dotknij „Edytuj”. Stamtąd możesz ją też usunąć."
+      }
+     ]
+    },
+    {
+     "id": "buscar",
+     "title": "Wyszukiwanie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wyszukiwarka na górze znajduje notatki po tytule lub treści."
+      }
+     ]
+    }
+   ],
+   "section": "/notas"
+  },
+  {
+   "id": "archivos",
+   "title": "Pliki",
+   "summary": "Przechowuj dokumenty, zdjęcia i inne pliki w folderach.",
+   "sections": [
+    {
+     "id": "subir",
+     "title": "Wgrywanie pliku",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij przycisku wgrywania.",
+        "Wybierz plik (na telefonie możesz też zrobić zdjęcie lub zeskanować dokument).",
+        "Jeśli chcesz, przenieś go do folderu."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Można wgrać prawie wszystko do 20 MB: zdjęcia, PDF, Word, Excel, teksty, zip, audio lub krótkie wideo. Programy (.exe, .apk, .bat…) nie są przyjmowane ze względów bezpieczeństwa. Zdjęcia i PDF otwierają się w aplikacji; resztę się pobiera."
+      },
+      {
+       "type": "privacy",
+       "text": "Każdy plik jest prywatny dla osoby, która go wgrała, i możesz udostępnić go przestrzeni."
+      }
+     ]
+    },
+    {
+     "id": "carpetas",
+     "title": "Foldery",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Twórz foldery jednopoziomowe, sortuj według daty lub nazwy i korzystaj z wyszukiwarki. Po usunięciu folderu jego pliki zostają bez folderu."
+      }
+     ]
+    },
+    {
+     "id": "espacio-usado",
+     "title": "Zajęte miejsce",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Aplikacja pokazuje, ile miejsca zajmuje przestrzeń, z podziałem na Pliki, zdjęcia z czatu, Mój samochód, przepisy, naukę i zwierzęta."
+      }
+     ]
+    },
+    {
+     "id": "viajes",
+     "title": "Pliki z podróży",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Bilety z rezerwacji i zdjęcia z dziennika podróży zapisują się same w folderze o nazwie podróży."
+      }
+     ]
+    }
+   ],
+   "section": "/archivos"
+  },
+  {
+   "id": "estudios",
+   "title": "Nauka",
+   "summary": "Przedmioty, plan lekcji, egzaminy, oceny, notatki, fiszki i minutnik.",
+   "sections": [
+    {
+     "id": "asignaturas",
+     "title": "Przedmioty",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Utwórz każdy przedmiot z nauczycielem, salą, kolorem i oceną docelową. Zobaczysz średnią każdego z nich."
+      },
+      {
+       "type": "privacy",
+       "text": "Wszystko jest domyślnie prywatne. Jeśli udostępnisz przedmiot rodzinie, zobaczy jego plan, egzaminy i oceny, ale nie może ich zmieniać. Notatki, fiszki i czas nauki są zawsze prywatne."
+      }
+     ]
+    },
+    {
+     "id": "horario",
+     "title": "Plan lekcji",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dodaj zajęcia dla każdego dnia tygodnia z godziną rozpoczęcia, zakończenia i salą. Dzisiejszy dzień jest wyróżniony."
+      }
+     ]
+    },
+    {
+     "id": "examenes",
+     "title": "Egzaminy i prace",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wpisz datę, godzinę i zakres materiału. Każdy może mieć dwa powiadomienia, od 15 minut do 3 dni wcześniej. Zobaczysz odliczanie („Za 3 dni”)."
+      }
+     ]
+    },
+    {
+     "id": "notas",
+     "title": "Oceny",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wpisz każdą ocenę z polem „Na ile” (domyślnie 10), okresem i datą. Aplikacja liczy średnią w skali do 10 i ile potrzebujesz następnym razem, by osiągnąć cel."
+      }
+     ]
+    },
+    {
+     "id": "apuntes",
+     "title": "Notatki z nauki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pisz notatki z listami i polami wyboru i dodawaj zdjęcia tablicy lub książki (wgrywanie i oglądanie zdjęć wymaga połączenia). Otwierają się do czytania; aby je zmienić, „Edytuj”."
+      }
+     ]
+    },
+    {
+     "id": "tarjetas",
+     "title": "Fiszki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Twórz fiszki z pytaniem i odpowiedzią. Podczas powtórki, jeśli znasz odpowiedź, fiszka przechodzi do kolejnego pudełka (powtórka po 1, 2, 4, 8 lub 16 dniach); jeśli nie, wraca do pierwszego. „Przypominaj o powtórce” powiadamia w dni, gdy są fiszki do powtórzenia."
+      }
+     ]
+    },
+    {
+     "id": "estudiar",
+     "title": "Minutnik nauki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wybierz bloki 15, 25, 45 lub 50 minut z przerwami 5, 10 lub 15. Liczy dalej, nawet gdy zmienisz ekran, i zapisuje czas z tygodnia dla każdego przedmiotu. „Przypominaj o nauce” tworzy codzienne przypomnienie."
+      }
+     ]
+    }
+   ],
+   "section": "/estudios"
+  },
+  {
+   "id": "compra",
+   "title": "Lista zakupów",
+   "summary": "Wspólne listy, katalog, sklepy i lista życzeń.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Dodawanie produktów",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wpisz produkt i naciśnij Enter. Jeśli zaczniesz od liczby, to ilość: „2 mleko” dodaje dwa. Aplikacja rozpoznaje produkt w katalogu i nadaje mu dział oraz emoji; jeśli go nie zna, zapyta o dział."
+      },
+      {
+       "type": "p",
+       "text": "Podczas zakupów zaznacz produkt. „Usuń kupione” czyści listę."
+      },
+      {
+       "type": "tip",
+       "text": "Możesz mieć kilka list w przestrzeni; domyślnie są wspólne dla wszystkich."
+      }
+     ]
+    },
+    {
+     "id": "catalogo",
+     "title": "Katalog",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przycisk „Katalog” zawiera około 370 produktów w działach. Dotknij produktu, by go dodać, i jeszcze raz, by usunąć. W „Moje produkty” są te, które tworzysz; przez „Edytuj” zmienisz nazwę, emoji lub dział."
+      }
+     ]
+    },
+    {
+     "id": "secciones",
+     "title": "Widoczne działy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nad listą wybierz, które działy chcesz widzieć. Wybór zapamiętuje każde urządzenie."
+      }
+     ]
+    },
+    {
+     "id": "supermercados",
+     "title": "Sklepy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Każdy produkt może mieć przypisany sklep. Na górze wybierasz „Wszyscy” albo konkretny sklep: widzisz jego produkty i te bez sklepu. Aplikacja pamięta zwykły sklep każdego produktu, a ty możesz dodać własne sklepy przestrzeni."
+      }
+     ]
+    },
+    {
+     "id": "deseos",
+     "title": "Lista życzeń",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W karcie „Życzenia” zapisujesz rzeczy, które chcesz mieć: nazwę, link, przybliżoną cenę i notatkę. Każde życzenie możesz udostępnić przestrzeni, a inni mogą zaznaczyć „Ja to podaruję”."
+      },
+      {
+       "type": "privacy",
+       "text": "Osoba, która ma życzenie, nie widzi, kto je spełni, żeby nie zepsuć niespodzianki."
+      }
+     ]
+    }
+   ],
+   "section": "/compra"
+  },
+  {
+   "id": "nevera",
+   "title": "Moja inteligentna lodówka",
+   "summary": "Co masz w domu, gdzie to leży i kiedy traci ważność.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Dodawanie produktów",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dodaj każdy produkt z ilością, jednostką, datą ważności i miejscem: lodówka, zamrażarka, spiżarnia lub inne. Lista jest posortowana według ważności z kolorami: przeterminowane, dziś, jutro lub za kilka dni."
+      },
+      {
+       "type": "privacy",
+       "text": "Moja lodówka jest wspólna dla całej przestrzeni."
+      }
+     ]
+    },
+    {
+     "id": "escanear",
+     "title": "Skanowanie kodów kreskowych",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Na telefonie dotknij skanowania i skieruj aparat na kod. Aplikacja szuka produktu wśród zapisanych w przestrzeni i w Open Food Facts i uzupełnia nazwę (oraz datę ważności, jeśli kod ją zawiera)."
+      },
+      {
+       "type": "p",
+       "text": "Opcja „Odczytaj datę ze zdjęcia” (zainstalowana aplikacja) odczytuje datę ważności z opakowania i pozwala wybrać spośród znalezionych."
+      },
+      {
+       "type": "warn",
+       "text": "Odczytane daty są przybliżone: zawsze sprawdź etykietę."
+      }
+     ]
+    },
+    {
+     "id": "ticket",
+     "title": "Odczyt paragonu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W zainstalowanej aplikacji „Odczytaj paragon” odczytuje paragon samym telefonem, bez wysyłania zdjęcia. W „Sprawdź paragon” zaznaczasz, co trafia do lodówki, zmieniasz nazwy i miejsca i, jeśli chcesz, zapisujesz sumę jako wydatek w Finansach."
+      }
+     ]
+    },
+    {
+     "id": "gastar",
+     "title": "Zużywanie i uzupełnianie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Zużyj jeden” odejmuje jedną sztukę; gdy produkt się skończy, aplikacja zaproponuje dodanie go do zakupów. „Dodaj do zakupów” wysyła go na listę."
+      }
+     ]
+    },
+    {
+     "id": "escaneados",
+     "title": "Zeskanowane produkty",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przyciskiem na górze zobaczysz zapisane produkty z marką, opakowaniem i kaloriami. „Więcej informacji” pokazuje składniki, alergeny i wartości odżywcze z Open Food Facts."
+      },
+      {
+       "type": "warn",
+       "text": "Dane Open Food Facts mogą zawierać błędy i nie są poradą medyczną ani żywieniową. Zawsze sprawdzaj etykietę, zwłaszcza przy alergiach."
+      }
+     ]
+    }
+   ],
+   "section": "/stock"
+  },
+  {
+   "id": "cocina",
+   "title": "Kuchnia",
+   "summary": "Przepisy, menu tygodnia i czego brakuje do gotowania.",
+   "sections": [
+    {
+     "id": "recetas",
+     "title": "Przepisy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Przepisy” są twoje i od Nidaly. Szukaj po nazwie lub składniku. Przepis Nidaly możesz skopiować do „Moje przepisy”, by go zmienić."
+      },
+      {
+       "type": "p",
+       "text": "Aby utworzyć przepis, dodaj nazwę, zdjęcie, porcje, składniki i kroki."
+      },
+      {
+       "type": "privacy",
+       "text": "Twoje przepisy są domyślnie wspólne dla przestrzeni, jak rodzinna książka kucharska; każdy można ustawić jako prywatny."
+      }
+     ]
+    },
+    {
+     "id": "menu",
+     "title": "Menu tygodnia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Od poniedziałku do niedzieli wybierz śniadanie, obiad, podwieczorek i kolację z przepisu lub jako dowolny tekst. Menu widać też w kalendarzu."
+      }
+     ]
+    },
+    {
+     "id": "faltan",
+     "title": "Brakujące do zakupów",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Dodaj brakujące do zakupów” porównuje składniki z Moją lodówką i dodaje tylko to, czego brakuje, bez powtarzania tego, co już jest na liście. Możesz to wcześniej sprawdzić."
+      }
+     ]
+    },
+    {
+     "id": "cocinar",
+     "title": "Tryb gotowania",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pokazuje jeden krok naraz dużą czcionką, z ekranem stale włączonym i minutnikami. Na końcu „Ugotowane” proponuje, co odjąć z Mojej lodówki, i zmienia tylko to, co zostawisz zaznaczone."
+      }
+     ]
+    }
+   ],
+   "section": "/cocina"
+  },
+  {
+   "id": "mercado",
+   "title": "Ogłoszenia",
+   "summary": "Tablica ogłoszeń z rzeczami używanymi między osobami prywatnymi.",
+   "sections": [
+    {
+     "id": "que-es",
+     "title": "Czym są ogłoszenia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "To tablica ogłoszeń: każdy publikuje swoje rzeczy, a zainteresowani do niego piszą. Nidaly nie sprzedaje, nie przyjmuje płatności, nie sprawdza produktów i nie uczestniczy w transakcji."
+      },
+      {
+       "type": "warn",
+       "text": "Sprawdź rzecz osobiście przed zapłatą, nie płać z góry ani przez internet i nigdy nie podawaj haseł ani danych bankowych."
+      }
+     ]
+    },
+    {
+     "id": "publicar",
+     "title": "Publikowanie ogłoszenia",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Za pierwszym razem zaakceptuj zasady.",
+        "Dotknij publikowania i wybierz kategorię.",
+        "Dodaj do 8 zdjęć, tytuł, opis i cenę (albo za darmo lub do negocjacji).",
+        "Opublikuj. Jeśli tekst wygląda podejrzanie, czeka na sprawdzenie przez moderację."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Nie można podawać telefonów, e-maili ani linków. Inni widzą tylko twoje imię, miejscowość i od kiedy używasz Nidaly."
+      }
+     ]
+    },
+    {
+     "id": "buscar",
+     "title": "Szukanie i rozmowa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Szukaj” filtrujesz po kategorii; to, co ci się podoba, zapisz w „Ulubione”. Napisz do sprzedającego z ogłoszenia: rozmowy są w „Wiadomości”, osobno od czatu rodzinnego."
+      }
+     ]
+    },
+    {
+     "id": "mis-anuncios",
+     "title": "Moje ogłoszenia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ogłoszenie trwa 60 dni. Możesz je odnowić, zarezerwować, oznaczyć jako sprzedane, edytować lub usunąć."
+      }
+     ]
+    },
+    {
+     "id": "seguridad",
+     "title": "Zgłaszanie i blokowanie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Jeśli coś jest nie tak, użyj „Zgłoś” w ogłoszeniu lub w rozmowie i zablokuj, kogo chcesz. Moderatorzy nie mogą czytać twoich wiadomości."
+      }
+     ]
+    }
+   ],
+   "section": "/mercado"
+  },
+  {
+   "id": "economia",
+   "title": "Finanse",
+   "summary": "Konta, operacje, budżety, stałe wydatki i skarbonki.",
+   "sections": [
+    {
+     "id": "cuentas",
+     "title": "Konta",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Konta” utwórz każde konto z saldem początkowym. Możesz je udostępnić wybranym osobom z przestrzeni z opcją „Podgląd” lub „Dodawać”."
+      },
+      {
+       "type": "privacy",
+       "text": "Finanse są domyślnie prywatne. Nigdy nie wpisuj numerów kont ani kart: Nidaly ich nie potrzebuje i nie ma na nie pól."
+      }
+     ]
+    },
+    {
+     "id": "movimientos",
+     "title": "Operacje",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj wydatki i przychody z kwotą, kategorią, datą i kontem. „Operacje” pokazują miesiąc z przychodami, wydatkami i różnicą; „Podsumowanie” — wydatki według kategorii i ostatnie 6 miesięcy."
+      }
+     ]
+    },
+    {
+     "id": "presupuestos",
+     "title": "Budżety i sugestie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ustaw miesięczny limit dla kategorii: przy 80 % i po przekroczeniu zobaczysz kolorowe ostrzeżenie. Karta „Sugestie” proponuje budżety na podstawie twoich wydatków, a ankieta „Mój plan budżetu” pomaga zrównoważyć przychody, stałe wydatki i oszczędności."
+      },
+      {
+       "type": "warn",
+       "text": "Sugestie są przybliżone i nie stanowią doradztwa finansowego."
+      }
+     ]
+    },
+    {
+     "id": "fijos",
+     "title": "Stałe wydatki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj wydatki lub przychody, które się powtarzają (co tydzień, co miesiąc lub co rok). Zapisują się same w terminie i mogą powiadomić cię tego samego dnia lub kilka dni wcześniej."
+      }
+     ]
+    },
+    {
+     "id": "importar",
+     "title": "Import z banku",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przyciskiem importu odczytasz plik CSV lub Excel (.xlsx) pobrany z banku. Plik jest czytany na twoim urządzeniu i nie jest wysyłany. Aplikacja nie powtarza już zaimportowanych operacji i ostrzega o możliwych duplikatach."
+      },
+      {
+       "type": "p",
+       "text": "Jeśli coś zapisanego ręcznie nie zgadza się z tym, co pobrał bank, aplikacja pozwala wybrać: użyć kwoty z banku, zostawić swoją albo uznać, że to różne wydatki."
+      }
+     ]
+    },
+    {
+     "id": "banco",
+     "title": "Połączenie z bankiem",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Jeśli twoje konto na to pozwala, możesz połączyć bank przez autoryzowaną usługę, by pobierać operacje bez wpisywania. To tylko odczyt, zgoda trwa do 180 dni i możesz ją cofnąć w każdej chwili. W Ustawieniach finansów wybierasz, jak często pobierać operacje."
+      },
+      {
+       "type": "privacy",
+       "text": "Nidaly nigdy nie zapisuje haseł do banku ani numerów kont. Niepełnoletni nie mogą łączyć banków."
+      }
+     ]
+    },
+    {
+     "id": "huchas",
+     "title": "Skarbonki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Skarbonka to konto z celem i, jeśli chcesz, datą. Zobaczysz, ile odłożyłeś, ile brakuje i ile odkładać co miesiąc. „Wpłać” zapisuje w niej przychód; Nidaly nie przelewa prawdziwych pieniędzy."
+      }
+     ]
+    },
+    {
+     "id": "reiniciar",
+     "title": "Zerowanie finansów",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W Ustawieniach finansów „Wyzeruj finanse” usuwa to, co wybierzesz ze swoich danych. Najpierw proponuje pobranie danych i trzeba wpisać WYZERUJ."
+      }
+     ]
+    }
+   ],
+   "section": "/economia"
+  },
+  {
+   "id": "viajes",
+   "title": "Podróże",
+   "summary": "Plan, miejsca, mapa, rezerwacje, dziennik, wydatki i bagaż.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Tworzenie podróży",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Nowa podróż”.",
+        "Wpisz nazwę, cel i daty (lub zostaw bez dat).",
+        "Dodaj budżet, jeśli chcesz.",
+        "Wybierz, komu ją udostępnić: każda osoba może „Widzi” lub „Edytować”."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Podróż widzi tylko jej autor i osoby, które doda."
+      }
+     ]
+    },
+    {
+     "id": "itinerario",
+     "title": "Plan dzień po dniu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Każdy dzień ma swoje plany: zwiedzanie, transport, nocleg, jedzenie lub inne, z godziną, miejscem i notatkami. Możesz je przenosić na inne dni i zmieniać kolejność. Plan jest dostępny bez połączenia."
+      }
+     ]
+    },
+    {
+     "id": "sitios-mapa",
+     "title": "Miejsca do zobaczenia i mapa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj pomysły bez dnia w „Miejsca do zobaczenia” i przenoś je na wybrany dzień. Aby ustawić punkt, dotknij mapy, użyj swojej lokalizacji lub wklej link z Google Maps. Mapa dnia łączy miejsca po kolei, z przybliżonymi odległościami w linii prostej; „Sortuj według odległości” proponuje krótszą kolejność."
+      },
+      {
+       "type": "privacy",
+       "text": "Mapa nie ładuje się, dopóki o to nie poprosisz: najpierw dowiesz się, że OpenStreetMap otrzymuje obszar i adres internetowy urządzenia."
+      }
+     ]
+    },
+    {
+     "id": "reservas-diario",
+     "title": "Rezerwacje i dziennik",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj loty, hotele, pociągi czy bilety z kodem, datami i załączonymi biletami. Rezerwacja może być „tylko ja”. W „Dziennik podróży” wszyscy opisują każdy dzień, ze zdjęciami."
+      }
+     ]
+    },
+    {
+     "id": "gastos",
+     "title": "Wydatki z podróży",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Dodaj wydatek” tworzy operację w Finansach powiązaną z podróżą, a pasek budżetu pokazuje, ile wydano."
+      },
+      {
+       "type": "p",
+       "text": "We wspólnych podróżach „Wydatki do podziału” pokazują, kto za co zapłacił, i proponują najmniej przelewów do wyrównania. „Oznacz jako zapłacone” tylko to zapisuje: Nidaly nie przelewa pieniędzy."
+      }
+     ]
+    },
+    {
+     "id": "equipaje-chat",
+     "title": "Bagaż i czat",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Bagaż ma wspólną listę i listę tylko twoją, z szablonami na start. We wspólnej podróży „Czat podróży” otwiera grupę ze wszystkimi uczestnikami."
+      }
+     ]
+    }
+   ],
+   "section": "/viajes"
+  },
+  {
+   "id": "coche",
+   "title": "Mój samochód",
+   "summary": "Serwis, tankowania, parkowanie i dokumenty samochodu.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Dodawanie samochodu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Utwórz kartę z nazwą, numerem rejestracyjnym, przebiegiem, typem nadwozia i kolorem (albo własnym zdjęciem). Na górze od razu zobaczysz najbliższy termin."
+      },
+      {
+       "type": "privacy",
+       "text": "Samochód jest domyślnie wspólny dla przestrzeni i można go ustawić jako prywatny."
+      }
+     ]
+    },
+    {
+     "id": "mantenimiento",
+     "title": "Serwis i powiadomienia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj przegląd, ubezpieczenie, podatek, serwis, olej lub opony według daty lub przebiegu. Pasek pokazuje, ile zostało, a powiadomienie przychodzi 30 dni wcześniej, 7 dni wcześniej i w dniu terminu. „Zrobione” zapisuje to w historii i przechodzi na następny raz."
+      }
+     ]
+    },
+    {
+     "id": "repostajes",
+     "title": "Tankowania i wydatki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj tankowania lub ładowania z litrami lub kWh i ceną. Aplikacja liczy średnie zużycie (przybliżone) oraz wydatki w tym miesiącu i roku. Każdy wydatek można też przenieść do Finansów."
+      }
+     ]
+    },
+    {
+     "id": "aparcar",
+     "title": "Gdzie zaparkowałem?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dotknij „Zaparkowałem tu” i zapisz ulicę, poziom lub miejsce albo zdjęcie. „Użyj mojej obecnej lokalizacji” zapisuje dokładny punkt; lokalizacja jest pobierana tylko po dotknięciu. „Już tu nie stoi” usuwa wpis."
+      }
+     ]
+    },
+    {
+     "id": "papeles",
+     "title": "Dokumenty samochodu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przechowuj dowód rejestracyjny, kartę techniczną, ubezpieczenie czy przegląd jako zdjęcie, skan lub PDF z datą ważności."
+      },
+      {
+       "type": "warn",
+       "text": "Podczas jazdy liczą się zawsze oficjalne dokumenty."
+      }
+     ]
+    }
+   ],
+   "section": "/coche"
+  },
+  {
+   "id": "mascotas",
+   "title": "Zwierzęta",
+   "summary": "Karty, plan dnia, wizyty, waga i dokumenty każdego zwierzęcia.",
+   "sections": [
+    {
+     "id": "ficha",
+     "title": "Karta zwierzęcia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Utwórz kartę ze zdjęciem, gatunkiem, rasą, datą urodzenia, chipem, alergiami i weterynarzem (z przyciskiem połączenia)."
+      },
+      {
+       "type": "privacy",
+       "text": "Zwierzęta są domyślnie wspólne dla przestrzeni i można je ustawić jako prywatne."
+      }
+     ]
+    },
+    {
+     "id": "hoy",
+     "title": "Plan na dziś",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj posiłki, spacery i leki o określonych godzinach. Każdy z rodziny może dotknąć „Zrobione”, a wszyscy widzą, kto to zrobił i o której."
+      }
+     ]
+    },
+    {
+     "id": "citas",
+     "title": "Wizyty i szczepienia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj wizyty u weterynarza, szczepienia, odrobaczanie, leki czy strzyżenie, z datą i powtórzeniem. „Zrobione” zapisuje to w historii (z kosztem, który możesz przenieść do Finansów) i przechodzi na następny raz. Wizyty widać też w kalendarzu."
+      }
+     ]
+    },
+    {
+     "id": "peso",
+     "title": "Waga, historia i dokumenty",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj wagę, by widzieć wykres, przeglądaj historię z wydatkami z roku i przechowuj książeczkę zdrowia lub ubezpieczenie."
+      },
+      {
+       "type": "warn",
+       "text": "Nidaly nie udziela porad weterynaryjnych."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Powiadomienia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dzwonkiem przy każdym zwierzęciu decydujesz, czy dostajesz powiadomienia. Domyślnie dostaje je tylko osoba, która je dodała."
+      }
+     ]
+    }
+   ],
+   "section": "/mascotas"
+  },
+  {
+   "id": "deporte",
+   "title": "Sport i odżywianie",
+   "summary": "Treningi, posiłki, waga, serie, wyzwania i trasy.",
+   "sections": [
+    {
+     "id": "consentimiento",
+     "title": "Zanim zaczniesz",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Za pierwszym razem aplikacja wyjaśnia, co zapisuje, i prosi o zgodę, bo to dane o zdrowiu."
+      },
+      {
+       "type": "privacy",
+       "text": "Widzisz je tylko ty; administrator też nie. Możesz w każdej chwili cofnąć zgodę i usunąć wszystkie swoje dane o zdrowiu."
+      }
+     ]
+    },
+    {
+     "id": "entrenos",
+     "title": "Treningi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj wykonane treningi (rodzaj, dzień, minuty, intensywność i notatki) albo planuj kolejne i oznaczaj je jako zrobione. Aplikacja proponuje spalone kalorie według ogólnego wzoru; możesz wpisać te z zegarka."
+      }
+     ]
+    },
+    {
+     "id": "comidas-peso",
+     "title": "Posiłki i waga",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuj, co jesz na śniadanie, obiad, przekąskę i kolację, z kaloriami wpisanymi ręcznie lub ze skanera telefonu. W „Waga” widzisz ostatni pomiar, zmianę w 30 dni i wykres."
+      },
+      {
+       "type": "warn",
+       "text": "Kalorie są przybliżone i nie są danymi medycznymi ani poradą żywieniową. W razie wątpliwości dotyczących zdrowia skonsultuj się ze specjalistą."
+      }
+     ]
+    },
+    {
+     "id": "resumen",
+     "title": "Podsumowanie, serie i rekordy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Podsumowanie pokazuje tydzień na tle twoich celów, serie dni i tygodni z treningami oraz rekordy osobiste. Gdy pobijesz któryś, pojawi się „Nowy rekord!”."
+      }
+     ]
+    },
+    {
+     "id": "rutas",
+     "title": "Nagrywanie trasy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Treningi” opcja „Nagraj trasę” mierzy czas, dystans i tempo przez GPS, a na telefonie działa też przy wyłączonym ekranie. Po zakończeniu zapisuje się jako trening. Trasę widzisz tylko ty."
+      }
+     ]
+    },
+    {
+     "id": "retos",
+     "title": "Wyzwania",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Utwórz wyzwanie z osobami z przestrzeni lub znajomymi (na przykład 5 treningów w tygodniu). Każdy akceptuje udział, a pozostali widzą tylko postęp w wyzwaniu, nigdy twoje treningi, kalorie czy wagę."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Dzieci",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dla roli Dziecko licznik kalorii i rejestr wagi są domyślnie wyłączone, a administrator może je włączyć. Cele wagowe i kaloryczne nie istnieją dla niepełnoletnich."
+      }
+     ]
+    }
+   ],
+   "section": "/deporte"
+  },
+  {
+   "id": "chat",
+   "title": "Czat",
+   "summary": "Rozmowy w przestrzeni, grupy, znajomi i zdjęcia.",
+   "sections": [
+    {
+     "id": "conversaciones",
+     "title": "Rozmowy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ogólna grupa przestrzeni jest zawsze na górze. Przyciskiem „Nowa rozmowa” otwierasz prywatną rozmowę z kimś z przestrzeni albo grupę z nazwą. Wiadomości można pisać bez połączenia — wyślą się po jego powrocie."
+      },
+      {
+       "type": "privacy",
+       "text": "Wiadomości czytają tylko uczestnicy rozmowy. Administrator nie może ich czytać."
+      }
+     ]
+    },
+    {
+     "id": "mensajes",
+     "title": "Wiadomości i zdjęcia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Na komputerze Enter wysyła, a Shift+Enter przechodzi do nowej linii. Możesz skopiować wiadomość lub wybrać „Usuń dla wszystkich”. Zdjęcia są zmniejszane przed wysłaniem i usuwane są z nich ukryte dane (miejsce i model telefonu); wysyłanie wymaga połączenia."
+      }
+     ]
+    },
+    {
+     "id": "grupos",
+     "title": "Grupy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Możesz zobaczyć członków, dodać osoby, zmienić nazwę, wyciszyć lub wyjść. Z grupy ogólnej się nie wychodzi: można ją wyciszyć."
+      }
+     ]
+    },
+    {
+     "id": "amigos",
+     "title": "Znajomi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ikona osób na górze otwiera „Znajomi”. Udostępnij swój kod komuś spoza przestrzeni; gdy przyjmie zaproszenie, możecie pisać. Znajomego możesz usunąć lub zablokować. Znajomości dzieci najpierw zatwierdza administrator, który nie czyta ich wiadomości."
+      }
+     ]
+    }
+   ],
+   "section": "/chat"
+  },
+  {
+   "id": "asistente",
+   "title": "Asystent AI",
+   "summary": "Pytaj albo proś o zmiany na piśmie; zawsze ty potwierdzasz.",
+   "sections": [
+    {
+     "id": "que-es",
+     "title": "Czym jest",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Asystent to sztuczna inteligencja (Claude od Anthropic). Może sprawdzić twoje zadania, zakupy, lodówkę, notatki, kalendarz, finanse, podróże i inne, i proponować zmiany. Może się mylić."
+      },
+      {
+       "type": "privacy",
+       "text": "Widzi tylko to, co widzisz ty. Nie widzi czatów ani danych o zdrowiu. Przed pierwszą wiadomością wyjaśnia, co jest wysyłane do AI."
+      }
+     ]
+    },
+    {
+     "id": "usar",
+     "title": "Jak z niego korzystać",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Napisz, czego potrzebujesz, na przykład „Dodaj mleko i chleb do zakupów” albo „Co mam jutro?”. Każda proponowana zmiana pojawia się na karcie z „Potwierdź” lub „Nie rób tego”; nic się nie zmienia bez twojej zgody. To, co utworzone, można cofnąć jak zwykle."
+      }
+     ]
+    },
+    {
+     "id": "limites",
+     "title": "Ograniczenia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Rozmowa nie jest zapisywana: znika po wyjściu. Liczba wiadomości na osobę dziennie jest ograniczona. Asystent nigdy nie zaprasza ani nie usuwa osób i nie zmienia ról ani uprawnień. Dla dzieci jest wyłączony."
+      },
+      {
+       "type": "warn",
+       "text": "Odpowiedzi są przybliżone i nie stanowią porady medycznej, prawnej ani finansowej."
+      }
+     ]
+    }
+   ],
+   "section": "/asistente"
+  },
+  {
+   "id": "mi-espacio",
+   "title": "Moja przestrzeń",
+   "summary": "Z kim się dzielisz, zaproszenia, role i uprawnienia.",
+   "sections": [
+    {
+     "id": "espacios",
+     "title": "Twoje przestrzenie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Możesz mieć kilka oddzielnych przestrzeni (Rodzina, Para, Znajomi, Wspólne mieszkanie, Praca lub Inne), każdą z własnymi osobami, listami i uprawnieniami. Przełączasz je jednym dotknięciem."
+      }
+     ]
+    },
+    {
+     "id": "invitar",
+     "title": "Zapraszanie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nikt nie dodaje innej osoby do przestrzeni ręcznie. Zaprosić można na dwa sposoby:"
+      },
+      {
+       "type": "list",
+       "items": [
+        "E-mailem: wpisz jej e-mail i wybierz rolę. Dostanie kod ważny 7 dni.",
+        "Kodem QR: utwórz jednorazowy kod QR (domyślnie na 15 minut). Osoba skanuje go w Nidaly lub wpisuje kod pod nim, a ty akceptujesz lub odrzucasz jej prośbę."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Aby dołączyć, druga osoba wchodzi w Moja przestrzeń › „Dołącz kodem lub QR”."
+      }
+     ]
+    },
+    {
+     "id": "roles",
+     "title": "Role",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Administrator: zarządza przestrzenią, zaproszeniami i uprawnieniami.",
+        "Dorosły: korzysta ze wszystkiego zgodnie z uprawnieniami.",
+        "Dziecko: niepełnoletni; niektóre rzeczy są domyślnie wyłączone.",
+        "Gość: ograniczony dostęp; nigdy nie widzi finansów."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Administrator może przekazać swoją rolę innemu dorosłemu opcją „Ustaw jako administratora”."
+      }
+     ]
+    },
+    {
+     "id": "permisos",
+     "title": "Uprawnienia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Administrator decyduje dla każdej roli, które sekcje są widoczne i w których można tworzyć lub edytować, i może to zmienić dla jednej osoby. „Przywróć uprawnienia roli” to cofa. To, czego nie widać, znika z menu i serwer też tego nie przekazuje."
+      },
+      {
+       "type": "privacy",
+       "text": "Każdy dorosły decyduje, czy administrator może widzieć jego prywatne treści. Administrator nigdy nie widzi prywatnych treści niepełnoletnich ani nie czyta czatów."
+      }
+     ]
+    },
+    {
+     "id": "salir",
+     "title": "Wyjście lub przeniesienie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Osoba, która nie jest administratorem, może opuścić przestrzeń. Administrator może zaproponować komuś przejście do innej przestrzeni, którą też zarządza, a ta osoba akceptuje to w swoim Nidaly."
+      }
+     ]
+    }
+   ],
+   "section": "/mi-espacio"
+  },
+  {
+   "id": "dispositivos",
+   "title": "Urządzenia",
+   "summary": "Gdzie jesteś zalogowany i jak zamykać sesje.",
+   "sections": [
+    {
+     "id": "lista",
+     "title": "Twoje urządzenia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Widzisz urządzenia, na których się logowałeś, które jest bieżące i kiedy było ostatnio połączone. Możesz nadać im nazwy."
+      }
+     ]
+    },
+    {
+     "id": "cerrar",
+     "title": "Wylogowanie innego urządzenia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dotknij „Wyloguj się” przy jednym lub „Wyloguj pozostałe”. Wylogowane urządzenie zauważy to w ciągu 10 minut, zamknie sesję i usunie swoje dane lokalne."
+      },
+      {
+       "type": "tip",
+       "text": "Jeśli zgubisz telefon, wyloguj go stąd i zmień hasło."
+      }
+     ]
+    }
+   ],
+   "section": "/dispositivos"
+  },
+  {
+   "id": "ajustes",
+   "title": "Ustawienia",
+   "summary": "Profil, wygląd, język, powiadomienia, bezpieczeństwo, synchronizacja i konto.",
+   "sections": [
+    {
+     "id": "perfil",
+     "title": "Mój profil",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zmień zdjęcie i imię. Możesz też nadać pseudonimy osobom z przestrzeni („Moja ciocia”): widzisz je tylko ty."
+      }
+     ]
+    },
+    {
+     "id": "apariencia",
+     "title": "Wygląd i język",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wybierz styl (Aurora, Jasne bento lub Neonowy grafit), tryb jasny, ciemny lub systemowy oraz przyciski dolnego paska na telefonie. W „Język” wybierasz spośród 7 języków lub język urządzenia. Zapisuje się w twoim profilu."
+      }
+     ]
+    },
+    {
+     "id": "notificaciones",
+     "title": "Powiadomienia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Włącz powiadomienia na tym urządzeniu, wybierz rodzaje (przypomnienia, zadania, wydarzenia, nauka, samochód, zwierzęta…) i przetestuj jedno."
+      }
+     ]
+    },
+    {
+     "id": "seguridad",
+     "title": "Bezpieczeństwo",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Zmiana hasła.",
+        "Weryfikacja dwuetapowa: z aplikacją do kodów (jak Google Authenticator). Po włączeniu dostajesz 8 kodów odzyskiwania; przechowuj je bezpiecznie, wyświetlają się tylko raz.",
+        "Blokada aplikacji odciskiem palca, twarzą lub Windows Hello, na każdym urządzeniu (nie w przeglądarce)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sincronizacion",
+     "title": "Synchronizacja i konflikty",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tu widzisz, czy wszystko jest aktualne, czy czekają zmiany. „Synchronizuj teraz” wysyła je od razu. Jeśli serwer odrzuci zmianę, „Zobacz odrzucone zmiany” wyjaśnia dlaczego i pozwala spróbować ponownie lub ją odrzucić."
+      },
+      {
+       "type": "p",
+       "text": "Jeśli dwie osoby zmienią to samo w tym samym czasie, pojawia się konflikt: wybierasz moją wersję, drugą lub obie."
+      }
+     ]
+    },
+    {
+     "id": "cuenta",
+     "title": "Twoje konto",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu."
+      }
+     ]
+    },
+    {
+     "id": "mas",
+     "title": "Prywatność, informacje prawne i powitanie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Prywatność i uprawnienia” pokazuje, co możesz robić w każdej sekcji, oraz historię aktywności. „Informacje prawne i regulamin” zbiera ostrzeżenia aplikacji (wstępne podsumowanie). Możesz też ponownie zobaczyć powitanie lub zrobić wycieczkę."
+      }
+     ]
+    }
+   ],
+   "section": "/ajustes"
+  },
+  {
+   "id": "privacidad",
+   "title": "Prywatność i twoje dane",
+   "summary": "Kto co widzi, historia, twoje prawa i gdzie są przechowywane dane.",
+   "sections": [
+    {
+     "id": "por-defecto",
+     "title": "Co jest domyślnie prywatne",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Prywatne: notatki, finanse, zdrowie (sport i odżywianie), notatki z nauki i osobiste wydarzenia w kalendarzu.",
+        "Wspólne z przestrzenią: zadania, zakupy, Moja lodówka, przepisy, samochody, zwierzęta i rodzinne wydarzenia w kalendarzu."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Prawie wszystko można zmienić dla każdego elementu osobno."
+      }
+     ]
+    },
+    {
+     "id": "historial",
+     "title": "Historia aktywności",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisuje, kto co zrobił i kiedy, bez treści; przy prywatnych rzeczach nawet nie wiadomo, czego dotyczyło. Administrator widzi historię przestrzeni, a każdy — swoją. Jest usuwana po 3 miesiącach."
+      }
+     ]
+    },
+    {
+     "id": "derechos",
+     "title": "Twoje prawa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W każdej chwili możesz pobrać swoje dane i usunąć konto w Ustawienia › Twoje konto. Dane są przechowywane w Unii Europejskiej."
+      },
+      {
+       "type": "warn",
+       "text": "Teksty prawne są w przygotowaniu i przed premierą sprawdzi je prawnik."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Niepełnoletni",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dzieci poniżej 14 lat potrzebują zgody rodzica lub opiekuna. Administrator nie widzi prywatnych treści niepełnoletnich."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sin-conexion",
+   "title": "Bez połączenia",
+   "summary": "Co działa bez internetu i jak działa synchronizacja.",
+   "sections": [
+    {
+     "id": "que-funciona",
+     "title": "Co działa bez internetu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Prawie wszystko: możesz tworzyć, zmieniać i usuwać w każdej sekcji, a plan podróży jest dostępny bez połączenia. Internetu wymagają skanowanie, lokalizacja i mapy, AI, zdjęcia i pliki, ogłoszenia oraz funkcje w czasie rzeczywistym."
+      }
+     ]
+    },
+    {
+     "id": "al-volver",
+     "title": "Po powrocie połączenia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zmiany zapisują się na urządzeniu i wysyłają się same, gdy wróci internet: przy logowaniu, co minutę i zaraz po każdej zmianie. W Ustawienia › Synchronizacja widzisz, ile zostało."
+      }
+     ]
+    },
+    {
+     "id": "conflictos",
+     "title": "Gdy dwie osoby zmienią to samo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Jeśli zmienicie różne pola, łączą się bez pytania. W drobnych sprawach (jak zaznaczenie produktu jako kupionego) wygrywa najnowsza zmiana. Jeśli zmienicie tę samą ważną informację, pojawi się komunikat z wyborem: moja wersja, druga lub obie."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1719 @@
+{
+ "chapters": [
+  {
+   "id": "primeros-pasos",
+   "title": "Getting started",
+   "summary": "Create your account and your first space, and find your way around.",
+   "sections": [
+    {
+     "id": "cuenta",
+     "title": "Create your account",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You can sign up with your email and a password, or sign in with your Google account."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Open Nidaly and choose \"Create account\".",
+        "Enter your name, your email and a password. As you type, a checklist shows what is missing: 10 characters or more, a lowercase letter, an uppercase letter, a number and a symbol.",
+        "Tell us your age: 18 or over, or 14 to 17.",
+        "Follow the welcome: language, what you can do, privacy and the app style. You can skip it and see it again in Settings."
+       ]
+      },
+      {
+       "type": "warn",
+       "text": "Children under 14 do not create their own account: an adult in their family adds them and gives consent as parent or guardian."
+      },
+      {
+       "type": "tip",
+       "text": "If you forget your password, tap \"Forgot your password?\" on the sign-in screen. You will get a code by email to choose a new one."
+      }
+     ]
+    },
+    {
+     "id": "espacio",
+     "title": "Your first space",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A space is the group you share things with: your family, your partner, your flatmates… After creating your account, Nidaly suggests creating the first one."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Choose the type: family or individual.",
+        "Give it a name (for example, \"Home\").",
+        "Done: you are its administrator and can invite the others from My space."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "If someone has invited you, tap \"I have an invitation code\" and enter the code you received by email."
+      }
+     ]
+    },
+    {
+     "id": "moverse",
+     "title": "Finding your way around",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "On your phone, the bottom bar has Home, My fridge and Calendar, the assistant button ✨ in the middle and \"More\" at the end, where everything else is. You can choose its three buttons in Settings › Appearance."
+      },
+      {
+       "type": "p",
+       "text": "On a computer, the bar groups sections into blocks (Organization, Shopping & fridge, Chat & assistant, Finances, Leisure & health, and System) and has a search box that finds sections, tasks, notes, events, trips and products. You can pin the sections you use most to the bar."
+      },
+      {
+       "type": "p",
+       "text": "Chat and My space are also at the top of Home, with a number when there is something new."
+      },
+      {
+       "type": "tip",
+       "text": "In each section, the \"?\" button at the top opens its chapter of this guide."
+      }
+     ]
+    },
+    {
+     "id": "deshacer",
+     "title": "Undo and redo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "After you create, change or delete something, a short message appears with \"Undo\". After undoing, you can \"Redo\"."
+      },
+      {
+       "type": "list",
+       "items": [
+        "On a computer: the ↶ ↷ buttons in the bar, or Ctrl+Z to undo and Ctrl+Y to redo (Cmd on a Mac).",
+        "On a phone: floating buttons at the bottom left while there is something to undo."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The last 20 changes made on that device since you opened the app are remembered."
+      },
+      {
+       "type": "warn",
+       "text": "You cannot undo chat messages already sent, things confirmed by typing a word (deleting the account, resetting your finances), uploaded files or things the app does by itself."
+      }
+     ]
+    },
+    {
+     "id": "estimaciones",
+     "title": "Approximate figures",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Some features calculate figures for you: calories, car fuel consumption, budget suggestions, trip distances, expiry dates read from a photo… They are always marked as approximate."
+      },
+      {
+       "type": "warn",
+       "text": "Nidaly does not give medical, nutritional, veterinary or financial advice. If in doubt, ask a professional."
+      }
+     ]
+    },
+    {
+     "id": "contactar",
+     "title": "Write to the team",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "If you have a question, something isn't working or you have an idea, go to Help › \"Write to the team\", choose the topic and tell us about it."
+      },
+      {
+       "type": "p",
+       "text": "You get an email straight away with the request number. When the Nidaly team replies, the reply goes to that email and you can also see it in Help › \"My requests\", where you can answer."
+      },
+      {
+       "type": "privacy",
+       "text": "To ask for a copy of your data, correct it or delete it, choose the topic \"Privacy and my data\". Requests are deleted automatically one year after the last message."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inicio",
+   "title": "Home",
+   "summary": "Your day at a glance and quick access to everything.",
+   "sections": [
+    {
+     "id": "que-ves",
+     "title": "What you see on Home",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "At the top there is a greeting with your name and the date. Below it, the \"Your day\" card brings together today's events and tasks."
+      },
+      {
+       "type": "p",
+       "text": "The other cards summarise each section: upcoming events, today's tasks, shopping list, things expiring soon, projects, next trip, today's workout and this month's spending. Tap a card to open its section."
+      },
+      {
+       "type": "p",
+       "text": "During a trip, its card shows which day you are on (\"Day 3 of 7\") and the first thing planned for today."
+      }
+     ]
+    },
+    {
+     "id": "accesos",
+     "title": "Shortcuts",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The \"Task\" and \"Note\" buttons create a new one without leaving Home, and \"Shopping\" opens the list. Chat and My space are at the top; your photo opens My profile."
+      }
+     ]
+    },
+    {
+     "id": "personalizar",
+     "title": "Customize Home",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tap the \"Customize home\" button at the top (the cards icon).",
+        "Drag the cards to change their order.",
+        "Hide the ones you don't use with their switch.",
+        "To go back to the start, tap \"Reset\"."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The order is saved on that device."
+      }
+     ]
+    },
+    {
+     "id": "excursion",
+     "title": "The tour",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The first time you reach Home, Nidaly offers a short tour that highlights the main parts. You can decline it, skip it whenever you like or repeat it in Settings › \"Take the tour\"."
+      }
+     ]
+    }
+   ],
+   "section": "/inicio"
+  },
+  {
+   "id": "tareas",
+   "title": "Tasks",
+   "summary": "Things to do, alone or as a family, with due dates, priorities and routines.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Create a task",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tap \"New task\".",
+        "Enter the title and, if you like, some details.",
+        "Choose a due date, priority and who is responsible.",
+        "Decide who sees it: \"Only me\" or \"Everyone in the space\".",
+        "Save."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Tasks are grouped into overdue, today, upcoming, no date and done. Tap the circle to mark one as done."
+      },
+      {
+       "type": "privacy",
+       "text": "By default, tasks are shared with the space. If it is something personal, choose \"Only me\"."
+      }
+     ]
+    },
+    {
+     "id": "rutinas",
+     "title": "Repeating routines",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A task can repeat every day, week or month. When you tick it, it is not left as done: it moves to the next date and the app tells you \"Next time: …\"."
+      },
+      {
+       "type": "tip",
+       "text": "If it repeats monthly on the 31st, in shorter months it moves to the last day."
+      }
+     ]
+    },
+    {
+     "id": "aviso",
+     "title": "Reminder at a set time",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "With the \"Alert\" option, an alert goes off on the due date at the time you choose. It alerts the person assigned to the task or, if there is nobody, whoever created it."
+      }
+     ]
+    },
+    {
+     "id": "proyecto-presupuesto",
+     "title": "Project and budget",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In the task editor you can put it in a project and give it an approximate budget in euros. See the Projects chapter."
+      }
+     ]
+    }
+   ],
+   "section": "/tareas"
+  },
+  {
+   "id": "proyectos",
+   "title": "Projects",
+   "summary": "Group tasks and notes and follow each project's progress.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Create a project",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tap \"New project\".",
+        "Enter the name, details and, if you like, a target date and a budget.",
+        "Choose \"Everyone in the space\" or \"Only me\"."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Once created, it opens straight away so you can add tasks."
+      }
+     ]
+    },
+    {
+     "id": "tareas",
+     "title": "Project tasks",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Inside the project, type a task and press Enter to add it. You can also choose the project from the editor of any task."
+      }
+     ]
+    },
+    {
+     "id": "avance",
+     "title": "Progress",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Progress can be \"From tasks\" (tasks done out of the total, automatic) or \"Manual\", with a slider in steps of 5 %. A finished project always counts as 100 %."
+      }
+     ]
+    },
+    {
+     "id": "presupuesto",
+     "title": "Budget",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Each project and each task can have a budget. In the project you see what its tasks are expected to cost and how much is left or how much you are over."
+      }
+     ]
+    },
+    {
+     "id": "notas",
+     "title": "Project notes",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "With \"New note\" you keep notes inside the project. They are still private by default, like all notes."
+      }
+     ]
+    },
+    {
+     "id": "borrar",
+     "title": "Delete a project",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "When you delete it, you choose whether its tasks stay on their own or are deleted too."
+      }
+     ]
+    }
+   ],
+   "section": "/proyectos"
+  },
+  {
+   "id": "calendario",
+   "title": "Calendar",
+   "summary": "Personal and family events, repeats and reminders.",
+   "sections": [
+    {
+     "id": "vista",
+     "title": "Viewing the calendar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "At the top is the month and below it the agenda for the chosen day. Dots mark days with something on. The calendar also shows trips, the Cooking weekly menu and Pets appointments."
+      }
+     ]
+    },
+    {
+     "id": "crear",
+     "title": "Create an event",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tap \"New event\", or double-tap or double-click a day.",
+        "Enter the title and choose all-day or a start and end time.",
+        "Add a place and details if you like.",
+        "Choose \"Family\" or \"Personal\"."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Only you see \"Personal\"; the whole space sees \"Family\". In a family space, events are family events by default."
+      }
+     ]
+    },
+    {
+     "id": "repetir",
+     "title": "Repeating events",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "An event can repeat every day, week, month or year. Changing or deleting a repeating event affects the whole series; the app warns you first."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Reminders",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Choose an \"Alert\" at the time of the event, or 5, 15 or 30 minutes, 1 hour or 1 day before. Family events alert the whole space; personal ones, only you."
+      }
+     ]
+    }
+   ],
+   "section": "/calendario"
+  },
+  {
+   "id": "recordatorios",
+   "title": "Reminders",
+   "summary": "Standalone reminders for you, for someone in particular or for everyone.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Create a reminder",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tap \"New reminder\".",
+        "Enter the title and, if you like, details.",
+        "Choose the day and time and whether it repeats (every day, week, month or year).",
+        "In a space with more people, choose who it is for."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "They are sorted into past, today, upcoming and done."
+      }
+     ]
+    },
+    {
+     "id": "para-quien",
+     "title": "Who it is for",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "\"Just me\": private (this is selected by default).",
+        "\"Everyone\": everyone in the space sees it and gets the alert.",
+        "\"One person\": you and that person see it; it alerts them, and they can mark it as done but not change it."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "acciones",
+     "title": "Done and snooze",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Mark a reminder as done (if it repeats, it moves to the next time) or snooze it for 1 hour or until tomorrow."
+      }
+     ]
+    },
+    {
+     "id": "como-suenan",
+     "title": "How alerts work",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Alerts are scheduled by each device, so they go off even without internet. On phones and computers they go off with the app closed; on the web, only while the tab is open. Choose which alerts you want in Settings › Notifications, where you can also test one."
+      }
+     ]
+    }
+   ],
+   "section": "/recordatorios"
+  },
+  {
+   "id": "notas",
+   "title": "Notes",
+   "summary": "Private or shared notes, pinned to the top and searchable.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Create a note",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tap \"New note\", write the title and text, and save. You can pin it to the top to always have it to hand."
+      },
+      {
+       "type": "privacy",
+       "text": "Notes are private by default. Only the person who created a note decides whether it is shared with the space."
+      }
+     ]
+    },
+    {
+     "id": "leer",
+     "title": "Reading and editing",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Opening a note shows it for reading (you can select the text). To change it, tap \"Edit\". You can also delete it from there."
+      }
+     ]
+    },
+    {
+     "id": "buscar",
+     "title": "Search",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The search box at the top finds notes by title or text."
+      }
+     ]
+    }
+   ],
+   "section": "/notas"
+  },
+  {
+   "id": "archivos",
+   "title": "Files",
+   "summary": "Keep documents, photos and other files, in folders.",
+   "sections": [
+    {
+     "id": "subir",
+     "title": "Upload a file",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tap the upload button.",
+        "Choose the file (on a phone you can also take a photo or scan a document).",
+        "If you like, move it to a folder."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "You can upload almost anything up to 20 MB: photos, PDFs, Word, Excel, text files, zip files, audio or short videos. Programs (.exe, .apk, .bat…) are not accepted, for security. Photos and PDFs open in the app; everything else is downloaded."
+      },
+      {
+       "type": "privacy",
+       "text": "Each file is private to whoever uploads it, and you can share it with the space."
+      }
+     ]
+    },
+    {
+     "id": "carpetas",
+     "title": "Folders",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Create single-level folders, sort by date or name and use the search box. When you delete a folder, its files are left without a folder."
+      }
+     ]
+    },
+    {
+     "id": "espacio-usado",
+     "title": "Storage used",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The app shows how much the space is using, broken down into Files, chat photos, My car, recipes, studies and pets."
+      }
+     ]
+    },
+    {
+     "id": "viajes",
+     "title": "Trip files",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Booking tickets and trip diary photos are saved automatically in a folder named after the trip."
+      }
+     ]
+    }
+   ],
+   "section": "/archivos"
+  },
+  {
+   "id": "estudios",
+   "title": "Studies",
+   "summary": "Subjects, timetable, exams, grades, notes, flashcards and timer.",
+   "sections": [
+    {
+     "id": "asignaturas",
+     "title": "Subjects",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Create each subject with teacher, room, colour and target grade. You will see the average for each one."
+      },
+      {
+       "type": "privacy",
+       "text": "Everything is private by default. If you share a subject with your family, they see its timetable, exams and grades, but cannot change them. Notes, flashcards and study time are always private."
+      }
+     ]
+    },
+    {
+     "id": "horario",
+     "title": "Timetable",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Add classes for each weekday with start time, end time and room. Today is highlighted."
+      }
+     ]
+    },
+    {
+     "id": "examenes",
+     "title": "Exams and assignments",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Enter the date, time and topics. Each one can have two reminders, from 15 minutes to 3 days before. You will see a countdown (\"In 3 days\")."
+      }
+     ]
+    },
+    {
+     "id": "notas",
+     "title": "Grades",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Enter each grade with \"out of\" (10 by default), term and date. The app calculates the average out of 10 and what you need next time to reach your target."
+      }
+     ]
+    },
+    {
+     "id": "apuntes",
+     "title": "Notes",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Write notes with lists and checkboxes, and add photos of the board or the book (uploading and viewing photos needs a connection). They open for reading; to change them, tap \"Edit\"."
+      }
+     ]
+    },
+    {
+     "id": "tarjetas",
+     "title": "Flashcards",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Create question-and-answer cards. When reviewing, if you know one it moves up a box (reviewed after 1, 2, 4, 8 or 16 days); if not, it goes back to the first. \"Remind me to review\" alerts you on days with cards due."
+      }
+     ]
+    },
+    {
+     "id": "estudiar",
+     "title": "Study timer",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Choose blocks of 15, 25, 45 or 50 minutes with breaks of 5, 10 or 15. It keeps counting even if you change screens and saves the week's time per subject. \"Remind me to study\" creates a daily reminder."
+      }
+     ]
+    }
+   ],
+   "section": "/estudios"
+  },
+  {
+   "id": "compra",
+   "title": "Shopping list",
+   "summary": "Shared lists, catalogue, supermarkets and wish list.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Adding items",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Type the item and press Enter. If you start with a number, it is the quantity: \"2 milk\" adds two. The app recognises the item in the catalogue and gives it a section and emoji; if it doesn't know it, it asks you for the section."
+      },
+      {
+       "type": "p",
+       "text": "When you buy something, tick it. \"Remove bought items\" clears the list."
+      },
+      {
+       "type": "tip",
+       "text": "You can have several lists per space; they are shared with everyone by default."
+      }
+     ]
+    },
+    {
+     "id": "catalogo",
+     "title": "Catalogue",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The \"Catalogue\" button has around 370 items in sections. Tap one to add it and again to remove it. \"My products\" holds the ones you create; with \"Edit\" you change the name, emoji or section."
+      }
+     ]
+    },
+    {
+     "id": "secciones",
+     "title": "Visible sections",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Above the list, choose which sections you want to see. This is remembered on each device."
+      }
+     ]
+    },
+    {
+     "id": "supermercados",
+     "title": "Supermarkets",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Each item can have a supermarket. At the top you choose \"All\" or a specific one: you see its items and those without a supermarket. The app remembers each item's usual supermarket, and you can add your space's own supermarkets."
+      }
+     ]
+    },
+    {
+     "id": "deseos",
+     "title": "Wish list",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In the \"Wishes\" tab you note things you would like: name, link, approximate price and a note. You can share each wish with the space, and others can mark \"I’ll give it\"."
+      },
+      {
+       "type": "privacy",
+       "text": "The person who made the wish cannot see who is going to give it, so the surprise is not spoiled."
+      }
+     ]
+    }
+   ],
+   "section": "/compra"
+  },
+  {
+   "id": "nevera",
+   "title": "My smart fridge",
+   "summary": "What you have at home, where it is and when it expires.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Adding products",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Add each product with quantity, unit, expiry date and where it is: fridge, freezer, pantry or elsewhere. The list is sorted by expiry with colours: expired, today, tomorrow or in a few days."
+      },
+      {
+       "type": "privacy",
+       "text": "My fridge is shared with the whole space."
+      }
+     ]
+    },
+    {
+     "id": "escanear",
+     "title": "Scanning barcodes",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "On a phone, tap scan and point at the barcode. The app looks for the product among those already saved in the space and in Open Food Facts, and fills in the name (and the expiry date if the code includes it)."
+      },
+      {
+       "type": "p",
+       "text": "With \"Read the date from a photo\" (installed app) the app reads the expiry date on the packaging and lets you choose among the dates it finds."
+      },
+      {
+       "type": "warn",
+       "text": "Dates read this way are approximate: always check the label."
+      }
+     ]
+    },
+    {
+     "id": "ticket",
+     "title": "Reading a receipt",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In the installed app, \"Read a receipt\" reads your shopping receipt on the phone itself, without uploading the photo. In \"Check the receipt\" you tick what goes into the fridge, change names and places and, if you like, record the total as an expense in Finances."
+      }
+     ]
+    },
+    {
+     "id": "gastar",
+     "title": "Using up and restocking",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Use one\" takes off one unit; when it runs out, it offers to add it to the shopping list. \"Add to shopping\" sends it to the list."
+      }
+     ]
+    },
+    {
+     "id": "escaneados",
+     "title": "Scanned products",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "From the button at the top you see saved products with their brand, package size and calories. With \"More information\" you see ingredients, allergens and nutrients from Open Food Facts."
+      },
+      {
+       "type": "warn",
+       "text": "Open Food Facts data may contain errors and is not medical or nutritional advice. Always check the label, especially if there are allergies."
+      }
+     ]
+    }
+   ],
+   "section": "/stock"
+  },
+  {
+   "id": "cocina",
+   "title": "Cooking",
+   "summary": "Recipes, weekly menu and what you are missing to cook.",
+   "sections": [
+    {
+     "id": "recetas",
+     "title": "Recipes",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Recipes\" has yours and Nidaly's. Search by name or ingredient. A Nidaly recipe can be copied to \"My recipes\" so you can change it."
+      },
+      {
+       "type": "p",
+       "text": "To create one, add a name, photo, servings, ingredients and steps."
+      },
+      {
+       "type": "privacy",
+       "text": "Your recipes are shared with the space by default, like a family recipe book; each one can be made private."
+      }
+     ]
+    },
+    {
+     "id": "menu",
+     "title": "Weekly menu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "From Monday to Sunday, choose breakfast, lunch, afternoon snack and dinner with a recipe or free text. The menu also appears in the calendar."
+      }
+     ]
+    },
+    {
+     "id": "faltan",
+     "title": "Adding what's missing to the shopping list",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Add what's missing to shopping\" compares the ingredients with My fridge and adds only what is missing, without repeating what is already on the list. You can check it first."
+      }
+     ]
+    },
+    {
+     "id": "cocinar",
+     "title": "Cooking mode",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "It shows one step at a time in large print, with the screen always on and timers. When you finish, \"I cooked it\" suggests what to take out of My fridge and only changes what you leave ticked."
+      }
+     ]
+    }
+   ],
+   "section": "/cocina"
+  },
+  {
+   "id": "mercado",
+   "title": "Marketplace",
+   "summary": "Second-hand classified ads between individuals.",
+   "sections": [
+    {
+     "id": "que-es",
+     "title": "What the marketplace is",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "It is a noticeboard: each person posts their things and anyone interested writes to them. Nidaly does not sell, does not take payments, does not check the products and does not take part in the sale."
+      },
+      {
+       "type": "warn",
+       "text": "Check the item in person before paying, do not pay in advance or online, and never give out passwords or bank details."
+      }
+     ]
+    },
+    {
+     "id": "publicar",
+     "title": "Post an ad",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Accept the rules the first time.",
+        "Tap post and choose the category.",
+        "Add up to 8 photos, a title, a description and a price (or free or negotiable).",
+        "Post it. If the text looks doubtful, it waits for the moderation team to review it."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "You cannot include phone numbers, emails or links. Others see only your first name, your town and how long you have used Nidaly."
+      }
+     ]
+    },
+    {
+     "id": "buscar",
+     "title": "Search and chat",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In \"Search\" you filter by category; save what you like in \"Favourites\". Write to the seller from the ad: conversations are in \"Messages\", separate from the family chat."
+      }
+     ]
+    },
+    {
+     "id": "mis-anuncios",
+     "title": "My ads",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "An ad lasts 60 days. You can renew it, reserve it, mark it as sold, edit it or delete it."
+      }
+     ]
+    },
+    {
+     "id": "seguridad",
+     "title": "Report and block",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "If something is wrong, use \"Report\" on the ad or in the conversation, and block anyone you want. Moderators cannot read your messages."
+      }
+     ]
+    }
+   ],
+   "section": "/mercado"
+  },
+  {
+   "id": "economia",
+   "title": "Finances",
+   "summary": "Accounts, transactions, budgets, recurring expenses and savings jars.",
+   "sections": [
+    {
+     "id": "cuentas",
+     "title": "Accounts",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In \"Accounts\", create each account with its opening balance. You can share it with specific people in the space with \"View\" or \"Add\"."
+      },
+      {
+       "type": "privacy",
+       "text": "Finances are private by default. Never enter account or card numbers: Nidaly does not need them and has no place for them."
+      }
+     ]
+    },
+    {
+     "id": "movimientos",
+     "title": "Transactions",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Record expenses and income with amount, category, date and account. \"Transactions\" shows the month with income, expenses and the difference; \"Summary\" shows spending by category and the last 6 months."
+      }
+     ]
+    },
+    {
+     "id": "presupuestos",
+     "title": "Budgets and suggestions",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Set a monthly limit per category: you will see a coloured warning at 80 % and when you go over. The \"Suggestions\" card proposes budgets based on what you spend, and the \"My budget plan\" questionnaire helps you balance income, recurring expenses and savings."
+      },
+      {
+       "type": "warn",
+       "text": "Suggestions are approximate and are not financial advice."
+      }
+     ]
+    },
+    {
+     "id": "fijos",
+     "title": "Recurring expenses",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Record expenses or income that repeat (weekly, monthly or yearly). They are recorded automatically when due and can alert you on the day or a few days before."
+      }
+     ]
+    },
+    {
+     "id": "importar",
+     "title": "Import from your bank",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "With the import button you can read a CSV or Excel (.xlsx) file downloaded from your bank. The file is read on your device and is not uploaded. The app does not repeat what has already been imported and warns you about possible duplicates."
+      },
+      {
+       "type": "p",
+       "text": "If something you recorded by hand does not match what the bank charged, the app lets you choose: use the bank's amount, keep yours or say they are different expenses."
+      }
+     ]
+    },
+    {
+     "id": "banco",
+     "title": "Bank connection",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "If your account allows it, you can connect your bank through an authorised service to bring in transactions without typing them. It is read-only, the permission lasts up to 180 days and you can remove it whenever you like. In Finance settings you choose how often they are fetched."
+      },
+      {
+       "type": "privacy",
+       "text": "Nidaly never stores your bank passwords or account numbers. Minors cannot connect banks."
+      }
+     ]
+    },
+    {
+     "id": "huchas",
+     "title": "Savings jars",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "A savings jar is an account with a goal and, if you like, a date. You will see what you have saved, what is left and how much to set aside each month. \"Add money\" records income in it; Nidaly does not move real money."
+      }
+     ]
+    },
+    {
+     "id": "reiniciar",
+     "title": "Reset your finances",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In Finance settings, \"Reset finances\" deletes whatever you choose of your own data. It first offers to download your data and you must type RESET."
+      }
+     ]
+    }
+   ],
+   "section": "/economia"
+  },
+  {
+   "id": "viajes",
+   "title": "Travel",
+   "summary": "Itinerary, places, map, bookings, diary, expenses and packing.",
+   "sections": [
+    {
+     "id": "crear",
+     "title": "Create a trip",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Tap \"New trip\".",
+        "Enter a name, destination and dates (or leave it without dates).",
+        "Add a budget if you like.",
+        "Choose who you share it with: each person can \"View\" or \"Edit\"."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "A trip is only seen by whoever creates it and the people they add."
+      }
+     ]
+    },
+    {
+     "id": "itinerario",
+     "title": "Day-by-day itinerary",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Each day has its plans: sightseeing, transport, accommodation, food or other, with time, place and notes. You can move them to another day and change their order. The itinerary can be viewed offline."
+      }
+     ]
+    },
+    {
+     "id": "sitios-mapa",
+     "title": "Places to see and map",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Note ideas without a day in \"Places to see\" and move them to a day whenever you like. To set a point, tap the map, use your location or paste a Google Maps link. The day's map joins the places in order, with approximate straight-line distances; \"Sort by distance\" suggests a shorter order."
+      },
+      {
+       "type": "privacy",
+       "text": "The map does not load until you ask: first you are told that OpenStreetMap receives the area and the device's internet address."
+      }
+     ]
+    },
+    {
+     "id": "reservas-diario",
+     "title": "Bookings and diary",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Keep flights, hotels, trains or tickets with their code, dates and attached tickets. A booking can be \"only me\". In the \"Trip journal\" everyone writes about each day, with photos."
+      }
+     ]
+    },
+    {
+     "id": "gastos",
+     "title": "Trip expenses",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Add expense\" creates a Finances transaction linked to the trip, and the budget bar shows what has been spent."
+      },
+      {
+       "type": "p",
+       "text": "In shared trips, \"Shared expenses\" tracks who paid for what and suggests the fewest payments to settle up. \"Mark as paid\" only records it: Nidaly does not move money."
+      }
+     ]
+    },
+    {
+     "id": "equipaje-chat",
+     "title": "Packing and chat",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Packing has a shared list and one just for you, with templates to get started. In a shared trip, \"Trip chat\" opens a group with everyone going."
+      }
+     ]
+    }
+   ],
+   "section": "/viajes"
+  },
+  {
+   "id": "coche",
+   "title": "My car",
+   "summary": "Maintenance, refuelling, parking and car documents.",
+   "sections": [
+    {
+     "id": "anadir",
+     "title": "Add a car",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Create its profile with name, number plate, mileage, body type and colour (or your own photo). At the top you will see at a glance what is due next."
+      },
+      {
+       "type": "privacy",
+       "text": "The car is shared with the space by default and can be made private."
+      }
+     ]
+    },
+    {
+     "id": "mantenimiento",
+     "title": "Maintenance and reminders",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Record MOT/inspection, insurance, road tax, service, oil or tyres by date or by mileage. A bar shows what is left and alerts you 30 days before, 7 days before and on the day. \"Done\" saves it in the history and moves on to the next time."
+      }
+     ]
+    },
+    {
+     "id": "repostajes",
+     "title": "Refuelling and expenses",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Record refuelling or charging with litres or kWh and price. The app calculates average consumption (approximate) and what you have spent this month and this year. Each expense can also be sent to Finances."
+      }
+     ]
+    },
+    {
+     "id": "aparcar",
+     "title": "Where did I park?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tap \"Parked here\" and note the street, floor or space, or a photo. \"Use my current location\" saves the exact point; your location is only requested when you tap it. \"Not here anymore\" removes it."
+      }
+     ]
+    },
+    {
+     "id": "papeles",
+     "title": "Car documents",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Keep the registration certificate, technical data sheet, insurance or inspection with a photo, scan or PDF and its expiry date."
+      },
+      {
+       "type": "warn",
+       "text": "For driving, the official documents are always the ones that count."
+      }
+     ]
+    }
+   ],
+   "section": "/coche"
+  },
+  {
+   "id": "mascotas",
+   "title": "Pets",
+   "summary": "Profiles, daily schedule, appointments, weight and documents for each pet.",
+   "sections": [
+    {
+     "id": "ficha",
+     "title": "Pet profile",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Create the profile with photo, species, breed, date of birth, microchip, allergies and vet (with a call button)."
+      },
+      {
+       "type": "privacy",
+       "text": "Pets are shared with the space by default and can be made private."
+      }
+     ]
+    },
+    {
+     "id": "hoy",
+     "title": "Today's schedule",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Add meals, walks and medicines at their times. Anyone in the family can tap \"Done\" and everyone sees who did it and when."
+      }
+     ]
+    },
+    {
+     "id": "citas",
+     "title": "Appointments and vaccines",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Add vet visits, vaccines, deworming, medicines or grooming, with date and repeat. \"Done\" saves it in the history (with its cost, which you can send to Finances) and moves on to the next time. Appointments also appear in the calendar."
+      }
+     ]
+    },
+    {
+     "id": "peso",
+     "title": "Weight, history and documents",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Record the weight to see its chart, check the history with the year's spending and keep the vaccination record or insurance."
+      },
+      {
+       "type": "warn",
+       "text": "Nidaly does not give veterinary advice."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Alerts",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "With each pet's bell you decide whether it alerts you. By default it only alerts whoever added the pet."
+      }
+     ]
+    }
+   ],
+   "section": "/mascotas"
+  },
+  {
+   "id": "deporte",
+   "title": "Fitness and nutrition",
+   "summary": "Workouts, meals, weight, streaks, challenges and routes.",
+   "sections": [
+    {
+     "id": "consentimiento",
+     "title": "Before you start",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The first time, the app explains what is stored and asks for your permission, because this is health data."
+      },
+      {
+       "type": "privacy",
+       "text": "Only you see it; not even the administrator. You can withdraw your permission and delete all your health data whenever you like."
+      }
+     ]
+    },
+    {
+     "id": "entrenos",
+     "title": "Workouts",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Record completed workouts (type, day, minutes, intensity and notes) or plan upcoming ones and mark them as done. The app suggests calories burned with a general formula; you can enter the figure from your watch."
+      }
+     ]
+    },
+    {
+     "id": "comidas-peso",
+     "title": "Meals and weight",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Record what you eat at breakfast, lunch, snacks and dinner, with calories entered by hand or with the phone scanner. In \"Weight\" you see the latest, the change over 30 days and the chart."
+      },
+      {
+       "type": "warn",
+       "text": "Calories are approximate and are not medical data or nutritional advice. If you have health concerns, ask a professional."
+      }
+     ]
+    },
+    {
+     "id": "resumen",
+     "title": "Summary, streaks and records",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The summary shows the week against your goals, your streaks of days and weeks training and your personal records. When you beat one, you see \"New record!\"."
+      }
+     ]
+    },
+    {
+     "id": "rutas",
+     "title": "Record a route",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In \"Workouts\", \"Record route\" measures time, distance and pace with GPS, and on a phone keeps going with the screen off. When you finish, it is saved as a workout. Only you see the route."
+      }
+     ]
+    },
+    {
+     "id": "retos",
+     "title": "Challenges",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Create a challenge with people from your space or friends (for example, 5 workouts in a week). Each person accepts before joining, and the others only see progress in the challenge, never your workouts, calories or weight."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Children",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "For the Child role, the calorie counter and weight log are off by default and the administrator can turn them on. Weight and calorie goals do not exist for minors."
+      }
+     ]
+    }
+   ],
+   "section": "/deporte"
+  },
+  {
+   "id": "chat",
+   "title": "Chat",
+   "summary": "Space conversations, groups, friends and photos.",
+   "sections": [
+    {
+     "id": "conversaciones",
+     "title": "Conversations",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The space's general group is always at the top. With \"New conversation\" you open a private one with someone in the space or a named group. Messages can be written offline and are sent when you are back online."
+      },
+      {
+       "type": "privacy",
+       "text": "Only the people in a conversation can read its messages. The administrator cannot read them."
+      }
+     ]
+    },
+    {
+     "id": "mensajes",
+     "title": "Messages and photos",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "On a computer, Enter sends and Shift+Enter adds a new line. You can copy a message or \"Delete for everyone\". Photos are reduced before sending and their hidden data (location and phone model) is removed; sending them needs a connection."
+      }
+     ]
+    },
+    {
+     "id": "grupos",
+     "title": "Groups",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You can see the members, add people, rename, mute or leave. You cannot leave the general group: you mute it."
+      }
+     ]
+    },
+    {
+     "id": "amigos",
+     "title": "Friends",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The people icon at the top opens \"Friends\". Share your code with someone outside the space; once they accept the request, you can chat. You can remove or block a friend. Children's friendships are approved first by an administrator, who does not read their messages."
+      }
+     ]
+    }
+   ],
+   "section": "/chat"
+  },
+  {
+   "id": "asistente",
+   "title": "AI assistant",
+   "summary": "Ask questions or request changes by typing; you always confirm.",
+   "sections": [
+    {
+     "id": "que-es",
+     "title": "What it is",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The assistant is an artificial intelligence (Claude, by Anthropic). It can look up your tasks, shopping, fridge, notes, calendar, finances, trips and more, and suggest changes. It can make mistakes."
+      },
+      {
+       "type": "privacy",
+       "text": "It only sees what you can see. It does not see chats or your health data. Before your first message it explains what is sent to the AI."
+      }
+     ]
+    },
+    {
+     "id": "usar",
+     "title": "How to use it",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Type what you need, for example \"add milk and bread to the shopping list\" or \"what do I have tomorrow?\". Each suggested change appears on a card with \"Confirm\" or \"Don't do it\"; nothing changes without your permission. Anything created can be undone as usual."
+      }
+     ]
+    },
+    {
+     "id": "limites",
+     "title": "Limits",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The conversation is not saved: it is deleted when you leave. There is a number of messages per person per day. The assistant never invites or removes people, or changes roles or permissions. It is turned off for children."
+      },
+      {
+       "type": "warn",
+       "text": "Answers are approximate and are not medical, legal or financial advice."
+      }
+     ]
+    }
+   ],
+   "section": "/asistente"
+  },
+  {
+   "id": "mi-espacio",
+   "title": "My space",
+   "summary": "Who you share with, invitations, roles and permissions.",
+   "sections": [
+    {
+     "id": "espacios",
+     "title": "Your spaces",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You can have several separate spaces (Family, Partner, Friends, Shared flat, Work or Other), each with its own people, lists and permissions. Switch between them with a tap."
+      }
+     ]
+    },
+    {
+     "id": "invitar",
+     "title": "Invite someone",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Nobody adds another person to a space by hand. There are two ways to invite:"
+      },
+      {
+       "type": "list",
+       "items": [
+        "By email: enter their email and choose the role. They receive a code that expires in 7 days.",
+        "With a QR code: create a single-use QR code (15 minutes by default). The person scans it from Nidaly, or types the code below it, and you accept or reject their request."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "To join, the other person goes to My space › \"Join with a code or QR\"."
+      }
+     ]
+    },
+    {
+     "id": "roles",
+     "title": "Roles",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Administrator: manages the space, invitations and permissions.",
+        "Adult: uses everything according to permissions.",
+        "Child: minors; some things are off by default.",
+        "Guest: limited access; never sees finances."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The administrator can hand over the role to another adult with \"Make admin\"."
+      }
+     ]
+    },
+    {
+     "id": "permisos",
+     "title": "Permissions",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The administrator decides, for each role, which sections are visible and in which ones people can create or edit, and can change this for just one person. \"Back to their role's permissions\" undoes it. Anything not visible disappears from the menus and the server does not hand it over either."
+      },
+      {
+       "type": "privacy",
+       "text": "Each adult decides whether the administrator can see their private content. The administrator never sees minors' private content or reads chats."
+      }
+     ]
+    },
+    {
+     "id": "salir",
+     "title": "Leave or move",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Anyone who is not an administrator can leave a space. The administrator can suggest that someone move to another space they also manage, and that person accepts in their own Nidaly."
+      }
+     ]
+    }
+   ],
+   "section": "/mi-espacio"
+  },
+  {
+   "id": "dispositivos",
+   "title": "Devices",
+   "summary": "Where you have signed in and how to sign out remotely.",
+   "sections": [
+    {
+     "id": "lista",
+     "title": "Your devices",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You see the devices where you have signed in, which one is the current one and when each was last online. You can give them names."
+      }
+     ]
+    },
+    {
+     "id": "cerrar",
+     "title": "Sign out on another device",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tap \"Sign out\" on one or \"Sign out everywhere else\". The signed-out device notices within 10 minutes, ends the session and deletes its local data."
+      },
+      {
+       "type": "tip",
+       "text": "If you lose your phone, sign it out from here and change your password."
+      }
+     ]
+    }
+   ],
+   "section": "/dispositivos"
+  },
+  {
+   "id": "ajustes",
+   "title": "Settings",
+   "summary": "Profile, appearance, language, notifications, security, sync and account.",
+   "sections": [
+    {
+     "id": "perfil",
+     "title": "My profile",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Change your photo and your name. You can also give nicknames to the people in your space (\"My aunt\"): only you see them."
+      }
+     ]
+    },
+    {
+     "id": "apariencia",
+     "title": "Appearance and language",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Choose the style (Aurora, Light bento or Neon graphite), light, dark or system mode, and the buttons on the phone's bottom bar. In \"Language\" you choose among 7 languages or the device's. It is saved in your profile."
+      }
+     ]
+    },
+    {
+     "id": "notificaciones",
+     "title": "Notifications",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Turn on alerts on this device, choose which types you want (reminders, tasks, events, studies, car, pets…) and test one."
+      }
+     ]
+    },
+    {
+     "id": "seguridad",
+     "title": "Security",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Change your password.",
+        "Two-step verification: with a code app (such as Google Authenticator). When you turn it on you get 8 recovery codes; keep them safe, they are only shown once.",
+        "Lock the app with fingerprint, face or Windows Hello, on each device (not on the web)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sincronizacion",
+     "title": "Sync and conflicts",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Here you see whether everything is up to date or there are pending changes. \"Sync now\" sends them straight away. If the server rejects a change, \"See the changes that weren't accepted\" tells you why and lets you retry or discard it."
+      },
+      {
+       "type": "p",
+       "text": "If two people change the same thing at the same time, a conflict appears: you choose my version, the other one or both."
+      }
+     ]
+    },
+    {
+     "id": "cuenta",
+     "title": "Your account",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult."
+      }
+     ]
+    },
+    {
+     "id": "mas",
+     "title": "Privacy, legal and welcome",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Privacy and permissions\" shows what you can do in each section and the activity history. \"Legal notices and terms\" gathers the app's notices (provisional summary). You can also see the welcome again or take the tour."
+      }
+     ]
+    }
+   ],
+   "section": "/ajustes"
+  },
+  {
+   "id": "privacidad",
+   "title": "Privacy and your data",
+   "summary": "Who sees what, history, your rights and where data is stored.",
+   "sections": [
+    {
+     "id": "por-defecto",
+     "title": "What is private by default",
+     "blocks": [
+      {
+       "type": "list",
+       "items": [
+        "Private: notes, finances, health (sport and nutrition), study notes and personal calendar events.",
+        "Shared with the space: tasks, shopping, My fridge, recipes, cars, pets and family calendar events."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Almost everything can be changed item by item."
+      }
+     ]
+    },
+    {
+     "id": "historial",
+     "title": "Activity history",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "It records who did what and when, without the content; for private items, not even which item it was. The administrator sees the whole space's history and each person sees their own. It is deleted after 3 months."
+      }
+     ]
+    },
+    {
+     "id": "derechos",
+     "title": "Your rights",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You can download your data at any time and delete your account from Settings › Your account. Data is stored in the European Union."
+      },
+      {
+       "type": "warn",
+       "text": "The legal texts are being prepared and will be reviewed by a lawyer before launch."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Minors",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Children under 14 need the consent of their parent or guardian. The administrator does not see minors' private content."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sin-conexion",
+   "title": "Offline",
+   "summary": "What works without internet and how syncing works.",
+   "sections": [
+    {
+     "id": "que-funciona",
+     "title": "What works without internet",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Almost everything: you can create, change and delete in every section, and trip itineraries can be viewed offline. Scanning, locations and maps, the AI, photos and files, the marketplace and real-time features need internet."
+      }
+     ]
+    },
+    {
+     "id": "al-volver",
+     "title": "When you are back online",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Changes are saved on your device and sent automatically when the internet comes back: when you sign in, every minute and right after each change. In Settings › Sync you see how many are left."
+      }
+     ]
+    },
+    {
+     "id": "conflictos",
+     "title": "If two people change the same thing",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "If you change different fields, they are merged without asking. For minor things (such as ticking an item as bought) the most recent change wins. If you change the same important detail, a message lets you choose: my version, the other one or both."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

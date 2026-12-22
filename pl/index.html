@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nidaly · Dom zorganizowany wspólnie</title>
+<meta name="description" content="Zadania, zakupy, kalendarz, lodówka, wydatki i czat rodzinny w jednej aplikacji. Działa bez internetu, a dane są przechowywane w Europie.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F2FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0D17" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="es" href="https://nidaly-app.github.io/es/index.html">
+<link rel="alternate" hreflang="en" href="https://nidaly-app.github.io/en/index.html">
+<link rel="alternate" hreflang="fr" href="https://nidaly-app.github.io/fr/index.html">
+<link rel="alternate" hreflang="it" href="https://nidaly-app.github.io/it/index.html">
+<link rel="alternate" hreflang="zh" href="https://nidaly-app.github.io/zh/index.html">
+<link rel="alternate" hreflang="pl" href="https://nidaly-app.github.io/pl/index.html">
+<link rel="alternate" hreflang="ru" href="https://nidaly-app.github.io/ru/index.html">
+<link rel="alternate" hreflang="x-default" href="https://nidaly-app.github.io/">
+<link rel="preload" href="../fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body data-page="index">
+<a class="skip" href="#main">Przejdź do treści</a>
+<div class="banner" role="note">Nidaly jest w fazie rozwoju i nie jest jeszcze dostępna publicznie.</div>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="index.html" aria-label="Nidaly, przejdź na stronę główną">
+      <img src="../icon.svg" alt="" width="36" height="36"><span>Nidaly</span>
+    </a>
+    <nav class="nav" aria-label="Główne">
+      <ul id="nav-list">
+        <li><a href="index.html#dentro" data-nav="index">Funkcje</a></li>
+        <li><a href="download.html" data-nav="download">Pobierz</a></li>
+        <li><a href="news.html" data-nav="news">Aktualności</a></li>
+        <li><a href="contact.html" data-nav="contact">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="top-actions">
+      <details class="langs">
+        <summary aria-label="Język"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span>PL</span></summary>
+        <ul><li><a href="../es/index.html" lang="es" hreflang="es">Español</a></li><li><a href="../en/index.html" lang="en" hreflang="en">English</a></li><li><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="../it/index.html" lang="it" hreflang="it">Italiano</a></li><li><a href="../zh/index.html" lang="zh" hreflang="zh">中文</a></li><li><a href="../pl/index.html" lang="pl" hreflang="pl" aria-current="true">Polski</a></li><li><a href="../ru/index.html" lang="ru" hreflang="ru">Русский</a></li></ul>
+      </details>
+      <a class="btn btn-small" href="../app/">Zaloguj się</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1>Dom zorganizowany wspólnie.</h1>
+      <p class="lead">Zadania, zakupy, kalendarz, lodówka, wydatki i czat rodzinny w jednej aplikacji. Działa bez internetu, a twoje dane są przechowywane w Europie.</p>
+      <div class="ctas">
+        <a class="btn" href="download.html">Pobierz Nidaly</a>
+        <a class="btn btn-ghost" href="../app/">Wejdź do mojej przestrzeni</a>
+      </div>
+      <p class="hint">Dotknij komórki plastra miodu, aby zobaczyć, do czego służy.</p>
+    </div>
+    <div class="hive-wrap"><div class="hive" role="group" aria-label="Niektóre sekcje Nidaly"><div class="cell core pos-c" aria-hidden="true"><img src="../icon.svg" alt="" width="64" height="64"></div><button class="cell c-primary pos-0" type="button" data-cell="tasks" aria-pressed="true" data-desc="Rutyny, które powtarzają się same, i powiadomienie o wybranej godzinie." style="--i:1"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Zadania</span></button><button class="cell c-cool pos-1" type="button" data-cell="shopping" aria-pressed="false" data-desc="Jedna lista dla całego domu, uporządkowana według działów sklepu." style="--i:2"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h11l2-8H6.2"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg><span>Zakupy</span></button><button class="cell c-warm pos-2" type="button" data-cell="calendar" aria-pressed="false" data-desc="Osobiste widzisz tylko ty; rodzinne cała przestrzeń." style="--i:3"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Kalendarz</span></button><button class="cell c-sun pos-3" type="button" data-cell="fridge" aria-pressed="false" data-desc="Co jest w domu i co wkrótce traci ważność, ze skanerem kodów kreskowych." style="--i:4"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M6 9.5h12M9 5.5v2M9 12.5v3"/></svg><span>Lodówka</span></button><button class="cell c-primary pos-4" type="button" data-cell="chat" aria-pressed="false" data-desc="Rodzinne wiadomości, które czytają tylko uczestnicy rozmowy." style="--i:5"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span>Czat</span></button><button class="cell c-cool pos-5" type="button" data-cell="economy" aria-pressed="false" data-desc="Konta, budżety i skarbonki, domyślnie prywatne." style="--i:6"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M16 15h2"/></svg><span>Wydatki</span></button></div><p class="hive-caption" aria-live="polite"><strong id="hive-name">Zadania</strong> <span id="hive-desc">Rutyny, które powtarzają się same, i powiadomienie o wybranej godzinie.</span></p></div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="dia">
+  <div class="wrap two-col">
+    <div class="col-head">
+      <h2 id="dia">Dzień z Nidaly</h2>
+      <p>Tak wpasowuje się w zwykły rodzinny tydzień.</p>
+    </div>
+    <ol class="day"><li><time>07:45</time><p>Dzwoni przypomnienie o tabletce dla psa. Kto ją poda, zaznacza to, a reszta to widzi.</p></li><li><time>10:30</time><p>Ktoś z pracy dopisuje „mleko”. Pojawia się na twojej liście, zanim wyjdziesz.</p></li><li><time>13:15</time><p>W sklepie nie ma zasięgu: i tak zaznaczasz kupione rzeczy, a wszystko synchronizuje się po powrocie sygnału.</p></li><li><time>18:00</time><p>Nidaly ostrzega, że jogurty jutro tracą ważność, i bierze to pod uwagę, proponując menu.</p></li><li><time>21:30</time><p>Przeglądacie tydzień w kalendarzu i dzielicie się sobotnimi obowiązkami.</p></li></ol>
+  </div>
+</section>
+
+<section class="band band-ink" aria-labelledby="priv">
+  <div class="wrap">
+    <h2 id="priv" class="big">Co prywatne, zostaje prywatne.</h2>
+    <p class="lead narrow">Nidaly od początku projektowano tak, by spełniała RODO i hiszpańskie prawo o ochronie danych.</p>
+    <div class="facts"><div class="fact"><h3>Dane w Unii Europejskiej</h3><p>Serwery, na których są twoje informacje, znajdują się w UE.</p></div><div class="fact"><h3>Każdy decyduje, czym się dzieli</h3><p>Notatki i wydatki są domyślnie prywatne. Administrator nie czyta czatów ani prywatnych treści dzieci.</p></div><div class="fact"><h3>Bez reklam</h3><p>Nie wyświetlamy reklam i nikomu nie sprzedajemy danych.</p></div><div class="fact"><h3>Twoje konto należy do ciebie</h3><p>Pobierz wszystkie dane lub usuń konto, kiedy chcesz, w ustawieniach.</p></div></div>
+  </div>
+</section>
+
+<section class="band" id="dentro" aria-labelledby="dentro-t">
+  <div class="wrap two-col">
+    <div class="col-head">
+      <h2 id="dentro-t">Wszystko, co jest w środku</h2>
+      <p>Ponad dwadzieścia sekcji. Administrator przestrzeni decyduje, które widzi każda osoba.</p>
+    </div>
+    <ul class="modules"><li>Start z twoim dniem</li><li>Zadania i rutyny</li><li>Projekty</li><li>Kalendarz</li><li>Przypomnienia</li><li>Notatki</li><li>Pliki</li><li>Nauka</li><li>Lista zakupów</li><li>Moja inteligentna lodówka</li><li>Kuchnia i menu tygodnia</li><li>Wydatki i budżety</li><li>Podróże</li><li>Mój samochód</li><li>Zwierzęta</li><li>Sport i odżywianie</li><li>Czat i znajomi</li><li>Asystent AI (wkrótce)</li><li>Moja przestrzeń i uprawnienia</li><li>Urządzenia</li><li>Pomoc na każdym ekranie</li><li>7 języków</li></ul>
+  </div>
+</section>
+
+<section class="band band-soft" aria-labelledby="plat">
+  <div class="wrap two-col">
+    <div class="col-head">
+      <h2 id="plat">Na wszystkich twoich urządzeniach</h2>
+      <p>Jedno konto na telefon, komputer i przeglądarkę. To, co zmienisz na jednym, pojawi się na pozostałych.</p>
+      <a class="btn" href="download.html">Zobacz wersje</a>
+    </div>
+    <div>
+      <h3 class="list-title">Najnowsze aktualności</h3>
+      <div class="news-list compact" data-news-limit="3" aria-live="polite"></div>
+      <a class="more" href="news.html">Zobacz wszystkie aktualności</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <div>
+      <a class="brand" href="index.html"><img src="../icon.svg" alt="" width="28" height="28"><span>Nidaly</span></a>
+      <p>Organizacja osobista i rodzinna, stworzona w Hiszpanii.</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="download.html">Pobierz</a></li>
+      <li><a href="news.html">Aktualności</a></li>
+      <li><a href="contact.html">Kontakt</a></li>
+      <li><a href="legal.html">Informacje prawne</a></li>
+      <li><a href="privacy.html">Prywatność</a></li>
+    </ul>
+    <p class="foot-copy">© 2026 Nidaly</p>
+  </div>
+</footer>
+<script>window.NIDALY={"lang": "pl", "page": "index", "url": "https://cxagclsjvvoolyvhcfgn.supabase.co", "key": "sb_publishable_-C0ME55gvHzdkxgFJDIPUg_2NFZe0KS", "t": {"hive_hint": "Dotknij komórki plastra miodu, aby zobaczyć, do czego służy.", "news_empty": "Nie ma jeszcze aktualności. Zajrzyj wkrótce.", "news_error": "Nie udało się wczytać aktualności. Sprawdź połączenie i odśwież stronę.", "news_loading": "Wczytywanie…", "news_back": "Wszystkie aktualności", "news_read": "Czytaj dalej", "dl_open_web": "Otwórz w przeglądarce", "dl_ready": "Gotowa do użycia", "dl_get": "Pobierz", "dl_soon": "Wkrótce", "dl_version": "Wersja {v}", "dl_date": "Wydana {d}", "dl_notes": "Nowości", "dl_history": "Poprzednie wersje", "dl_yours_is": "Wygląda na to, że używasz: {pf}.", "dl_store_ios": "Zobacz w App Store", "ct_sending": "Wysyłanie…", "ct_send": "Wyślij wiadomość", "ct_ok_title": "Wiadomość wysłana", "ct_ok_body": "Numer twojego zgłoszenia to {n}. Wysłaliśmy kopię na adres {email} i tam przyjdzie odpowiedź.", "ct_err_fields": "Sprawdź zaznaczone pola.", "ct_err_email": "Wpisz poprawny e-mail, na przykład imie@poczta.pl.", "ct_err_short": "Napisz co najmniej 10 znaków.", "ct_err_consent": "Zaznacz pole, abyśmy mogli ci odpowiedzieć.", "ct_err_name": "Wpisz swoje imię.", "ct_err_rate": "Wysłałeś kilka wiadomości pod rząd. Poczekaj chwilę i spróbuj ponownie.", "ct_err_network": "Nie udało się wysłać. Sprawdź połączenie i spróbuj ponownie.", "ct_ok_follow": "Zobacz moje zgłoszenie", "tk_title": "Zgłoszenie {n}", "tk_status_open": "Otwarte", "tk_status_answered": "Z odpowiedzią", "tk_status_closed": "Zamknięte", "tk_you": "Ty", "tk_team": "Zespół Nidaly", "tk_reply_send": "Wyślij odpowiedź", "tk_closed_note": "To zgłoszenie jest zamknięte. Jeśli potrzebujesz czegoś jeszcze, napisz nową wiadomość.", "tk_not_found": "Ten link jest nieprawidłowy albo zgłoszenie zostało już usunięte.", "tk_sent": "Odpowiedź wysłana.", "tk_loading": "Wczytywanie zgłoszenia…", "pf_web": "Przeglądarka", "pf_android": "Android", "pf_ios": "iPhone i iPad", "pf_windows": "Windows", "pf_macos": "Mac"}};</script>
+<script src="../site.js" defer></script>
+</body>
+</html>

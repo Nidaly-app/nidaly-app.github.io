@@ -1,72 +1,13 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
+<html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nidaly · Organización personal y familiar</title>
-<meta name="description" content="Nidaly es una app de organización personal y familiar en desarrollo en España.">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<style>
-  :root { --violeta:#6F5EF2; --texto:#2E2622; --suave:#5d5550; --fondo:#F1F2F4; --tarjeta:#ffffff; }
-  @media (prefers-color-scheme: dark) {
-    :root { --texto:#ECEAF5; --suave:#B9B5C9; --fondo:#0B0D17; --tarjeta:#151827; }
-  }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.6; }
-  main { max-width:720px; margin:0 auto; padding:56px 24px 40px; }
-  header { display:flex; align-items:center; gap:14px; margin-bottom:32px; }
-  header img { width:56px; height:56px; }
-  header span { font-size:1.9rem; font-weight:700; letter-spacing:-0.01em; }
-  h1 { font-size:1.6rem; line-height:1.3; margin:0 0 12px; }
-  .estado { display:inline-block; background:var(--violeta); color:#fff; font-size:.85rem; font-weight:600; padding:4px 12px; border-radius:999px; margin-bottom:20px; }
-  section { background:var(--tarjeta); border-radius:16px; padding:22px 24px; margin:20px 0; }
-  h2 { font-size:1.1rem; margin:0 0 8px; }
-  ul { margin:0; padding-left:20px; }
-  p { margin:0 0 10px; }
-  .suave { color:var(--suave); }
-  a { color:var(--violeta); }
-  @media (prefers-color-scheme: dark) { a { color:#9D90FF; } }
-  footer { font-size:.85rem; color:var(--suave); margin-top:32px; }
-</style>
-</head>
-<body>
-<main>
-  <header>
-    <img src="icon.svg" alt="">
-    <span>Nidaly</span>
-  </header>
-
-  <div class="estado">En desarrollo</div>
-  <h1>Organiza tu día a día y el de tu familia en un solo sitio.</h1>
-  <p class="suave">Nidaly es una app de organización personal y familiar que se está desarrollando en España. Funcionará en Android, iOS, Windows, macOS y en el navegador.</p>
-
-  <section>
-    <h2>Qué podrás hacer</h2>
-    <ul>
-      <li>Tareas, rutinas y proyectos compartidos.</li>
-      <li>Calendario, notas y recordatorios.</li>
-      <li>Lista de la compra y lo que hay en la nevera, con caducidades.</li>
-      <li>Chat familiar y control de gastos.</li>
-      <li>Un asistente con inteligencia artificial que responde sobre tus propios datos y siempre te pide confirmación antes de cambiar algo.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Privacidad</h2>
-    <p>Los datos se guardan en servidores de la Unión Europea y se tratan conforme al RGPD. Cada persona decide qué comparte con su familia, y podrá exportar o borrar su cuenta cuando quiera.</p>
-  </section>
-
-  <section>
-    <h2>Contacto</h2>
-    <p><a href="mailto:nidaly.app@gmail.com">nidaly.app@gmail.com</a></p>
-  </section>
-
-  <section lang="en">
-    <h2>In English</h2>
-    <p class="suave">Nidaly is a personal and family organization app (tasks, calendar, shopping list, notes, budget and an AI assistant) currently in development in Spain. Data is stored in the EU (GDPR).</p>
-  </section>
-
-  <footer>© 2026 Nidaly. Proyecto en desarrollo; todavía no está disponible al público.</footer>
-</main>
-</body>
-</html>
+<title>Nidaly</title><link rel="icon" href="icon.svg" type="image/svg+xml">
+<script>
+(function(){var l=['es','en','fr','it','zh','pl','ru'],s=null;
+try{s=localStorage.getItem('nidaly-lang')}catch(e){}
+if(l.indexOf(s)<0){var n=(navigator.languages||[navigator.language||'es']);
+for(var i=0;i<n.length&&!s;i++){var c=(n[i]||'').slice(0,2).toLowerCase();if(l.indexOf(c)>=0)s=c}}
+location.replace((l.indexOf(s)>=0?s:'es')+'/'+location.search+location.hash);})();
+</script>
+<style>body{font-family:system-ui,sans-serif;margin:3rem;line-height:1.8}</style>
+</head><body><p>Nidaly</p><p><a href="es/" hreflang="es" lang="es">Español</a> · <a href="en/" hreflang="en" lang="en">English</a> · <a href="fr/" hreflang="fr" lang="fr">Français</a> · <a href="it/" hreflang="it" lang="it">Italiano</a> · <a href="zh/" hreflang="zh" lang="zh">中文</a> · <a href="pl/" hreflang="pl" lang="pl">Polski</a> · <a href="ru/" hreflang="ru" lang="ru">Русский</a></p></body></html>
