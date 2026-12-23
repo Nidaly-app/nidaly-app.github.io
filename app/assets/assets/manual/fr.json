@@ -991,6 +991,10 @@
        "text": "Si votre compte le permet, vous pouvez connecter votre banque via un service agréé pour importer les opérations sans les saisir. C'est en lecture seule, l'autorisation dure jusqu'à 180 jours et vous pouvez la retirer quand vous voulez. Dans Réglages des finances, vous choisissez la fréquence."
       },
       {
+       "type": "tip",
+       "text": "En haut d'Opérations, vous voyez vos banques connectées, la durée de l'autorisation, la dernière récupération de chaque compte et le nombre de consultations restantes. Au même endroit, vous choisissez la fréquence de récupération et touchez « Synchroniser ». Chaque consultation, automatique ou manuelle, compte dans la limite de 4 par jour et par compte fixée par les règles européennes de paiement (DSP2) ; une fois 4 atteintes, l'app vous indique à quelle heure vous pourrez consulter à nouveau."
+      },
+      {
        "type": "privacy",
        "text": "Nidaly n'enregistre jamais vos mots de passe bancaires ni vos numéros de compte. Les mineurs ne peuvent pas connecter de banque."
       }
@@ -1555,7 +1559,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Choisissez le style (Aurora, Bento clair ou Graphite néon), le mode clair, sombre ou celui du système, et les boutons de la barre du bas du téléphone. Dans « Langue », choisissez parmi 7 langues ou celle de l'appareil. C'est enregistré dans votre profil."
+       "text": "Choisissez le style (Aurora, Bento clair, Graphite néon ou Moderniste, comme le site, avec le menu « Plus » en nid d'abeille), le mode clair, sombre ou celui du système, et les boutons de la barre du bas du téléphone. Dans « Langue », choisissez parmi 7 langues ou celle de l'appareil. C'est enregistré dans votre profil."
       }
      ]
     },
@@ -1603,7 +1607,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans « Votre compte », vous voyez votre e-mail, pouvez télécharger toutes vos données dans un fichier et supprimer le compte (il faut taper SUPPRIMER). Si vous êtes le seul administrateur d'un espace avec d'autres personnes, vous devez d'abord passer le rôle à un autre adulte."
+       "text": "Dans « Votre compte », vous voyez votre e-mail, pouvez télécharger toutes vos données dans un fichier et supprimer le compte (il faut taper SUPPRIMER). Si vous êtes le seul administrateur d'un espace avec d'autres personnes, vous devez d'abord passer le rôle à un autre adulte. Dans « Votre offre », vous voyez votre offre (Gratuit, Nidaly Plus ou Nidaly Pro) et sa date de fin ; ensuite, vous revenez à Gratuit. Aujourd'hui, Nidaly ne facture rien : l'offre change seulement le nombre de messages quotidiens avec l'assistant."
       }
      ]
     },

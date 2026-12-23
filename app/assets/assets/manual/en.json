@@ -991,6 +991,10 @@
        "text": "If your account allows it, you can connect your bank through an authorised service to bring in transactions without typing them. It is read-only, the permission lasts up to 180 days and you can remove it whenever you like. In Finance settings you choose how often they are fetched."
       },
       {
+       "type": "tip",
+       "text": "At the top of Transactions you see your connected banks, how long the permission lasts, the last time each account was read and how many checks it has left. Right there you choose how often transactions are fetched and tap “Sync now”. Every check, automatic or by hand, counts towards the limit of 4 a day per account set by EU payment rules (PSD2); once you reach 4, the app tells you when you can check again."
+      },
+      {
        "type": "privacy",
        "text": "Nidaly never stores your bank passwords or account numbers. Minors cannot connect banks."
       }
@@ -1555,7 +1559,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Choose the style (Aurora, Light bento or Neon graphite), light, dark or system mode, and the buttons on the phone's bottom bar. In \"Language\" you choose among 7 languages or the device's. It is saved in your profile."
+       "text": "Choose the style (Aurora, Light bento, Neon graphite or Modernista, like the website, with a honeycomb \"More\" menu), light, dark or system mode, and the buttons on the phone's bottom bar. In \"Language\" you choose among 7 languages or the device's. It is saved in your profile."
       }
      ]
     },
@@ -1603,7 +1607,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult."
+       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult. Under \"Your plan\" you see your plan (Free, Nidaly Plus or Nidaly Pro) and when it ends; after that you go back to Free. Nidaly doesn't charge anything today: the plan only changes how many daily messages you have with the assistant."
       }
      ]
     },

@@ -991,6 +991,10 @@
        "text": "Jeśli twoje konto na to pozwala, możesz połączyć bank przez autoryzowaną usługę, by pobierać operacje bez wpisywania. To tylko odczyt, zgoda trwa do 180 dni i możesz ją cofnąć w każdej chwili. W Ustawieniach finansów wybierasz, jak często pobierać operacje."
       },
       {
+       "type": "tip",
+       "text": "Na górze Operacji widzisz połączone banki, do kiedy obowiązuje zgoda, kiedy ostatnio pobrano każde konto i ile sprawdzeń mu zostało. Tam też wybierasz, jak często pobierać operacje, i dotykasz „Synchronizuj teraz”. Każde sprawdzenie, automatyczne lub ręczne, wlicza się do limitu 4 dziennie na konto, ustalonego przez unijne przepisy o płatnościach (PSD2); po 4 aplikacja powie Ci, od której godziny możesz sprawdzić ponownie."
+      },
+      {
        "type": "privacy",
        "text": "Nidaly nigdy nie zapisuje haseł do banku ani numerów kont. Niepełnoletni nie mogą łączyć banków."
       }
@@ -1555,7 +1559,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Wybierz styl (Aurora, Jasne bento lub Neonowy grafit), tryb jasny, ciemny lub systemowy oraz przyciski dolnego paska na telefonie. W „Język” wybierasz spośród 7 języków lub język urządzenia. Zapisuje się w twoim profilu."
+       "text": "Wybierz styl (Aurora, Jasne bento, Neonowy grafit lub Modernizm, jak strona, z menu „Więcej” w plaster miodu), tryb jasny, ciemny lub systemowy oraz przyciski dolnego paska na telefonie. W „Język” wybierasz spośród 7 języków lub język urządzenia. Zapisuje się w twoim profilu."
       }
      ]
     },
@@ -1603,7 +1607,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu."
+       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu. W „Twój plan” widzisz swój plan (Darmowy, Nidaly Plus lub Nidaly Pro) i do kiedy obowiązuje; potem wracasz do Darmowego. Dziś Nidaly niczego nie pobiera: plan zmienia tylko liczbę dziennych wiadomości do asystenta."
       }
      ]
     },

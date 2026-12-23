@@ -991,6 +991,10 @@
        "text": "Se il tuo conto lo permette, puoi collegare la banca tramite un servizio autorizzato per importare i movimenti senza scriverli. È di sola lettura, il permesso dura fino a 180 giorni e puoi revocarlo quando vuoi. In Impostazioni finanze scegli ogni quanto importarli."
       },
       {
+       "type": "tip",
+       "text": "In cima a Movimenti vedi le banche collegate, fino a quando dura l'autorizzazione, l'ultima volta che ogni conto è stato letto e quante consultazioni gli restano. Lì stesso scegli ogni quanto scaricare i movimenti e tocchi «Sincronizza ora». Ogni consultazione, automatica o a mano, conta nel limite di 4 al giorno per conto fissato dalle norme europee sui pagamenti (PSD2); arrivato a 4, l'app ti dice a che ora puoi consultare di nuovo."
+      },
+      {
        "type": "privacy",
        "text": "Nidaly non salva mai le password della banca né i numeri di conto. I minori non possono collegare banche."
       }
@@ -1555,7 +1559,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Scegli lo stile (Aurora, Bento chiaro o Grafite neon), modalità chiara, scura o quella del sistema, e i pulsanti della barra in basso del telefono. In «Lingua» scegli tra 7 lingue o quella del dispositivo. Si salva nel tuo profilo."
+       "text": "Scegli lo stile (Aurora, Bento chiaro, Grafite neon o Modernista, come il sito, con il menu «Altro» a nido d'ape), modalità chiara, scura o quella del sistema, e i pulsanti della barra in basso del telefono. In «Lingua» scegli tra 7 lingue o quella del dispositivo. Si salva nel tuo profilo."
       }
      ]
     },
@@ -1603,7 +1607,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto."
+       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto. In «Il tuo piano» vedi il tuo piano (Gratis, Nidaly Plus o Nidaly Pro) e fino a quando dura; poi torni a Gratis. Oggi Nidaly non fa pagare nulla: il piano cambia solo quanti messaggi al giorno hai con l'assistente."
       }
      ]
     },

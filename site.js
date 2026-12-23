@@ -40,6 +40,25 @@
     menu.setAttribute("aria-expanded", String(open));
     nav.classList.toggle("open", open);
   });
+  // Con la sesión de la app abierta (misma web, misma memoria del
+  // navegador), la web se sigue viendo igual y «Entrar» pasa a «Mi espacio».
+  // Solo se mira si hay sesión; no se lee ni se envía nada de ella.
+  function hasSession() {
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!/^sb-[a-z0-9]+-auth-token$/.test(k)) continue;
+        var v = JSON.parse(localStorage.getItem(k) || "null");
+        if (v && v.refresh_token) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  if (hasSession()) {
+    $all("[data-session-label]").forEach(function (a) {
+      a.textContent = a.getAttribute("data-session-label");
+    });
+  }
   $all(".langs a[hreflang]").forEach(function (a) {
     a.addEventListener("click", function () {
       try { localStorage.setItem("nidaly-lang", a.getAttribute("hreflang")); } catch (e) {}

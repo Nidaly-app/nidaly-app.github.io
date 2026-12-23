@@ -991,6 +991,10 @@
        "text": "Si tu cuenta lo permite, puedes conectar tu banco mediante un servicio autorizado para traer los movimientos sin escribirlos. Es de solo lectura, el permiso dura hasta 180 días y lo puedes quitar cuando quieras. En Ajustes de economía eliges cada cuánto se traen."
       },
       {
+       "type": "tip",
+       "text": "Arriba de Movimientos ves los bancos conectados, hasta cuándo dura el permiso, la última vez que se trajo cada cuenta y cuántas consultas le quedan. Ahí mismo eliges cada cuánto se traen los movimientos y pulsas «Sincronizar ahora». Cada consulta, sola o a mano, cuenta en el límite de 4 al día por cuenta que fijan las normas europeas de pagos (PSD2); al llegar a 4, la app te dice a qué hora puedes volver a consultar."
+      },
+      {
        "type": "privacy",
        "text": "Nidaly nunca guarda tus contraseñas del banco ni los números de cuenta. Los menores no pueden conectar bancos."
       }
@@ -1555,7 +1559,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Elige el estilo (Aurora, Bento claro o Grafito neón), modo claro, oscuro o el del sistema, y los botones de la barra de abajo del móvil. En «Idioma» eliges entre 7 idiomas o el del dispositivo. Se guarda en tu perfil."
+       "text": "Elige el estilo (Aurora, Bento claro, Grafito neón o Modernista, el de la web, con el menú «Más» en panal), modo claro, oscuro o el del sistema, y los botones de la barra de abajo del móvil. En «Idioma» eliges entre 7 idiomas o el del dispositivo. Se guarda en tu perfil."
       }
      ]
     },
@@ -1603,7 +1607,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En «Tu cuenta» ves tu correo, puedes descargar todos tus datos en un archivo y borrar la cuenta (hay que escribir BORRAR). Si eres el único administrador de un espacio con más gente, antes tienes que pasar el rol a otro adulto."
+       "text": "En «Tu cuenta» ves tu correo, puedes descargar todos tus datos en un archivo y borrar la cuenta (hay que escribir BORRAR). Si eres el único administrador de un espacio con más gente, antes tienes que pasar el rol a otro adulto. En «Tu plan» ves tu plan (Gratis, Nidaly Plus o Nidaly Pro) y hasta cuándo dura; cuando se acaba, vuelves a Gratis. Hoy Nidaly no cobra nada: el plan solo cambia cuántos mensajes diarios tienes con el asistente."
       }
      ]
     },
