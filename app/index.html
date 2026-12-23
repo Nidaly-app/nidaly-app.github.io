@@ -41,10 +41,159 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>nidaly</title>
+  <title>Nidaly</title>
   <link rel="manifest" href="manifest.json">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../site.css">
+<style>
+html[data-theme=light]{
+  --bg: #F3F2FA;
+  --surface: #FFFFFF;
+  --line: #E2E0F0;
+  --ink: #1B1B2F;
+  --muted: #5B5F7A;
+  --primary: #5B4BD6;
+  --on-primary: #FFFFFF;
+  --cool: #0E8C99;
+  --warm: #D9573F;
+  --sun: #B8860B;
+  --ink-band: #161334;
+  --ink-band-text: #EEF0FF;
+  --ink-band-muted: #B9BCDA;
+  --danger: #B3261E;
+  --ok: #0E7A5A;
+  --radius-s: 10px;
+  --radius-m: 18px;
+  --font-display: "Unbounded", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color-scheme: light dark;
+ color-scheme: light;}
+html[data-theme=dark]{
+  --bg: #F3F2FA;
+  --surface: #FFFFFF;
+  --line: #E2E0F0;
+  --ink: #1B1B2F;
+  --muted: #5B5F7A;
+  --primary: #5B4BD6;
+  --on-primary: #FFFFFF;
+  --cool: #0E8C99;
+  --warm: #D9573F;
+  --sun: #B8860B;
+  --ink-band: #161334;
+  --ink-band-text: #EEF0FF;
+  --ink-band-muted: #B9BCDA;
+  --danger: #B3261E;
+  --ok: #0E7A5A;
+  --radius-s: 10px;
+  --radius-m: 18px;
+  --font-display: "Unbounded", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color-scheme: light dark;
+
+    --bg: #0B0D17;
+    --surface: #161927;
+    --line: #262A3D;
+    --ink: #EEF0FF;
+    --muted: #A5AAC8;
+    --primary: #8B7CFF;
+    --on-primary: #0B0D17;
+    --cool: #3FD9E8;
+    --warm: #FF8A7A;
+    --sun: #F5C76B;
+    --ink-band: #1C1846;
+    --danger: #FF8A80;
+    --ok: #5BD6A8;
+   color-scheme: dark;}
+html, body { height: 100%; }
+body.app-shell { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; margin: 0; }
+.app-top { position: relative; flex: none; background: var(--bg); backdrop-filter: none; }
+.app-top .top-row { width: calc(100% - 32px); margin-inline: auto; min-height: 60px; }
+.app-top .btn-small { min-height: 40px; }
+#app-host { flex: 1 1 auto; position: relative; min-height: 0; }
+@media (max-width: 860px) {
+  .app-top .top-row { min-height: 52px; }
+  .app-top .brand { font-size: 1.05rem; }
+  .app-top .brand img { width: 30px; height: 30px; }
+  .app-top .nav { z-index: 30; }
+}
+</style>
+<script>
+(function () {
+  var L = {"es": {"brand_home": "Nidaly, ir al inicio", "nav_label": "Principal", "menu_label": "Menú", "nav_features": "Qué hace", "nav_download": "Descargar", "nav_news": "Noticias", "nav_contact": "Contacto", "nav_myspace": "Mi espacio", "nav_signin": "Entrar"}, "en": {"brand_home": "Nidaly, go to home page", "nav_label": "Main", "menu_label": "Menu", "nav_features": "Features", "nav_download": "Download", "nav_news": "News", "nav_contact": "Contact", "nav_myspace": "My space", "nav_signin": "Sign in"}, "fr": {"brand_home": "Nidaly, aller à l'accueil", "nav_label": "Principal", "menu_label": "Menu", "nav_features": "Fonctions", "nav_download": "Télécharger", "nav_news": "Actualités", "nav_contact": "Contact", "nav_myspace": "Mon espace", "nav_signin": "Se connecter"}, "it": {"brand_home": "Nidaly, vai alla home", "nav_label": "Principale", "menu_label": "Menu", "nav_features": "Funzioni", "nav_download": "Scarica", "nav_news": "Notizie", "nav_contact": "Contatti", "nav_myspace": "Il mio spazio", "nav_signin": "Accedi"}, "zh": {"brand_home": "Nidaly，返回首页", "nav_label": "主导航", "menu_label": "菜单", "nav_features": "功能", "nav_download": "下载", "nav_news": "新闻", "nav_contact": "联系我们", "nav_myspace": "我的空间", "nav_signin": "登录"}, "pl": {"brand_home": "Nidaly, przejdź na stronę główną", "nav_label": "Główne", "menu_label": "Menu", "nav_features": "Funkcje", "nav_download": "Pobierz", "nav_news": "Aktualności", "nav_contact": "Kontakt", "nav_myspace": "Moja przestrzeń", "nav_signin": "Zaloguj się"}, "ru": {"brand_home": "Nidaly, на главную", "nav_label": "Основное", "menu_label": "Меню", "nav_features": "Возможности", "nav_download": "Скачать", "nav_news": "Новости", "nav_contact": "Контакты", "nav_myspace": "Моё пространство", "nav_signin": "Войти"}};
+  var lang = null;
+  try { lang = localStorage.getItem("nidaly-lang"); } catch (e) {}
+  if (!L[lang]) {
+    var n = navigator.languages || [navigator.language || "es"];
+    for (var i = 0; i < n.length && !L[lang]; i++) lang = (n[i] || "").slice(0, 2).toLowerCase();
+  }
+  if (!L[lang]) lang = "es";
+  function apply(code) {
+    if (!L[code]) return;
+    lang = code;
+    var t = L[code];
+    document.documentElement.lang = code;
+    var q = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+    q("[data-t]").forEach(function (e) { e.textContent = t[e.getAttribute("data-t")]; });
+    q("[data-t-label]").forEach(function (e) { e.setAttribute("aria-label", t[e.getAttribute("data-t-label")]); });
+    q("[data-to]").forEach(function (e) { e.setAttribute("href", "../" + code + "/" + e.getAttribute("data-to")); });
+    account();
+  }
+  // «Entrar» o «Mi espacio», como en el resto de la web. Solo se mira si
+  // hay sesión; no se lee ni se envía nada de ella.
+  function account() {
+    var on = false;
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (!/^sb-[a-z0-9]+-auth-token$/.test(k)) continue;
+        var v = JSON.parse(localStorage.getItem(k) || "null");
+        if (v && v.refresh_token) on = true;
+      }
+    } catch (e) {}
+    var b = document.getElementById("shell-account");
+    if (b) b.textContent = L[lang][on ? "nav_myspace" : "nav_signin"];
+  }
+  setInterval(account, 3000);
+  // La app avisa de su idioma y de si está en claro u oscuro (web_shell.dart).
+  window.nidalyShell = function (code, dark) {
+    apply(code);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  };
+  document.addEventListener("DOMContentLoaded", function () {
+    apply(lang);
+    var menu = document.querySelector(".app-top .menu-btn"), nav = document.querySelector(".app-top .nav");
+    if (menu && nav) menu.addEventListener("click", function () {
+      var open = menu.getAttribute("aria-expanded") !== "true";
+      menu.setAttribute("aria-expanded", String(open));
+      nav.classList.toggle("open", open);
+    });
+  });
+})();
+</script>
 </head>
-<body>
+<body class="app-shell">
+<header class="top app-top">
+  <div class="top-row">
+    <a class="brand" data-to="" data-t-label="brand_home" href="../es/">
+      <img src="../icon.svg" alt="" width="36" height="36"><span>Nidaly</span>
+    </a>
+    <nav class="nav" data-t-label="nav_label">
+      <ul id="nav-list">
+        <li><a data-to="index.html#dentro" data-t="nav_features" href="../es/index.html#dentro"></a></li>
+        <li><a data-to="download.html" data-t="nav_download" href="../es/download.html"></a></li>
+        <li><a data-to="news.html" data-t="nav_news" href="../es/news.html"></a></li>
+        <li><a data-to="contact.html" data-t="nav_contact" href="../es/contact.html"></a></li>
+      </ul>
+    </nav>
+    <div class="top-actions">
+      <a class="btn btn-small" id="shell-account" href="./" aria-current="page"></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list" data-t-label="menu_label"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div id="app-host"></div>
+
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
