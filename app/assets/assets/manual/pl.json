@@ -822,6 +822,29 @@
      ]
     },
     {
+     "id": "menu_ai",
+     "title": "Twój tydzień z AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W Menu tygodnia › Zaproponuj menu przycisk „Utwórz mój tydzień z AI” układa cały tydzień, biorąc pod uwagę, ile osób je, dni gotowania, sprzęty, gusta, alergeny, lodówkę i budżet."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Za pierwszym razem odpowiadasz na krótką ankietę (wszystko można pominąć). Później zmienisz ją w Zasady menu › Twoje menu z AI.",
+        "Wybierz budżet tygodnia lub „Bez limitu”.",
+        "Sprawdź propozycję: przybliżony koszt, resztki na dni bez gotowania i, jeśli chcesz, kalorie na porcję. „Zmień” prosi o inne danie na ten posiłek.",
+        "„Zapisz tydzień” dodaje go do menu (nowe przepisy trafiają do Twoich przepisów) i proponuje dodanie brakujących rzeczy do zakupów."
+       ]
+      },
+      {
+       "type": "warn",
+       "text": "AI (Claude od Anthropic) może działać w dowolnym kraju, także poza UE, i tylko za Twoją zgodą; nigdy nie dostaje imion ani wieku. Koszt, kalorie i ilości są przybliżone i nie są poradą medyczną, żywieniową ani finansową. Dzieci nigdy nie widzą kalorii."
+      }
+     ]
+    },
+    {
      "id": "faltan",
      "title": "Brakujące do zakupów",
      "blocks": [
@@ -1408,12 +1431,22 @@
      ]
     },
     {
+     "id": "modulos",
+     "title": "Z czego może korzystać AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W Ustawienia › Z czego może korzystać AI wybierasz, tylko dla siebie, które moduły AI może przeglądać i gdzie może proponować zmiany. Na początku wszystko jest włączone. Po wyłączeniu Kuchni nie skorzystasz z menu z AI, a po wyłączeniu Finansów AI nie wyjaśni budżetów."
+      }
+     ]
+    },
+    {
      "id": "limites",
      "title": "Ograniczenia",
      "blocks": [
       {
        "type": "p",
-       "text": "Rozmowa nie jest zapisywana: znika po wyjściu. Liczba wiadomości na osobę dziennie jest ograniczona. Asystent nigdy nie zaprasza ani nie usuwa osób i nie zmienia ról ani uprawnień. Dla dzieci jest wyłączony."
+       "text": "Rozmowa nie jest zapisywana: znika po wyjściu. Całe AI w Nidaly ma jeden wspólny limit użycia, dzienny i tygodniowy. Widać go w Ustawieniach, w części „Twój plan”. Asystent nigdy nie zaprasza ani nie usuwa osób i nie zmienia ról ani uprawnień. Dla dzieci jest wyłączony."
       },
       {
        "type": "warn",

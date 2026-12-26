@@ -822,6 +822,29 @@
      ]
     },
     {
+     "id": "menu_ai",
+     "title": "Tu semana con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En Menú de la semana › Proponer menú, «Crear mi semana con IA» monta la semana entera teniendo en cuenta quiénes coméis, los días que cocináis, vuestros aparatos, gustos, alérgenos, la nevera y el presupuesto."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "La primera vez contestas un cuestionario corto (todo se puede saltar). Puedes cambiarlo luego en Normas del menú › Tu menú con IA.",
+        "Elige el presupuesto de la semana o «Sin límite».",
+        "Revisa la propuesta: coste aproximado, sobras para los días que no cocináis y, si quieres, calorías por ración. «Cambiar» pide otro plato para ese hueco.",
+        "«Guardar semana» la pasa al menú (las recetas nuevas se guardan en tus recetas) y te ofrece añadir lo que falta a la compra."
+       ]
+      },
+      {
+       "type": "warn",
+       "text": "La IA (Claude, de Anthropic) puede trabajar en cualquier país, también fuera de la UE, y solo con tu consentimiento; nunca recibe nombres ni edades. Coste, calorías y cantidades son aproximados, no consejo médico, nutricional ni financiero. Los hijos e hijas nunca ven calorías."
+      }
+     ]
+    },
+    {
      "id": "faltan",
      "title": "Lo que falta a la compra",
      "blocks": [
@@ -1408,12 +1431,22 @@
      ]
     },
     {
+     "id": "modulos",
+     "title": "Qué puede usar la IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En Ajustes › Qué puede usar la IA eliges, solo para ti, qué módulos puede consultar la IA y en cuáles puede proponer cambios. Al principio está todo encendido. Si apagas Cocina no podrás usar el menú con IA, y si apagas Economía no te explicará los presupuestos."
+      }
+     ]
+    },
+    {
      "id": "limites",
      "title": "Límites",
      "blocks": [
       {
        "type": "p",
-       "text": "La conversación no se guarda: se borra al salir. Hay un número de mensajes al día por persona. El asistente nunca invita ni quita personas ni cambia roles o permisos. Para los hijos viene desactivado."
+       "text": "La conversación no se guarda: se borra al salir. Toda la IA de Nidaly comparte un límite de uso, diario y semanal. Lo ves en Ajustes, en «Tu plan». El asistente nunca invita ni quita personas ni cambia roles o permisos. Para los hijos viene desactivado."
       },
       {
        "type": "warn",

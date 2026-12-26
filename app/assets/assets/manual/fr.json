@@ -822,6 +822,29 @@
      ]
     },
     {
+     "id": "menu_ai",
+     "title": "Votre semaine avec l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans Menu de la semaine › Proposer un menu, « Créer ma semaine avec l'IA » prépare toute la semaine selon le nombre de personnes, les jours où vous cuisinez, vos appareils, vos goûts, les allergènes, le frigo et le budget."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "La première fois, vous répondez à un court questionnaire (tout peut être passé). Vous pourrez le modifier dans Règles du menu › Votre menu avec l'IA.",
+        "Choisissez le budget de la semaine ou « Sans limite ».",
+        "Vérifiez la proposition : coût approximatif, restes pour les jours sans cuisine et, si vous le souhaitez, calories par portion. « Changer » demande un autre plat pour ce créneau.",
+        "« Enregistrer la semaine » l'ajoute au menu (les nouvelles recettes vont dans vos recettes) et propose d'ajouter ce qui manque aux courses."
+       ]
+      },
+      {
+       "type": "warn",
+       "text": "L'IA (Claude, d'Anthropic) peut fonctionner dans n'importe quel pays, y compris hors de l'UE, et uniquement avec votre consentement ; elle ne reçoit jamais de noms ni d'âges. Coût, calories et quantités sont approximatifs, ce n'est pas un conseil médical, nutritionnel ou financier. Les enfants ne voient jamais les calories."
+      }
+     ]
+    },
+    {
      "id": "faltan",
      "title": "Ce qui manque aux courses",
      "blocks": [
@@ -1408,12 +1431,22 @@
      ]
     },
     {
+     "id": "modulos",
+     "title": "Ce que l'IA peut utiliser",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans Paramètres › Ce que l'IA peut utiliser, vous choisissez, pour vous seulement, quels modules l'IA peut consulter et où elle peut proposer des modifications. Au départ, tout est activé. Si vous désactivez Cuisine, le menu avec l'IA n'est plus disponible ; si vous désactivez Finances, elle n'explique plus les budgets."
+      }
+     ]
+    },
+    {
      "id": "limites",
      "title": "Limites",
      "blocks": [
       {
        "type": "p",
-       "text": "La conversation n'est pas enregistrée : elle s'efface quand vous partez. Le nombre de messages par personne et par jour est limité. L'assistant n'invite ni ne retire jamais personne et ne change ni rôles ni autorisations. Il est désactivé pour les enfants."
+       "text": "La conversation n'est pas enregistrée : elle s'efface quand vous partez. Toute l'IA de Nidaly partage une même limite d'utilisation, par jour et par semaine. Vous la voyez dans Réglages, sous « Votre offre ». L'assistant n'invite ni ne retire jamais personne et ne change ni rôles ni autorisations. Il est désactivé pour les enfants."
       },
       {
        "type": "warn",

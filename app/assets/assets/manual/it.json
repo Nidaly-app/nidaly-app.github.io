@@ -822,6 +822,29 @@
      ]
     },
     {
+     "id": "menu_ai",
+     "title": "La tua settimana con l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In Menù della settimana › Proponi menù, «Crea la mia settimana con l'IA» prepara tutta la settimana in base a quanti siete, i giorni in cui cucinate, gli elettrodomestici, i gusti, gli allergeni, il frigo e il budget."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "La prima volta rispondi a un breve questionario (si può saltare tutto). Potrai cambiarlo in Regole del menù › Il tuo menù con l'IA.",
+        "Scegli il budget della settimana o «Senza limite».",
+        "Controlla la proposta: costo approssimativo, avanzi per i giorni in cui non cucinate e, se vuoi, calorie a porzione. «Cambia» chiede un altro piatto per quel pasto.",
+        "«Salva la settimana» la mette nel menù (le ricette nuove vanno nelle tue ricette) e propone di aggiungere ciò che manca alla spesa."
+       ]
+      },
+      {
+       "type": "warn",
+       "text": "L'IA (Claude, di Anthropic) può lavorare in qualsiasi paese, anche fuori dall'UE, e solo con il tuo consenso; non riceve mai nomi né età. Costo, calorie e quantità sono approssimativi, non consigli medici, nutrizionali o finanziari. I figli non vedono mai le calorie."
+      }
+     ]
+    },
+    {
      "id": "faltan",
      "title": "Cosa manca alla spesa",
      "blocks": [
@@ -1408,12 +1431,22 @@
      ]
     },
     {
+     "id": "modulos",
+     "title": "Cosa può usare l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In Impostazioni › Cosa può usare l'IA scegli, solo per te, quali moduli può consultare l'IA e in quali può proporre modifiche. All'inizio è tutto attivo. Se disattivi Cucina non potrai usare il menu con l'IA, e se disattivi Finanze non ti spiegherà i budget."
+      }
+     ]
+    },
+    {
      "id": "limites",
      "title": "Limiti",
      "blocks": [
       {
        "type": "p",
-       "text": "La conversazione non viene salvata: si cancella quando esci. C'è un numero di messaggi al giorno per persona. L'assistente non invita né rimuove mai persone e non cambia ruoli o permessi. Per i figli è disattivato."
+       "text": "La conversazione non viene salvata: si cancella quando esci. Tutta l'IA di Nidaly condivide un unico limite di uso, giornaliero e settimanale. Lo vedi in Impostazioni, in «Il tuo piano». L'assistente non invita né rimuove mai persone e non cambia ruoli o permessi. Per i figli è disattivato."
       },
       {
        "type": "warn",

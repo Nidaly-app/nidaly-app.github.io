@@ -822,6 +822,29 @@
      ]
     },
     {
+     "id": "menu_ai",
+     "title": "Your week with AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In Weekly menu › Suggest menu, «Create my week with AI» plans the whole week using how many of you eat, the days you cook, your appliances, tastes, allergens, the fridge and your budget."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "The first time you answer a short questionnaire (everything can be skipped). You can change it later in Menu rules › Your AI menu.",
+        "Choose the week's budget or «No limit».",
+        "Review the proposal: approximate cost, leftovers for the days you don't cook and, if you want, calories per serving. «Change» asks for another dish for that slot.",
+        "«Save week» adds it to the menu (new recipes are saved in your recipes) and offers to add what's missing to the shopping list."
+       ]
+      },
+      {
+       "type": "warn",
+       "text": "The AI (Claude, by Anthropic) may run in any country, including outside the EU, and only with your consent; it never receives names or ages. Cost, calories and quantities are approximate, not medical, nutritional or financial advice. Children never see calories."
+      }
+     ]
+    },
+    {
      "id": "faltan",
      "title": "Adding what's missing to the shopping list",
      "blocks": [
@@ -1408,12 +1431,22 @@
      ]
     },
     {
+     "id": "modulos",
+     "title": "What the AI can use",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In Settings › What the AI can use you choose, just for you, which modules the AI can view and where it can suggest changes. Everything starts turned on. If you turn off Cooking you can't use the AI menu, and if you turn off Finances it won't explain your budgets."
+      }
+     ]
+    },
+    {
      "id": "limites",
      "title": "Limits",
      "blocks": [
       {
        "type": "p",
-       "text": "The conversation is not saved: it is deleted when you leave. There is a number of messages per person per day. The assistant never invites or removes people, or changes roles or permissions. It is turned off for children."
+       "text": "The conversation is not saved: it is deleted when you leave. All of Nidaly's AI shares one usage limit, daily and weekly. You can see it in Settings, under \"Your plan\". The assistant never invites or removes people, or changes roles or permissions. It is turned off for children."
       },
       {
        "type": "warn",
