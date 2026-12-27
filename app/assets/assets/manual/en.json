@@ -128,6 +128,10 @@
        "text": "You get an email straight away with the request number. When the Nidaly team replies, the reply goes to that email and you can also see it in Help › \"My requests\", where you can answer."
       },
       {
+       "type": "p",
+       "text": "With Nidaly Ultimate, the messages you send from the app with your account go first. This is only for the person who has that plan, not for the whole household. Only privacy requests close to their legal deadline go ahead of them."
+      },
+      {
        "type": "privacy",
        "text": "To ask for a copy of your data, correct it or delete it, choose the topic \"Privacy and my data\". Requests are deleted automatically one year after the last message."
       }
@@ -146,7 +150,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "At the top there is a greeting with your name and the date. Below it, the \"Your day\" card brings together today's events and tasks."
+       "text": "At the top there is a greeting with your name and the date. Below it, the \"Your day\" card brings together today's events and tasks. If there's a higher plan than yours, you'll also see \"Upgrade your plan\" at the top, which takes you to \"Your plan\"."
       },
       {
        "type": "p",
@@ -757,7 +761,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In the installed app, \"Read a receipt\" reads your shopping receipt on the phone itself, without uploading the photo. In \"Check the receipt\" you tick what goes into the fridge, change names and places and, if you like, record the total as an expense in Finances."
+       "text": "In the installed app, \"Read a receipt\" reads your shopping receipt on the phone itself, without uploading the photo. In \"Check the receipt\" you tick what goes into the fridge, change names and places and, if you like, record the total as an expense in Finances. It comes with Nidaly Plus or higher."
       }
      ]
     },
@@ -964,6 +968,20 @@
       {
        "type": "p",
        "text": "Record expenses and income with amount, category, date and account. \"Transactions\" shows the month with income, expenses and the difference; \"Summary\" shows spending by category and the last 6 months."
+      }
+     ]
+    },
+    {
+     "id": "informe",
+     "title": "PDF report",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In \"Summary\", the \"PDF report\" button creates a document for the month you're viewing or for its whole year: what you spent and what came in, categories compared with the previous period, and the latest months. The monthly one also includes your budgets and the list of transactions. If you've selected an account in \"Transactions\", the report covers only that one. It comes with Nidaly Pro or higher."
+      },
+      {
+       "type": "privacy",
+       "text": "The report is made on your device and Nidaly doesn't send it to anyone. The file contains your name and your transactions: think about who you give it to."
       }
      ]
     },
@@ -1592,7 +1610,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Choose the style (Aurora, Light bento, Neon graphite or Modernista, like the website, with a honeycomb \"More\" menu), light, dark or system mode, and the buttons on the phone's bottom bar. In \"Language\" you choose among 7 languages or the device's. It is saved in your profile."
+       "text": "Choose the style (Aurora, Light bento, Neon graphite or, with Nidaly Plus or higher, Modernista, all in hexagons, with Nidaly Pro or higher, Chronograph, with your day on a 24-hour watch, and with Nidaly Ultimate, Horizon, a landscape that changes with the hour and lights a window for each of today's tasks; the ones your plan does not include can be tried for 30 seconds). Each style can be light or dark: tap its thumbnail, or keep the system mode. You can also choose the buttons on the phone's bottom bar. In \"Language\" you choose among 7 languages or the device's. It is saved in your profile."
       }
      ]
     },
@@ -1640,7 +1658,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult. Under \"Your plan\" you see your plan (Free, Nidaly Plus or Nidaly Pro) and when it ends; after that you go back to Free. Nidaly doesn't charge anything today: the plan only changes how many daily messages you have with the assistant."
+       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult. Under \"Your plan\" you see your plan (Free, Nidaly Plus, Nidaly Pro or Nidaly Ultimate) and when it ends; after that you go back to Free. Tap it to compare what each plan includes and its planned monthly and yearly price. Nidaly doesn't charge anything today: if you ask for a plan, it only lets the team know, and they reply by email. A child can see the plans, but an adult has to ask. When you reach a limit you keep everything you have, but can't add more. Limits are per person and depend on their plan. If an administrator of the space has Ultimate, their 5 GB are for the whole household and there's no limit on cars or pets; for everything else (trips, banks, the receipt reader, AI and styles) each person keeps their own plan."
       }
      ]
     },

@@ -128,6 +128,10 @@
        "text": "Ricevi subito un'email con il numero della richiesta. Quando il team di Nidaly risponde, la risposta arriva a quell'indirizzo e la vedi anche in Aiuto › «Le mie richieste», dove puoi rispondere."
       },
       {
+       "type": "p",
+       "text": "Con Nidaly Ultimate, i messaggi che invii dall'app con il tuo account vengono prima. Vale solo per chi ha quel piano, non per tutta la casa. Passano avanti solo le richieste di privacy con il termine di legge in scadenza."
+      },
+      {
        "type": "privacy",
        "text": "Per chiedere una copia dei tuoi dati, correggerli o cancellarli, scegli l'argomento «Privacy e i miei dati». Le richieste si cancellano da sole un anno dopo l'ultimo messaggio."
       }
@@ -146,7 +150,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In alto c'è un saluto con il tuo nome e la data. Sotto, la scheda «La tua giornata» riunisce gli eventi e le attività di oggi."
+       "text": "In alto c'è un saluto con il tuo nome e la data. Sotto, la scheda «La tua giornata» riunisce gli eventi e le attività di oggi. Se c'è un piano superiore al tuo, in alto trovi anche «Migliora il tuo piano», che ti porta a «Il tuo piano»."
       },
       {
        "type": "p",
@@ -757,7 +761,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Nell'app installata, «Leggi uno scontrino» legge lo scontrino con il telefono stesso, senza caricare la foto. In «Controlla lo scontrino» segni cosa entra nel frigo, cambi nomi e posti e, se vuoi, registri il totale come spesa in Finanze."
+       "text": "Nell'app installata, «Leggi uno scontrino» legge lo scontrino con il telefono stesso, senza caricare la foto. In «Controlla lo scontrino» segni cosa entra nel frigo, cambi nomi e posti e, se vuoi, registri il totale come spesa in Finanze. È incluso in Nidaly Plus o superiore."
       }
      ]
     },
@@ -964,6 +968,20 @@
       {
        "type": "p",
        "text": "Registra spese ed entrate con importo, categoria, data e conto. «Movimenti» mostra il mese con entrate, spese e differenza; «Riepilogo», la spesa per categoria e gli ultimi 6 mesi."
+      }
+     ]
+    },
+    {
+     "id": "informe",
+     "title": "Report in PDF",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Riepilogo», il pulsante «Report in PDF» crea un documento del mese che stai guardando o di tutto il suo anno: quanto hai speso e quanto è entrato, le categorie confrontate con il periodo precedente e gli ultimi mesi. Quello del mese include anche i tuoi budget e la lista dei movimenti. Se hai scelto un conto in «Movimenti», il report riguarda solo quello. È incluso da Nidaly Pro in su."
+      },
+      {
+       "type": "privacy",
+       "text": "Il report viene creato sul tuo dispositivo e Nidaly non lo invia a nessuno. Il file contiene il tuo nome e i tuoi movimenti: pensa a chi lo dai."
       }
      ]
     },
@@ -1592,7 +1610,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Scegli lo stile (Aurora, Bento chiaro, Grafite neon o Modernista, come il sito, con il menu «Altro» a nido d'ape), modalità chiara, scura o quella del sistema, e i pulsanti della barra in basso del telefono. In «Lingua» scegli tra 7 lingue o quella del dispositivo. Si salva nel tuo profilo."
+       "text": "Scegli lo stile (Aurora, Bento chiaro, Grafite neon o, con Nidaly Plus o superiore, Modernista, tutto a esagoni, con Nidaly Pro o superiore, Cronografo, con la tua giornata su un orologio di 24 ore, e con Nidaly Ultimate, Orizzonte, un paesaggio che cambia con l'ora e accende una finestra per ogni compito di oggi; quelli che il tuo piano non include si possono provare per 30 secondi). Ogni stile può essere chiaro o scuro: tocca la sua miniatura, oppure lascia la modalità del sistema. Scegli anche i pulsanti della barra in basso del telefono. In «Lingua» scegli tra 7 lingue o quella del dispositivo. Si salva nel tuo profilo."
       }
      ]
     },
@@ -1640,7 +1658,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto. In «Il tuo piano» vedi il tuo piano (Gratis, Nidaly Plus o Nidaly Pro) e fino a quando dura; poi torni a Gratis. Oggi Nidaly non fa pagare nulla: il piano cambia solo quanti messaggi al giorno hai con l'assistente."
+       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto. In «Il tuo piano» vedi il tuo piano (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) e fino a quando dura; poi torni a Gratis. Toccalo per confrontare cosa include ogni piano e il prezzo previsto al mese e all'anno. Oggi Nidaly non fa pagare nulla: se chiedi un piano, si avvisa solo il team, che ti risponde via email. Un figlio può vedere i piani, ma li chiede un adulto. Quando raggiungi un limite tieni tutto quello che hai, ma non puoi aggiungere altro. I limiti sono di ciascuna persona e dipendono dal suo piano. Se un amministratore dello spazio ha Ultimate, i suoi 5 GB sono per tutta la casa e non c'è limite di auto né animali; per il resto (viaggi, banche, lettore di scontrini, IA e stili) ognuno mantiene il proprio piano."
       }
      ]
     },

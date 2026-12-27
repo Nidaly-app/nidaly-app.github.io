@@ -128,6 +128,10 @@
        "text": "Vous recevez tout de suite un e-mail avec le numéro de la demande. Quand l'équipe Nidaly répond, la réponse arrive à cette adresse et vous la voyez aussi dans Aide › « Mes demandes », où vous pouvez répondre."
       },
       {
+       "type": "p",
+       "text": "Avec Nidaly Ultimate, les messages que vous envoyez depuis l'application avec votre compte passent en premier. C'est réservé à la personne qui a cette offre, pas à toute la maison. Seules les demandes de confidentialité dont le délai légal est presque écoulé passent avant."
+      },
+      {
        "type": "privacy",
        "text": "Pour demander une copie de vos données, les corriger ou les supprimer, choisissez le sujet « Confidentialité et mes données ». Les demandes sont supprimées automatiquement un an après le dernier message."
       }
@@ -146,7 +150,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En haut, un message avec votre prénom et la date. En dessous, la carte « Votre journée » réunit les événements et les tâches du jour."
+       "text": "En haut, un message avec votre prénom et la date. En dessous, la carte « Votre journée » réunit les événements et les tâches du jour. S'il existe une offre supérieure à la vôtre, « Améliorez votre offre » apparaît aussi en haut et vous mène à « Votre offre »."
       },
       {
        "type": "p",
@@ -757,7 +761,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans l'application installée, « Lire un ticket de caisse » lit le ticket avec le téléphone lui-même, sans envoyer la photo. Dans « Vérifier le ticket », vous cochez ce qui entre dans le frigo, changez noms et emplacements et, si vous voulez, notez le total comme dépense dans Finances."
+       "text": "Dans l'application installée, « Lire un ticket de caisse » lit le ticket avec le téléphone lui-même, sans envoyer la photo. Dans « Vérifier le ticket », vous cochez ce qui entre dans le frigo, changez noms et emplacements et, si vous voulez, notez le total comme dépense dans Finances. Inclus dans Nidaly Plus ou une offre supérieure."
       }
      ]
     },
@@ -964,6 +968,20 @@
       {
        "type": "p",
        "text": "Notez dépenses et revenus avec montant, catégorie, date et compte. « Opérations » montre le mois avec revenus, dépenses et différence ; « Résumé », les dépenses par catégorie et les 6 derniers mois."
+      }
+     ]
+    },
+    {
+     "id": "informe",
+     "title": "Rapport PDF",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans « Résumé », le bouton « Rapport PDF » crée un document du mois affiché ou de toute son année : ce que vous avez dépensé et reçu, les catégories comparées à la période précédente et les derniers mois. Celui du mois contient aussi vos budgets et la liste des opérations. Si vous avez choisi un compte dans « Opérations », le rapport ne porte que sur celui-ci. Il est inclus à partir de Nidaly Pro."
+      },
+      {
+       "type": "privacy",
+       "text": "Le rapport est créé sur votre appareil et Nidaly ne l'envoie à personne. Le fichier contient votre nom et vos opérations : réfléchissez avant de le donner."
       }
      ]
     },
@@ -1592,7 +1610,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Choisissez le style (Aurora, Bento clair, Graphite néon ou Moderniste, comme le site, avec le menu « Plus » en nid d'abeille), le mode clair, sombre ou celui du système, et les boutons de la barre du bas du téléphone. Dans « Langue », choisissez parmi 7 langues ou celle de l'appareil. C'est enregistré dans votre profil."
+       "text": "Choisissez le style (Aurora, Bento clair, Graphite néon ou, avec Nidaly Plus ou une offre supérieure, Moderniste, tout en hexagones, avec Nidaly Pro ou une offre supérieure, Chronographe, avec votre journée sur une montre de 24 heures, et avec Nidaly Ultimate, Horizon, un paysage qui change avec l'heure et allume une fenêtre pour chaque tâche du jour ; ceux que votre offre n'inclut pas peuvent être vus 30 secondes). Chaque style existe en clair et en sombre : touchez sa miniature, ou gardez le mode du système. Choisissez aussi les boutons de la barre du bas du téléphone. Dans « Langue », choisissez parmi 7 langues ou celle de l'appareil. C'est enregistré dans votre profil."
       }
      ]
     },
@@ -1640,7 +1658,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans « Votre compte », vous voyez votre e-mail, pouvez télécharger toutes vos données dans un fichier et supprimer le compte (il faut taper SUPPRIMER). Si vous êtes le seul administrateur d'un espace avec d'autres personnes, vous devez d'abord passer le rôle à un autre adulte. Dans « Votre offre », vous voyez votre offre (Gratuit, Nidaly Plus ou Nidaly Pro) et sa date de fin ; ensuite, vous revenez à Gratuit. Aujourd'hui, Nidaly ne facture rien : l'offre change seulement le nombre de messages quotidiens avec l'assistant."
+       "text": "Dans « Votre compte », vous voyez votre e-mail, pouvez télécharger toutes vos données dans un fichier et supprimer le compte (il faut taper SUPPRIMER). Si vous êtes le seul administrateur d'un espace avec d'autres personnes, vous devez d'abord passer le rôle à un autre adulte. Dans « Votre offre », vous voyez votre offre (Gratuit, Nidaly Plus, Nidaly Pro ou Nidaly Ultimate) et sa date de fin ; ensuite, vous revenez à Gratuit. Touchez-la pour comparer le contenu de chaque offre et son prix prévu par mois et par an. Aujourd'hui, Nidaly ne facture rien : demander une offre prévient seulement l'équipe, qui vous répond par e-mail. Un enfant peut voir les offres, mais c'est un adulte qui les demande. Quand vous atteignez une limite, vous gardez tout ce que vous avez, mais vous ne pouvez plus rien ajouter. Les limites sont par personne et dépendent de son offre. Si un administrateur de l'espace a Ultimate, ses 5 Go sont pour toute la maison et il n'y a pas de limite de voitures ni d'animaux ; pour le reste (voyages, banques, lecteur de tickets, IA et styles), chacun garde son offre."
       }
      ]
     },

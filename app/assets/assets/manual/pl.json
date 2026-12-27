@@ -128,6 +128,10 @@
        "text": "Od razu dostaniesz e-mail z numerem zgłoszenia. Gdy zespół Nidaly odpowie, odpowiedź przyjdzie na ten adres, a zobaczysz ją też w Pomoc › „Moje zgłoszenia”, gdzie możesz odpisać."
       },
       {
+       "type": "p",
+       "text": "Z Nidaly Ultimate wiadomości wysłane z aplikacji z twojego konta są pierwsze. Dotyczy to tylko osoby, która ma ten plan, a nie całego domu. Wyprzedzają je tylko zgłoszenia dotyczące prywatności, których ustawowy termin wkrótce mija."
+      },
+      {
        "type": "privacy",
        "text": "Aby poprosić o kopię swoich danych, ich poprawienie lub usunięcie, wybierz temat „Prywatność i moje dane”. Zgłoszenia usuwają się same rok po ostatniej wiadomości."
       }
@@ -146,7 +150,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Na górze jest powitanie z twoim imieniem i data. Niżej karta „Twój dzień” zbiera dzisiejsze wydarzenia i zadania."
+       "text": "Na górze jest powitanie z twoim imieniem i data. Niżej karta „Twój dzień” zbiera dzisiejsze wydarzenia i zadania. Jeśli istnieje wyższy plan niż twój, u góry jest też przycisk „Ulepsz swój plan”, który prowadzi do „Twój plan”."
       },
       {
        "type": "p",
@@ -757,7 +761,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W zainstalowanej aplikacji „Odczytaj paragon” odczytuje paragon samym telefonem, bez wysyłania zdjęcia. W „Sprawdź paragon” zaznaczasz, co trafia do lodówki, zmieniasz nazwy i miejsca i, jeśli chcesz, zapisujesz sumę jako wydatek w Finansach."
+       "text": "W zainstalowanej aplikacji „Odczytaj paragon” odczytuje paragon samym telefonem, bez wysyłania zdjęcia. W „Sprawdź paragon” zaznaczasz, co trafia do lodówki, zmieniasz nazwy i miejsca i, jeśli chcesz, zapisujesz sumę jako wydatek w Finansach. Dostępne w Nidaly Plus i wyższych planach."
       }
      ]
     },
@@ -964,6 +968,20 @@
       {
        "type": "p",
        "text": "Zapisuj wydatki i przychody z kwotą, kategorią, datą i kontem. „Operacje” pokazują miesiąc z przychodami, wydatkami i różnicą; „Podsumowanie” — wydatki według kategorii i ostatnie 6 miesięcy."
+      }
+     ]
+    },
+    {
+     "id": "informe",
+     "title": "Raport PDF",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Podsumowanie” przycisk „Raport PDF” tworzy dokument z oglądanego miesiąca albo z całego jego roku: ile wydano i ile wpłynęło, kategorie w porównaniu z poprzednim okresem oraz ostatnie miesiące. Raport miesięczny zawiera też twoje budżety i listę operacji. Jeśli w „Operacje” masz wybrane konto, raport dotyczy tylko jego. Dostępny od Nidaly Pro wzwyż."
+      },
+      {
+       "type": "privacy",
+       "text": "Raport powstaje na twoim urządzeniu i Nidaly nikomu go nie wysyła. Plik zawiera twoje imię i operacje: zastanów się, komu go dajesz."
       }
      ]
     },
@@ -1592,7 +1610,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Wybierz styl (Aurora, Jasne bento, Neonowy grafit lub Modernizm, jak strona, z menu „Więcej” w plaster miodu), tryb jasny, ciemny lub systemowy oraz przyciski dolnego paska na telefonie. W „Język” wybierasz spośród 7 języków lub język urządzenia. Zapisuje się w twoim profilu."
+       "text": "Wybierz styl (Aurora, Jasne bento, Neonowy grafit lub, z Nidaly Plus albo wyższym planem, Modernizm, cały z sześciokątów, z Nidaly Pro albo wyższym planem Chronograf, z twoim dniem na 24-godzinnym zegarku, a z Nidaly Ultimate Horyzont, krajobraz, który zmienia się z porą dnia i zapala okno dla każdego dzisiejszego zadania; style spoza twojego planu możesz zobaczyć przez 30 sekund). Każdy styl może być jasny lub ciemny: dotknij jego miniatury albo zostaw tryb systemowy. Wybierz też przyciski dolnego paska na telefonie. W „Język” wybierasz spośród 7 języków lub język urządzenia. Zapisuje się w twoim profilu."
       }
      ]
     },
@@ -1640,7 +1658,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu. W „Twój plan” widzisz swój plan (Darmowy, Nidaly Plus lub Nidaly Pro) i do kiedy obowiązuje; potem wracasz do Darmowego. Dziś Nidaly niczego nie pobiera: plan zmienia tylko liczbę dziennych wiadomości do asystenta."
+       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu. W „Twój plan” widzisz swój plan (Darmowy, Nidaly Plus, Nidaly Pro lub Nidaly Ultimate) i do kiedy obowiązuje; potem wracasz do Darmowego. Dotknij go, aby porównać, co zawiera każdy plan i ile ma kosztować miesięcznie i rocznie. Dziś Nidaly niczego nie pobiera: prośba o plan tylko powiadamia zespół, który odpowiada e-mailem. Dziecko może zobaczyć plany, ale prosi o nie osoba dorosła. Po osiągnięciu limitu zachowujesz wszystko, co masz, ale nie możesz dodać więcej. Limity dotyczą każdej osoby i zależą od jej planu. Jeśli administrator przestrzeni ma Ultimate, jego 5 GB jest dla całego domu i nie ma limitu samochodów ani zwierząt; w pozostałych sprawach (podróże, banki, czytnik paragonów, AI i style) każdy zostaje przy swoim planie."
       }
      ]
     },
