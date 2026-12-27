@@ -852,7 +852,7 @@
       },
       {
        "type": "warn",
-       "text": "L'IA (Claude, di Anthropic) può lavorare in qualsiasi paese, anche fuori dall'UE, e solo con il tuo consenso; non riceve mai nomi né età. Costo, calorie e quantità sono approssimativi, non consigli medici, nutrizionali o finanziari. I figli non vedono mai le calorie."
+       "text": "L'IA (Claude, di Anthropic) può lavorare in qualsiasi paese, anche fuori dall'UE, e solo con il tuo consenso; per il menù non riceve i nomi né le età di chi mangia. Costo, calorie e quantità sono approssimativi, non consigli medici, nutrizionali o finanziari. I figli non vedono mai le calorie."
       }
      ]
     },

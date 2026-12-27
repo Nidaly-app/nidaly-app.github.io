@@ -852,7 +852,7 @@
       },
       {
        "type": "warn",
-       "text": "The AI (Claude, by Anthropic) may run in any country, including outside the EU, and only with your consent; it never receives names or ages. Cost, calories and quantities are approximate, not medical, nutritional or financial advice. Children never see calories."
+       "text": "The AI (Claude, by Anthropic) may run in any country, including outside the EU, and only with your consent; for the menu it does not receive the names or ages of the people eating. Cost, calories and quantities are approximate, not medical, nutritional or financial advice. Children never see calories."
       }
      ]
     },

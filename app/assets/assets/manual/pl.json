@@ -852,7 +852,7 @@
       },
       {
        "type": "warn",
-       "text": "AI (Claude od Anthropic) może działać w dowolnym kraju, także poza UE, i tylko za Twoją zgodą; nigdy nie dostaje imion ani wieku. Koszt, kalorie i ilości są przybliżone i nie są poradą medyczną, żywieniową ani finansową. Dzieci nigdy nie widzą kalorii."
+       "text": "AI (Claude od Anthropic) może działać w dowolnym kraju, także poza UE, i tylko za Twoją zgodą; przy układaniu menu nie dostaje imion ani wieku osób, które jedzą. Koszt, kalorie i ilości są przybliżone i nie są poradą medyczną, żywieniową ani finansową. Dzieci nigdy nie widzą kalorii."
       }
      ]
     },
