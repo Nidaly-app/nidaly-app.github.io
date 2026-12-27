@@ -810,6 +810,10 @@
        "text": "Per crearne una, aggiungi nome, foto, porzioni, ingredienti e passaggi."
       },
       {
+       "type": "p",
+       "text": "Se vuoi, aggiungi le calorie a porzione: servono per annotare il piatto in Sport."
+      },
+      {
        "type": "privacy",
        "text": "Le tue ricette sono condivise con lo spazio per impostazione predefinita, come un ricettario di famiglia; ognuna si può rendere privata."
       }
@@ -822,6 +826,10 @@
       {
        "type": "p",
        "text": "Da lunedì a domenica, scegli colazione, pranzo, merenda e cena con una ricetta o testo libero. Il menù compare anche nel calendario."
+      },
+      {
+       "type": "p",
+       "text": "Sui piatti di oggi e dei giorni passati, il pulsante Sport li annota nei tuoi pasti. Lo vedi solo tu: il menù non dice chi ha mangiato cosa."
       }
      ]
     },
@@ -1319,6 +1327,10 @@
        "text": "Registra cosa mangi a colazione, pranzo, spuntino e cena, con le calorie a mano o con lo scanner del telefono. In «Peso» vedi l'ultimo, la variazione in 30 giorni e il grafico."
       },
       {
+       "type": "p",
+       "text": "I piatti del menù di oggi (o di un giorno passato) compaiono in «Pasti»: tocca «Annota», scegli le porzioni ed è fatta. Quando aggiungi un pasto puoi anche sceglierlo «Dal menù» o «Da una ricetta»."
+      },
+      {
        "type": "warn",
        "text": "Le calorie sono approssimative e non sono dati medici né consigli nutrizionali. Per dubbi sulla salute, rivolgiti a un professionista."
       }
@@ -1361,6 +1373,28 @@
       {
        "type": "p",
        "text": "Per il ruolo Figlio/a, il contatore di calorie e il registro del peso sono spenti per impostazione predefinita e l'amministratore può attivarli. Gli obiettivi di peso e di calorie non esistono per i minori."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "IA in Sport",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La prima volta che premi un pulsante IA viene chiesto un permesso a parte, perché sono dati sulla salute. Poi «Calcola con l'IA» propone le calorie di un pasto da ciò che scrivi; «Crea la mia settimana con l'IA», negli allenamenti, prepara una settimana in base alle tue scelte; e «Spiega la mia settimana con l'IA», nel riepilogo, la commenta. Anche l'assistente può consultare e proporre allenamenti e pasti. Nulla viene salvato senza la tua conferma."
+      },
+      {
+       "type": "p",
+       "text": "Dai 14 ai 17 anni deve dare il permesso anche il padre, la madre o il tutore, in Il mio spazio. L'IA lavora solo con gli allenamenti, mai con pasti o calorie. Sotto i 14 anni è chiusa."
+      },
+      {
+       "type": "privacy",
+       "text": "Peso, obiettivo di peso e note degli allenamenti non vengono mai inviati. Puoi ritirare il permesso nel menu ⋮ di Sport o in Impostazioni › Privacy; i tuoi dati non vengono cancellati."
+      },
+      {
+       "type": "warn",
+       "text": "Ciò che dice l'IA è approssimativo e non è un consiglio medico, nutrizionale o sportivo."
       }
      ]
     }
@@ -1434,7 +1468,7 @@
       },
       {
        "type": "privacy",
-       "text": "Vede solo ciò che puoi vedere tu. Non vede le chat né i tuoi dati sulla salute. Prima del primo messaggio ti spiega cosa viene inviato all'IA."
+       "text": "Vede solo ciò che puoi vedere tu. Non vede le chat, e i dati di Sport solo con un permesso a parte. Prima del primo messaggio ti spiega cosa viene inviato all'IA."
       }
      ]
     },
@@ -1454,7 +1488,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In Impostazioni › Cosa può usare l'IA scegli, solo per te, quali moduli può consultare l'IA e in quali può proporre modifiche. All'inizio è tutto attivo. Se disattivi Cucina non potrai usare il menu con l'IA, e se disattivi Finanze non ti spiegherà i budget."
+       "text": "In Impostazioni › Cosa può usare l'IA scegli, solo per te, quali moduli può consultare l'IA e in quali può proporre modifiche. All'inizio è tutto attivo tranne Sport, che richiede un permesso a parte. Se disattivi Cucina non potrai usare il menu con l'IA, e se disattivi Finanze non ti spiegherà i budget."
       }
      ]
     },

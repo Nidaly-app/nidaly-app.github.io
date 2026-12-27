@@ -810,6 +810,10 @@
        "text": "Pour en créer une, ajoutez nom, photo, portions, ingrédients et étapes."
       },
       {
+       "type": "p",
+       "text": "Si vous le souhaitez, ajoutez les calories par portion : elles servent à noter le plat dans Sport."
+      },
+      {
        "type": "privacy",
        "text": "Vos recettes sont partagées avec l'espace par défaut, comme un livre de recettes familial ; chacune peut devenir privée."
       }
@@ -822,6 +826,10 @@
       {
        "type": "p",
        "text": "Du lundi au dimanche, choisissez petit-déjeuner, déjeuner, goûter et dîner avec une recette ou un texte libre. Le menu apparaît aussi dans le calendrier."
+      },
+      {
+       "type": "p",
+       "text": "Sur les plats d'aujourd'hui et des jours passés, le bouton Sport les note dans vos repas. Vous seul le voyez : le menu ne dit pas qui a mangé quoi."
       }
      ]
     },
@@ -1319,6 +1327,10 @@
        "text": "Notez ce que vous mangez au petit-déjeuner, au déjeuner, en collation et au dîner, avec les calories à la main ou avec le scanner du téléphone. Dans « Poids », vous voyez le dernier, la variation sur 30 jours et la courbe."
       },
       {
+       "type": "p",
+       "text": "Les plats du menu d'aujourd'hui (ou d'un jour passé) apparaissent dans « Repas » : touchez « Noter », choisissez les portions et c'est fait. En ajoutant un repas, vous pouvez aussi le choisir « Du menu » ou « D'une recette »."
+      },
+      {
        "type": "warn",
        "text": "Les calories sont approximatives et ne sont ni des données médicales ni un conseil nutritionnel. En cas de doute sur votre santé, consultez un professionnel."
       }
@@ -1361,6 +1373,28 @@
       {
        "type": "p",
        "text": "Pour le rôle Enfant, le compteur de calories et le suivi du poids sont désactivés par défaut et l'administrateur peut les activer. Les objectifs de poids et de calories n'existent pas pour les mineurs."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "L'IA dans Sport",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La première fois que vous appuyez sur un bouton d'IA, une autorisation à part est demandée, car il s'agit de données de santé. Ensuite, « Calculer avec l'IA » propose les calories d'un repas d'après ce que vous écrivez ; « Créer ma semaine avec l'IA », dans les entraînements, prépare une semaine selon vos choix ; et « Expliquer ma semaine avec l'IA », dans le résumé, la commente. L'assistant peut aussi consulter et proposer des entraînements et des repas. Rien n'est enregistré sans votre confirmation."
+      },
+      {
+       "type": "p",
+       "text": "De 14 à 17 ans, le père, la mère ou le tuteur doit aussi donner son accord, dans Mon espace. L'IA ne travaille qu'avec les entraînements, jamais avec les repas ni les calories. Avant 14 ans, elle est fermée."
+      },
+      {
+       "type": "privacy",
+       "text": "Votre poids, votre objectif de poids et les notes de vos entraînements ne sont jamais envoyés. Vous pouvez retirer l'autorisation dans le menu ⋮ de Sport ou dans Paramètres › Confidentialité ; vos données ne sont pas supprimées."
+      },
+      {
+       "type": "warn",
+       "text": "Ce que dit l'IA est approximatif et ne constitue pas un conseil médical, nutritionnel ou sportif."
       }
      ]
     }
@@ -1434,7 +1468,7 @@
       },
       {
        "type": "privacy",
-       "text": "Il ne voit que ce que vous pouvez voir. Il ne voit pas les discussions ni vos données de santé. Avant votre premier message, il explique ce qui est envoyé à l'IA."
+       "text": "Il ne voit que ce que vous pouvez voir. Il ne voit pas les discussions, et les données de Sport seulement avec une autorisation à part. Avant votre premier message, il explique ce qui est envoyé à l'IA."
       }
      ]
     },
@@ -1454,7 +1488,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans Paramètres › Ce que l'IA peut utiliser, vous choisissez, pour vous seulement, quels modules l'IA peut consulter et où elle peut proposer des modifications. Au départ, tout est activé. Si vous désactivez Cuisine, le menu avec l'IA n'est plus disponible ; si vous désactivez Finances, elle n'explique plus les budgets."
+       "text": "Dans Paramètres › Ce que l'IA peut utiliser, vous choisissez, pour vous seulement, quels modules l'IA peut consulter et où elle peut proposer des modifications. Au départ, tout est activé sauf Sport, qui demande une autorisation à part. Si vous désactivez Cuisine, le menu avec l'IA n'est plus disponible ; si vous désactivez Finances, elle n'explique plus les budgets."
       }
      ]
     },

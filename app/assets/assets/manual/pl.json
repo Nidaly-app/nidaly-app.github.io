@@ -810,6 +810,10 @@
        "text": "Aby utworzyć przepis, dodaj nazwę, zdjęcie, porcje, składniki i kroki."
       },
       {
+       "type": "p",
+       "text": "Jeśli chcesz, dodaj kalorie na porcję: przydają się przy zapisywaniu dania w Sporcie."
+      },
+      {
        "type": "privacy",
        "text": "Twoje przepisy są domyślnie wspólne dla przestrzeni, jak rodzinna książka kucharska; każdy można ustawić jako prywatny."
       }
@@ -822,6 +826,10 @@
       {
        "type": "p",
        "text": "Od poniedziałku do niedzieli wybierz śniadanie, obiad, podwieczorek i kolację z przepisu lub jako dowolny tekst. Menu widać też w kalendarzu."
+      },
+      {
+       "type": "p",
+       "text": "Przy daniach z dziś i z minionych dni przycisk Sportu zapisuje je w Twoich posiłkach. Widzisz to tylko Ty: menu nie pokazuje, kto co zjadł."
       }
      ]
     },
@@ -1319,6 +1327,10 @@
        "text": "Zapisuj, co jesz na śniadanie, obiad, przekąskę i kolację, z kaloriami wpisanymi ręcznie lub ze skanera telefonu. W „Waga” widzisz ostatni pomiar, zmianę w 30 dni i wykres."
       },
       {
+       "type": "p",
+       "text": "Dania z dzisiejszego menu (lub z minionego dnia) pojawiają się w „Posiłkach”: stuknij „Zapisz”, wybierz porcje i gotowe. Dodając posiłek, możesz też wybrać go „Z menu” albo „Z przepisu”."
+      },
+      {
        "type": "warn",
        "text": "Kalorie są przybliżone i nie są danymi medycznymi ani poradą żywieniową. W razie wątpliwości dotyczących zdrowia skonsultuj się ze specjalistą."
       }
@@ -1361,6 +1373,28 @@
       {
        "type": "p",
        "text": "Dla roli Dziecko licznik kalorii i rejestr wagi są domyślnie wyłączone, a administrator może je włączyć. Cele wagowe i kaloryczne nie istnieją dla niepełnoletnich."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "AI w Sporcie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przy pierwszym użyciu przycisku AI prosimy o osobną zgodę, bo to dane o zdrowiu. Potem „Oszacuj z AI” proponuje kalorie posiłku na podstawie opisu; „Utwórz mój tydzień z AI” w treningach układa tydzień według twoich wyborów; a „Objaśnij mój tydzień z AI” w podsumowaniu go omawia. Asystent też może przeglądać i proponować treningi i posiłki. Nic nie zapisuje się bez twojego potwierdzenia."
+      },
+      {
+       "type": "p",
+       "text": "Od 14 do 17 lat zgodę musi dać też rodzic lub opiekun, w Mojej przestrzeni. AI pracuje tylko z treningami, nigdy z posiłkami ani kaloriami. Poniżej 14 lat jest niedostępna."
+      },
+      {
+       "type": "privacy",
+       "text": "Waga, cel wagowy i notatki z treningów nigdy nie są wysyłane. Zgodę możesz wycofać w menu ⋮ w Sporcie lub w Ustawienia › Prywatność; twoje dane nie zostaną usunięte."
+      },
+      {
+       "type": "warn",
+       "text": "To, co mówi AI, jest przybliżone i nie jest poradą medyczną, żywieniową ani sportową."
       }
      ]
     }
@@ -1434,7 +1468,7 @@
       },
       {
        "type": "privacy",
-       "text": "Widzi tylko to, co widzisz ty. Nie widzi czatów ani danych o zdrowiu. Przed pierwszą wiadomością wyjaśnia, co jest wysyłane do AI."
+       "text": "Widzi tylko to, co widzisz ty. Nie widzi czatów, a dane ze Sportu tylko po osobnej zgodzie. Przed pierwszą wiadomością wyjaśnia, co jest wysyłane do AI."
       }
      ]
     },
@@ -1454,7 +1488,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W Ustawienia › Z czego może korzystać AI wybierasz, tylko dla siebie, które moduły AI może przeglądać i gdzie może proponować zmiany. Na początku wszystko jest włączone. Po wyłączeniu Kuchni nie skorzystasz z menu z AI, a po wyłączeniu Finansów AI nie wyjaśni budżetów."
+       "text": "W Ustawienia › Z czego może korzystać AI wybierasz, tylko dla siebie, które moduły AI może przeglądać i gdzie może proponować zmiany. Na początku wszystko jest włączone oprócz Sportu, który wymaga osobnej zgody. Po wyłączeniu Kuchni nie skorzystasz z menu z AI, a po wyłączeniu Finansów AI nie wyjaśni budżetów."
       }
      ]
     },

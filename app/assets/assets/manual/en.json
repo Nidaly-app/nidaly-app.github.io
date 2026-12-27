@@ -810,6 +810,10 @@
        "text": "To create one, add a name, photo, servings, ingredients and steps."
       },
       {
+       "type": "p",
+       "text": "If you like, add the calories per serving: they are used when logging the dish in Sport."
+      },
+      {
        "type": "privacy",
        "text": "Your recipes are shared with the space by default, like a family recipe book; each one can be made private."
       }
@@ -822,6 +826,10 @@
       {
        "type": "p",
        "text": "From Monday to Sunday, choose breakfast, lunch, afternoon snack and dinner with a recipe or free text. The menu also appears in the calendar."
+      },
+      {
+       "type": "p",
+       "text": "On today's and past dishes, the Sport button logs them in your meals. Only you can see it: the menu doesn't say who ate what."
       }
      ]
     },
@@ -1319,6 +1327,10 @@
        "text": "Record what you eat at breakfast, lunch, snacks and dinner, with calories entered by hand or with the phone scanner. In \"Weight\" you see the latest, the change over 30 days and the chart."
       },
       {
+       "type": "p",
+       "text": "Dishes from today's menu (or a past day) appear in “Meals”: tap “Log”, choose the servings and that's it. When adding a meal you can also pick it “From the menu” or “From a recipe”."
+      },
+      {
        "type": "warn",
        "text": "Calories are approximate and are not medical data or nutritional advice. If you have health concerns, ask a professional."
       }
@@ -1361,6 +1373,28 @@
       {
        "type": "p",
        "text": "For the Child role, the calorie counter and weight log are off by default and the administrator can turn them on. Weight and calorie goals do not exist for minors."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "AI in Fitness",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The first time you press an AI button, a separate permission is requested because this is health data. Then “Estimate with AI” suggests the calories of a meal from what you write; “Create my week with AI”, in Workouts, prepares a week from the options you choose; and “Explain my week with AI”, in the summary, comments on it. The assistant can also look up and suggest workouts and meals. Nothing is saved until you confirm it."
+      },
+      {
+       "type": "p",
+       "text": "From 14 to 17, a parent or guardian must also give permission, in My space. The AI only works with their workouts, never with meals or calories. Under 14 it is closed."
+      },
+      {
+       "type": "privacy",
+       "text": "Your weight, weight goal and workout notes are never sent. You can withdraw the permission in the ⋮ menu of Fitness or in Settings › Privacy; your data is not deleted."
+      },
+      {
+       "type": "warn",
+       "text": "What the AI says is approximate and is not medical, nutritional or fitness advice."
       }
      ]
     }
@@ -1434,7 +1468,7 @@
       },
       {
        "type": "privacy",
-       "text": "It only sees what you can see. It does not see chats or your health data. Before your first message it explains what is sent to the AI."
+       "text": "It only sees what you can see. It does not see chats, and Fitness data only with a separate permission. Before your first message it explains what is sent to the AI."
       }
      ]
     },
@@ -1454,7 +1488,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In Settings › What the AI can use you choose, just for you, which modules the AI can view and where it can suggest changes. Everything starts turned on. If you turn off Cooking you can't use the AI menu, and if you turn off Finances it won't explain your budgets."
+       "text": "In Settings › What the AI can use you choose, just for you, which modules the AI can view and where it can suggest changes. Everything starts turned on except Fitness, which needs a separate permission. If you turn off Cooking you can't use the AI menu, and if you turn off Finances it won't explain your budgets."
       }
      ]
     },

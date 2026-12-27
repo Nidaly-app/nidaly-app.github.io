@@ -810,6 +810,10 @@
        "text": "Para crear una, añade nombre, foto, raciones, ingredientes y pasos."
       },
       {
+       "type": "p",
+       "text": "Si quieres, añade las calorías por ración: sirven para apuntar el plato en Deporte."
+      },
+      {
        "type": "privacy",
        "text": "Tus recetas se comparten con el espacio por defecto, como un recetario de la familia; cada una se puede hacer privada."
       }
@@ -822,6 +826,10 @@
       {
        "type": "p",
        "text": "De lunes a domingo, elige desayuno, comida, merienda y cena con una receta o con texto libre. El menú sale también en el calendario."
+      },
+      {
+       "type": "p",
+       "text": "En los platos de hoy y de días pasados, el botón de Deporte los apunta en tus comidas. Solo lo ves tú: el menú no dice quién ha comido qué."
       }
      ]
     },
@@ -1319,6 +1327,10 @@
        "text": "Apunta lo que comes en desayuno, comida, picoteo y cena, con las calorías a mano o con el escáner del móvil. En «Peso» verás el último, el cambio en 30 días y la gráfica."
       },
       {
+       "type": "p",
+       "text": "Los platos del menú de hoy (o de un día pasado) salen en «Comidas»: pulsa «Apuntar», elige las raciones y ya está. Al apuntar una comida también puedes elegirla «Del menú» o «De una receta»."
+      },
+      {
        "type": "warn",
        "text": "Las calorías son aproximadas y no son datos médicos ni consejo nutricional. Ante dudas de salud, consulta a un profesional."
       }
@@ -1361,6 +1373,28 @@
       {
        "type": "p",
        "text": "Para el rol Hijo/a, el contador de calorías y el registro del peso vienen apagados y el administrador puede activarlos. Los objetivos de peso y de calorías no existen para menores."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "IA en Deporte",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "La primera vez que pulses un botón de IA se pide un permiso aparte, porque son datos de salud. Después, «Calcular con IA» propone las calorías de una comida a partir de lo que escribes; «Crear mi semana con IA», en Entrenos, prepara una semana según lo que elijas; y «Explicar mi semana con IA», en el resumen, la comenta. El asistente también puede consultar y proponer entrenos y comidas. Nada se guarda sin que lo confirmes."
+      },
+      {
+       "type": "p",
+       "text": "De 14 a 17 años también tiene que dar permiso el padre, la madre o el tutor, en Mi espacio. La IA solo trabaja con sus entrenos, nunca con comidas ni calorías. Con menos de 14 años está cerrada."
+      },
+      {
+       "type": "privacy",
+       "text": "Nunca se envían tu peso, tu objetivo de peso ni las notas de tus entrenos. Puedes retirar el permiso en el menú ⋮ de Deporte o en Ajustes › Privacidad; tus datos no se borran."
+      },
+      {
+       "type": "warn",
+       "text": "Lo que dice la IA es aproximado y no es consejo médico, nutricional ni deportivo."
       }
      ]
     }
@@ -1434,7 +1468,7 @@
       },
       {
        "type": "privacy",
-       "text": "Solo ve lo que tú puedes ver. No ve los chats ni tus datos de salud. Antes del primer mensaje te explica qué se envía a la IA."
+       "text": "Solo ve lo que tú puedes ver. No ve los chats, y los datos de Deporte solo con un permiso aparte. Antes del primer mensaje te explica qué se envía a la IA."
       }
      ]
     },
@@ -1454,7 +1488,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En Ajustes › Qué puede usar la IA eliges, solo para ti, qué módulos puede consultar la IA y en cuáles puede proponer cambios. Al principio está todo encendido. Si apagas Cocina no podrás usar el menú con IA, y si apagas Economía no te explicará los presupuestos."
+       "text": "En Ajustes › Qué puede usar la IA eliges, solo para ti, qué módulos puede consultar la IA y en cuáles puede proponer cambios. Al principio está todo encendido, menos Deporte, que necesita un permiso aparte. Si apagas Cocina no podrás usar el menú con IA, y si apagas Economía no te explicará los presupuestos."
       }
      ]
     },
