@@ -163,6 +163,24 @@
      ]
     },
     {
+     "id": "semana",
+     "title": "Your week",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In the \"Your week\" card, \"See my week\" tells you in a few sentences what's coming in the next seven days and which days are fullest. It only works when you tap it and is kept on your device until the next day. It comes with Nidaly Pro or higher. If you don't want it, hide it in \"Customize home\"."
+      },
+      {
+       "type": "privacy",
+       "text": "The AI receives the titles and times of your events, tasks, reminders and exams, and what is about to expire. Never Fitness, Finances, notes, chats or places."
+      },
+      {
+       "type": "warn",
+       "text": "It is written by an AI and may be wrong. Your calendar is what counts."
+      }
+     ]
+    },
+    {
      "id": "accesos",
      "title": "Shortcuts",
      "blocks": [
@@ -304,6 +322,16 @@
      ]
     },
     {
+     "id": "ia",
+     "title": "Split into tasks with AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Split into tasks\", inside the project, suggests the steps in order, with rough dates if the project has a date. What you already have appears unticked. Remove or change whatever you like: nothing is saved until you confirm, and you choose who does each task."
+      }
+     ]
+    },
+    {
      "id": "avance",
      "title": "Progress",
      "blocks": [
@@ -377,6 +405,33 @@
       {
        "type": "privacy",
        "text": "Only you see \"Personal\"; the whole space sees \"Family\". In a family space, events are family events by default."
+      }
+     ]
+    },
+    {
+     "id": "circular",
+     "title": "Notice to events",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Paste a school notice, an email or any text with dates and the AI finds the events. In the mobile app it can also read it from a photo. It comes with Nidaly Plus or higher."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Tap \"Notice to events\", below the month.",
+        "Paste the text and delete any names and phone numbers that aren't needed.",
+        "Tap \"Find dates\" and check each event: doubtful dates and what you already have appear unticked.",
+        "Choose whether the whole space or only you can see them, and save."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "The photo is read on your phone and is not sent. The AI only receives the text and today's date, nothing from your calendar."
+      },
+      {
+       "type": "warn",
+       "text": "Always compare dates and times with the original text."
       }
      ]
     },
@@ -490,6 +545,20 @@
       {
        "type": "p",
        "text": "Opening a note shows it for reading (you can select the text). To change it, tap \"Edit\". You can also delete it from there."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "Summarise and find tasks with AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "With a note open, \"Summarise\" sums it up in a few sentences; it is only added to the note if you ask. \"Find tasks\" looks for things to do and their dates, and lets you choose which tasks to create. A private note gives private tasks."
+      },
+      {
+       "type": "privacy",
+       "text": "The text of that note is sent to the AI only when you tap the button. If it contains names, they go too."
       }
      ]
     },
@@ -636,6 +705,24 @@
      ]
     },
     {
+     "id": "tarjetas-ia",
+     "title": "Flashcards with AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In study notes of yours that are already saved, \"Create flashcards\" suggests up to 20 cards using only what the text says. Remove or change any of them before saving. It doesn't read photos."
+      },
+      {
+       "type": "p",
+       "text": "From 14 to 17 it can be used if the administrator allows the assistant for children. Under 14, the AI is closed."
+      },
+      {
+       "type": "warn",
+       "text": "The AI may be wrong: compare the answers with your notes before studying them."
+      }
+     ]
+    },
+    {
      "id": "estudiar",
      "title": "Study timer",
      "blocks": [
@@ -772,6 +859,20 @@
       {
        "type": "p",
        "text": "\"Use one\" takes off one unit; when it runs out, it offers to add it to the shopping list. \"Add to shopping\" sends it to the list."
+      }
+     ]
+    },
+    {
+     "id": "cocinar-ia",
+     "title": "What can I cook with this?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "This button, also found in Cooking, suggests up to three dishes that use what expires first, showing what they use and what is missing. When you choose one it is added to today's meal without removing what was there, and what is missing can go to the shopping list."
+      },
+      {
+       "type": "warn",
+       "text": "It never uses expired food and takes into account the allergies in your menu rules, but it may be wrong. Always check the label, the date and the state of the food."
       }
      ]
     },
@@ -1151,6 +1252,24 @@
       {
        "type": "p",
        "text": "Packing has a shared list and one just for you, with templates to get started. In a shared trip, \"Trip chat\" opens a group with everyone going."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "Itinerary and packing with AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Suggest an itinerary\" fills only the free slots of the trip, at the pace you choose. \"Prepare packing list\" suggests what to take and adds it to the list you are viewing, the shared one or yours. It needs the destination and dates, and nothing is saved until you confirm."
+      },
+      {
+       "type": "privacy",
+       "text": "The AI receives the destination, dates, busy hours and what is already on the packing list. Never who is travelling, bookings or expenses."
+      },
+      {
+       "type": "warn",
+       "text": "Check that the places exist, opening times, prices and the documents you need. Packing is based on usual weather, not on the forecast."
       }
      ]
     }
@@ -1573,6 +1692,10 @@
       {
        "type": "p",
        "text": "In Settings › What the AI can use you choose, just for you, which modules the AI can view and where it can suggest changes. Everything starts turned on except Fitness, which needs a separate permission. If you turn off Cooking you can't use the AI menu, and if you turn off Finances it won't explain your budgets."
+      },
+      {
+       "type": "p",
+       "text": "The AI buttons in each section depend on this too: if you turn off Notes, Projects, Fridge, Travel, Studies or Calendar, theirs stop working. \"Your week\" and \"Notice to events\" go with Calendar."
       }
      ]
     },

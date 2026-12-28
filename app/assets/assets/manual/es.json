@@ -163,6 +163,24 @@
      ]
     },
     {
+     "id": "semana",
+     "title": "Tu semana",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En la tarjeta «Tu semana», «Ver mi semana» te cuenta en pocas frases lo que viene en los próximos siete días y cuáles son tus días más llenos. Solo trabaja cuando la pulsas y se guarda en tu dispositivo hasta el día siguiente. Va con Nidaly Pro o superior. Si no la quieres, ocúltala en «Personalizar inicio»."
+      },
+      {
+       "type": "privacy",
+       "text": "La IA recibe los títulos y las horas de tus eventos, tareas, recordatorios y exámenes, y lo que caduca. Nunca Deporte, Economía, notas, chats ni lugares."
+      },
+      {
+       "type": "warn",
+       "text": "La escribe una IA y puede equivocarse. Lo que manda es tu calendario."
+      }
+     ]
+    },
+    {
      "id": "accesos",
      "title": "Accesos rápidos",
      "blocks": [
@@ -304,6 +322,16 @@
      ]
     },
     {
+     "id": "ia",
+     "title": "Dividir en tareas con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Dividir en tareas», dentro del proyecto, propone los pasos en orden, con fechas orientativas si el proyecto tiene fecha. Lo que ya tienes sale sin marcar. Quitas o cambias lo que quieras y nada se guarda hasta que lo confirmas; quién hace cada tarea lo eliges tú."
+      }
+     ]
+    },
+    {
      "id": "avance",
      "title": "Avance",
      "blocks": [
@@ -377,6 +405,33 @@
       {
        "type": "privacy",
        "text": "«Personal» solo lo ves tú; «Familiar» lo ve todo el espacio. En un espacio familiar, los eventos nacen familiares."
+      }
+     ]
+    },
+    {
+     "id": "circular",
+     "title": "Circular a eventos",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pega una circular del colegio, un correo o cualquier texto con fechas y la IA saca los eventos. En la app del móvil también puede leerlo de una foto. Va con Nidaly Plus o superior."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Pulsa «Circular a eventos», debajo del mes.",
+        "Pega el texto y borra los nombres y teléfonos que no hagan falta.",
+        "Pulsa «Buscar fechas» y revisa cada evento: las fechas dudosas y lo que ya tienes salen sin marcar.",
+        "Elige si los ve todo el espacio o solo tú, y guarda."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "La foto se lee en tu móvil y no se envía. A la IA solo le llegan el texto y la fecha de hoy, nada de tu calendario."
+      },
+      {
+       "type": "warn",
+       "text": "Compara siempre las fechas y las horas con el texto original."
       }
      ]
     },
@@ -490,6 +545,20 @@
       {
        "type": "p",
        "text": "Al abrir una nota se lee (puedes seleccionar el texto). Para cambiarla, pulsa «Modificar». Desde ahí también puedes eliminarla."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "Resumir y sacar tareas con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con una nota abierta, «Resumir» la cuenta en pocas frases; solo se añade a la nota si lo pides. «Sacar tareas» busca lo que hay que hacer y sus fechas, y te deja elegir qué tareas crear. De una nota privada salen tareas privadas."
+      },
+      {
+       "type": "privacy",
+       "text": "Se envía a la IA el texto de esa nota, solo cuando pulsas el botón. Si lleva nombres, también van."
       }
      ]
     },
@@ -636,6 +705,24 @@
      ]
     },
     {
+     "id": "tarjetas-ia",
+     "title": "Tarjetas con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En unos apuntes tuyos ya guardados, «Crear tarjetas de repaso» propone hasta 20 tarjetas solo con lo que dice el texto. Quitas o cambias las que quieras antes de guardarlas. No lee las fotos."
+      },
+      {
+       "type": "p",
+       "text": "De 14 a 17 años se puede usar si el administrador permite el asistente a los hijos. Con menos de 14, la IA está cerrada."
+      },
+      {
+       "type": "warn",
+       "text": "La IA puede equivocarse: compara las respuestas con tus apuntes antes de estudiarlas."
+      }
+     ]
+    },
+    {
      "id": "estudiar",
      "title": "Temporizador de estudio",
      "blocks": [
@@ -772,6 +859,20 @@
       {
        "type": "p",
        "text": "«Gastar uno» descuenta una unidad; cuando se acaba, te ofrece añadirlo a la compra. «Añadir a la compra» lo manda a la lista."
+      }
+     ]
+    },
+    {
+     "id": "cocinar-ia",
+     "title": "¿Qué cocino con esto?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Este botón, que también está en Cocina, propone hasta tres platos que aprovechan lo que caduca antes, con lo que usan y lo que falta. Al elegir uno se añade a la comida de hoy, sin quitar lo que ya hubiera, y lo que falta puede pasar a la compra."
+      },
+      {
+       "type": "warn",
+       "text": "Nunca usa lo caducado y tiene en cuenta las alergias de las normas de tu menú, pero puede equivocarse. Mira siempre la etiqueta, la fecha y el estado de los alimentos."
       }
      ]
     },
@@ -1151,6 +1252,24 @@
       {
        "type": "p",
        "text": "El equipaje tiene una lista común y otra solo tuya, con plantillas para empezar. En un viaje compartido, «Chat del viaje» abre un grupo con todos los que van."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "Itinerario y equipaje con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Proponer itinerario» llena solo los huecos libres del viaje, al ritmo que elijas. «Preparar equipaje» propone qué llevar y lo añade a la lista que estás mirando, la común o la tuya. Hacen falta el destino y las fechas, y nada se guarda hasta que lo confirmas."
+      },
+      {
+       "type": "privacy",
+       "text": "La IA recibe el destino, las fechas, las horas ocupadas y lo que ya hay en la lista del equipaje. Nunca quién viaja, las reservas ni los gastos."
+      },
+      {
+       "type": "warn",
+       "text": "Comprueba que los sitios existen, los horarios, los precios y los documentos que necesitas. El equipaje se basa en el tiempo habitual, no en la previsión."
       }
      ]
     }
@@ -1573,6 +1692,10 @@
       {
        "type": "p",
        "text": "En Ajustes › Qué puede usar la IA eliges, solo para ti, qué módulos puede consultar la IA y en cuáles puede proponer cambios. Al principio está todo encendido, menos Deporte, que necesita un permiso aparte. Si apagas Cocina no podrás usar el menú con IA, y si apagas Economía no te explicará los presupuestos."
+      },
+      {
+       "type": "p",
+       "text": "Los botones de IA de cada apartado también dependen de esto: si apagas Notas, Proyectos, Nevera, Viajes, Estudios o Calendario, los suyos dejan de funcionar. «Tu semana» y «Circular a eventos» van con Calendario."
       }
      ]
     },

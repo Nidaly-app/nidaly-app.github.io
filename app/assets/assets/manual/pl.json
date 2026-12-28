@@ -163,6 +163,24 @@
      ]
     },
     {
+     "id": "semana",
+     "title": "Twój tydzień",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Na karcie „Twój tydzień” przycisk „Pokaż mój tydzień” w kilku zdaniach mówi, co czeka Cię w najbliższych siedmiu dniach i które dni są najbardziej zajęte. Działa tylko po dotknięciu, a wynik zostaje na Twoim urządzeniu do następnego dnia. Dostępne od planu Nidaly Pro. Jeśli jej nie chcesz, ukryj ją przyciskiem „Dostosuj ekran główny”."
+      },
+      {
+       "type": "privacy",
+       "text": "AI otrzymuje tytuły i godziny wydarzeń, zadań, przypomnień i egzaminów oraz to, co wkrótce traci ważność. Nigdy Sport, Finanse, notatki, czaty ani miejsca."
+      },
+      {
+       "type": "warn",
+       "text": "Pisze to AI i może się mylić. Decyduje Twój kalendarz."
+      }
+     ]
+    },
+    {
      "id": "accesos",
      "title": "Szybkie skróty",
      "blocks": [
@@ -304,6 +322,16 @@
      ]
     },
     {
+     "id": "ia",
+     "title": "Podział na zadania z AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Podziel na zadania” w projekcie proponuje kolejne kroki, z orientacyjnymi datami, jeśli projekt ma datę. To, co już masz, jest odznaczone. Usuń lub zmień, co chcesz: nic nie zapisuje się bez potwierdzenia, a kto zrobi każde zadanie, wybierasz Ty."
+      }
+     ]
+    },
+    {
      "id": "avance",
      "title": "Postęp",
      "blocks": [
@@ -377,6 +405,33 @@
       {
        "type": "privacy",
        "text": "„Osobiste” widzisz tylko ty; „Rodzinne” widzi cała przestrzeń. W przestrzeni rodzinnej wydarzenia są domyślnie rodzinne."
+      }
+     ]
+    },
+    {
+     "id": "circular",
+     "title": "Pismo na wydarzenia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wklej pismo ze szkoły, e-mail lub dowolny tekst z datami, a AI znajdzie w nim wydarzenia. W aplikacji na telefonie może też odczytać go ze zdjęcia. Dostępne od planu Nidaly Plus."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Pismo na wydarzenia” pod miesiącem.",
+        "Wklej tekst i usuń zbędne nazwiska i telefony.",
+        "Dotknij „Znajdź daty” i sprawdź każde wydarzenie: wątpliwe daty i to, co już masz, są odznaczone.",
+        "Wybierz, czy widzi je cała przestrzeń, czy tylko Ty, i zapisz."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Zdjęcie jest odczytywane na Twoim telefonie i nie jest wysyłane. AI otrzymuje tylko tekst i dzisiejszą datę, nic z Twojego kalendarza."
+      },
+      {
+       "type": "warn",
+       "text": "Zawsze porównaj daty i godziny z oryginalnym tekstem."
       }
      ]
     },
@@ -490,6 +545,20 @@
       {
        "type": "p",
        "text": "Otwarta notatka jest w trybie czytania (możesz zaznaczyć tekst). Aby ją zmienić, dotknij „Edytuj”. Stamtąd możesz ją też usunąć."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "Streszczenie i zadania z AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przy otwartej notatce „Streść” opisuje ją w kilku zdaniach; streszczenie trafia do notatki tylko wtedy, gdy o to poprosisz. „Znajdź zadania” szuka rzeczy do zrobienia i ich dat i pozwala wybrać, które zadania utworzyć. Z prywatnej notatki powstają prywatne zadania."
+      },
+      {
+       "type": "privacy",
+       "text": "Tekst tej notatki trafia do AI tylko wtedy, gdy dotkniesz przycisku. Jeśli zawiera imiona, one też zostaną wysłane."
       }
      ]
     },
@@ -636,6 +705,24 @@
      ]
     },
     {
+     "id": "tarjetas-ia",
+     "title": "Fiszki z AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W Twoich zapisanych notatkach z nauki „Utwórz fiszki” proponuje do 20 fiszek wyłącznie na podstawie tekstu. Przed zapisaniem możesz usunąć lub zmienić dowolne z nich. Zdjęcia nie są odczytywane."
+      },
+      {
+       "type": "p",
+       "text": "W wieku od 14 do 17 lat można z tego korzystać, jeśli administrator zezwala dzieciom na asystenta. Poniżej 14 lat AI jest niedostępna."
+      },
+      {
+       "type": "warn",
+       "text": "AI może się mylić: przed nauką porównaj odpowiedzi z notatkami."
+      }
+     ]
+    },
+    {
      "id": "estudiar",
      "title": "Minutnik nauki",
      "blocks": [
@@ -772,6 +859,20 @@
       {
        "type": "p",
        "text": "„Zużyj jeden” odejmuje jedną sztukę; gdy produkt się skończy, aplikacja zaproponuje dodanie go do zakupów. „Dodaj do zakupów” wysyła go na listę."
+      }
+     ]
+    },
+    {
+     "id": "cocinar-ia",
+     "title": "Co z tego ugotować?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ten przycisk, dostępny też w Kuchni, proponuje do trzech dań z tego, co najszybciej traci ważność, i pokazuje, czego używają i czego brakuje. Wybrane danie trafia do dzisiejszego posiłku bez usuwania tego, co już tam było, a brakujące rzeczy można dodać do zakupów."
+      },
+      {
+       "type": "warn",
+       "text": "Nigdy nie używa przeterminowanych produktów i uwzględnia alergie z zasad menu, ale może się mylić. Zawsze sprawdzaj etykietę, datę i stan żywności."
       }
      ]
     },
@@ -1151,6 +1252,24 @@
       {
        "type": "p",
        "text": "Bagaż ma wspólną listę i listę tylko twoją, z szablonami na start. We wspólnej podróży „Czat podróży” otwiera grupę ze wszystkimi uczestnikami."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "Plan podróży i bagaż z AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Zaproponuj plan podróży” wypełnia tylko wolne godziny podróży, w wybranym przez Ciebie tempie. „Przygotuj bagaż” proponuje, co zabrać, i dodaje to do listy, którą właśnie przeglądasz, wspólnej lub Twojej. Potrzebne są cel i daty, a nic nie zapisuje się bez potwierdzenia."
+      },
+      {
+       "type": "privacy",
+       "text": "AI otrzymuje cel, daty, zajęte godziny i to, co już jest na liście bagażu. Nigdy to, kto podróżuje, rezerwacje ani wydatki."
+      },
+      {
+       "type": "warn",
+       "text": "Sprawdź, czy miejsca istnieją, godziny otwarcia, ceny i potrzebne dokumenty. Bagaż opiera się na typowej pogodzie, a nie na prognozie."
       }
      ]
     }
@@ -1573,6 +1692,10 @@
       {
        "type": "p",
        "text": "W Ustawienia › Z czego może korzystać AI wybierasz, tylko dla siebie, które moduły AI może przeglądać i gdzie może proponować zmiany. Na początku wszystko jest włączone oprócz Sportu, który wymaga osobnej zgody. Po wyłączeniu Kuchni nie skorzystasz z menu z AI, a po wyłączeniu Finansów AI nie wyjaśni budżetów."
+      },
+      {
+       "type": "p",
+       "text": "Zależą od tego także przyciski AI w poszczególnych sekcjach: po wyłączeniu Notatek, Projektów, Lodówki, Podróży, Nauki lub Kalendarza ich przyciski przestają działać. „Twój tydzień” i „Pismo na wydarzenia” należą do Kalendarza."
       }
      ]
     },

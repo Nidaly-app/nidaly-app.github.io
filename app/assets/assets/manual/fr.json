@@ -163,6 +163,24 @@
      ]
     },
     {
+     "id": "semana",
+     "title": "Votre semaine",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans la carte « Votre semaine », « Voir ma semaine » vous raconte en quelques phrases ce qui arrive dans les sept prochains jours et vos journées les plus chargées. Elle ne travaille que lorsque vous la touchez et reste sur votre appareil jusqu'au lendemain. Elle est incluse à partir de Nidaly Pro. Si vous n'en voulez pas, masquez-la dans « Personnaliser l'accueil »."
+      },
+      {
+       "type": "privacy",
+       "text": "L'IA reçoit les titres et les heures de vos événements, tâches, rappels et examens, et ce qui périme bientôt. Jamais Sport, Finances, notes, discussions ni lieux."
+      },
+      {
+       "type": "warn",
+       "text": "C'est écrit par une IA, qui peut se tromper. C'est votre calendrier qui fait foi."
+      }
+     ]
+    },
+    {
      "id": "accesos",
      "title": "Raccourcis",
      "blocks": [
@@ -304,6 +322,16 @@
      ]
     },
     {
+     "id": "ia",
+     "title": "Diviser en tâches avec l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "« Diviser en tâches », dans le projet, propose les étapes dans l'ordre, avec des dates indicatives si le projet a une date. Ce que vous avez déjà apparaît décoché. Retirez ou modifiez ce que vous voulez : rien n'est enregistré avant votre confirmation, et c'est vous qui choisissez qui fait chaque tâche."
+      }
+     ]
+    },
+    {
      "id": "avance",
      "title": "Avancement",
      "blocks": [
@@ -377,6 +405,33 @@
       {
        "type": "privacy",
        "text": "« Personnel », vous seul le voyez ; « Familial », tout l'espace le voit. Dans un espace familial, les événements sont familiaux par défaut."
+      }
+     ]
+    },
+    {
+     "id": "circular",
+     "title": "Circulaire en événements",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Collez une circulaire de l'école, un e-mail ou tout texte avec des dates et l'IA en tire les événements. Dans l'application mobile, elle peut aussi le lire depuis une photo. Inclus à partir de Nidaly Plus."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Touchez « Circulaire en événements », sous le mois.",
+        "Collez le texte et effacez les noms et téléphones inutiles.",
+        "Touchez « Chercher les dates » et vérifiez chaque événement : les dates douteuses et ce que vous avez déjà apparaissent décochés.",
+        "Choisissez si tout l'espace ou vous seul pouvez les voir, puis enregistrez."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "La photo est lue sur votre téléphone et n'est pas envoyée. L'IA ne reçoit que le texte et la date du jour, rien de votre calendrier."
+      },
+      {
+       "type": "warn",
+       "text": "Comparez toujours les dates et les heures avec le texte d'origine."
       }
      ]
     },
@@ -490,6 +545,20 @@
       {
        "type": "p",
        "text": "En ouvrant une note, vous la lisez (vous pouvez sélectionner le texte). Pour la changer, touchez « Modifier ». Vous pouvez aussi la supprimer depuis là."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "Résumer et trouver des tâches avec l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Avec une note ouverte, « Résumer » la raconte en quelques phrases ; le résumé n'est ajouté à la note que si vous le demandez. « Trouver les tâches » cherche ce qu'il y a à faire et les dates, et vous laisse choisir les tâches à créer. Une note privée donne des tâches privées."
+      },
+      {
+       "type": "privacy",
+       "text": "Le texte de cette note est envoyé à l'IA uniquement lorsque vous touchez le bouton. S'il contient des noms, ils partent aussi."
       }
      ]
     },
@@ -636,6 +705,24 @@
      ]
     },
     {
+     "id": "tarjetas-ia",
+     "title": "Fiches avec l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans vos propres cours déjà enregistrés, « Créer des fiches » propose jusqu'à 20 fiches, uniquement à partir du texte. Retirez ou modifiez celles que vous voulez avant de les enregistrer. Les photos ne sont pas lues."
+      },
+      {
+       "type": "p",
+       "text": "De 14 à 17 ans, c'est possible si l'administrateur autorise l'assistant pour les enfants. Avant 14 ans, l'IA est fermée."
+      },
+      {
+       "type": "warn",
+       "text": "L'IA peut se tromper : comparez les réponses avec vos cours avant de les apprendre."
+      }
+     ]
+    },
+    {
      "id": "estudiar",
      "title": "Minuteur d'étude",
      "blocks": [
@@ -772,6 +859,20 @@
       {
        "type": "p",
        "text": "« En utiliser un » retire une unité ; quand le produit est fini, l'application propose de l'ajouter aux courses. « Ajouter aux courses » l'envoie à la liste."
+      }
+     ]
+    },
+    {
+     "id": "cocinar-ia",
+     "title": "Que cuisiner avec ça ?",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Ce bouton, présent aussi dans Cuisine, propose jusqu'à trois plats qui utilisent ce qui périme en premier, avec ce qu'ils utilisent et ce qui manque. Le plat choisi s'ajoute au repas du jour sans retirer ce qui s'y trouve, et ce qui manque peut aller dans les courses."
+      },
+      {
+       "type": "warn",
+       "text": "Il n'utilise jamais d'aliments périmés et tient compte des allergies de vos règles du menu, mais il peut se tromper. Vérifiez toujours l'étiquette, la date et l'état des aliments."
       }
      ]
     },
@@ -1151,6 +1252,24 @@
       {
        "type": "p",
        "text": "Les bagages ont une liste commune et une liste rien qu'à vous, avec des modèles pour commencer. Dans un voyage partagé, « Chat du voyage » ouvre un groupe avec tous les participants."
+      }
+     ]
+    },
+    {
+     "id": "ia",
+     "title": "Itinéraire et bagages avec l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "« Proposer un itinéraire » ne remplit que les créneaux libres du voyage, au rythme que vous choisissez. « Préparer les bagages » propose quoi emporter et l'ajoute à la liste que vous regardez, la commune ou la vôtre. Il faut la destination et les dates, et rien n'est enregistré avant votre confirmation."
+      },
+      {
+       "type": "privacy",
+       "text": "L'IA reçoit la destination, les dates, les heures occupées et ce qui est déjà dans la liste des bagages. Jamais qui voyage, les réservations ni les dépenses."
+      },
+      {
+       "type": "warn",
+       "text": "Vérifiez que les lieux existent, les horaires, les prix et les documents nécessaires. Les bagages se basent sur le temps habituel, pas sur les prévisions."
       }
      ]
     }
@@ -1573,6 +1692,10 @@
       {
        "type": "p",
        "text": "Dans Paramètres › Ce que l'IA peut utiliser, vous choisissez, pour vous seulement, quels modules l'IA peut consulter et où elle peut proposer des modifications. Au départ, tout est activé sauf Sport, qui demande une autorisation à part. Si vous désactivez Cuisine, le menu avec l'IA n'est plus disponible ; si vous désactivez Finances, elle n'explique plus les budgets."
+      },
+      {
+       "type": "p",
+       "text": "Les boutons d'IA de chaque rubrique en dépendent aussi : si vous désactivez Notes, Projets, Frigo, Voyages, Études ou Calendrier, les leurs ne fonctionnent plus. « Votre semaine » et « Circulaire en événements » vont avec Calendrier."
       }
      ]
     },
