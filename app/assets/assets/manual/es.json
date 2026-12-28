@@ -1377,6 +1377,32 @@
      ]
     },
     {
+     "id": "progreso",
+     "title": "Progreso por ejercicio",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En un entreno, «Añadir ejercicio» apunta lo que has hecho en cada uno: kilos y repeticiones, segundos o minutos de cada serie. Elige uno de la lista o escribe el tuyo. Si ya lo habías hecho, verás «La última vez» y podrás repetir lo mismo."
+      },
+      {
+       "type": "p",
+       "text": "En «Resumen», «Progreso por ejercicio» reúne los que más haces; en la ficha de cada ejercicio está «Tu progreso». Apuntar es gratis, y siempre ves la última vez y cuántos días lo has hecho."
+      },
+      {
+       "type": "p",
+       "text": "Con Nidaly Pro o superior ves además la gráfica de 3 meses, de un año o de todo, la mejor marca y la lista de días. «Informe en PDF» guarda un mes o un año, sin tu peso, calorías, comidas ni notas."
+      },
+      {
+       "type": "privacy",
+       "text": "Solo lo ves tú, y las series nunca se envían a la IA ni al asistente. El PDF lleva datos de salud: guárdalo donde solo lo veas tú."
+      },
+      {
+       "type": "warn",
+       "text": "Es un registro de lo que has apuntado, no un consejo deportivo ni médico."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Comidas y peso",
      "blocks": [
@@ -1448,7 +1474,7 @@
       },
       {
        "type": "privacy",
-       "text": "Nunca se envían tu peso, tu objetivo de peso ni las notas de tus entrenos. Puedes retirar el permiso en el menú ⋮ de Deporte o en Ajustes › Privacidad; tus datos no se borran."
+       "text": "Nunca se envían tu peso, tu objetivo de peso, las series que apuntas ni las notas de tus entrenos. Puedes retirar el permiso en el menú ⋮ de Deporte o en Ajustes › Privacidad; tus datos no se borran."
       },
       {
        "type": "warn",

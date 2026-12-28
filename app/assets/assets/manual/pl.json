@@ -1377,6 +1377,32 @@
      ]
     },
     {
+     "id": "progreso",
+     "title": "Postępy w ćwiczeniach",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W treningu „Dodaj ćwiczenie” zapisuje, co zrobiono w każdym z nich: kilogramy i powtórzenia, sekundy lub minuty każdej serii. Wybierz ćwiczenie z listy albo wpisz własne. Jeśli było już wcześniej, zobaczysz „Ostatnio” i możesz powtórzyć to samo."
+      },
+      {
+       "type": "p",
+       "text": "W „Podsumowaniu” „Postępy w ćwiczeniach” zbierają te, które robisz najczęściej; na stronie każdego ćwiczenia są „Twoje postępy”. Zapisywanie jest bezpłatne i zawsze widać ostatni raz oraz liczbę dni."
+      },
+      {
+       "type": "p",
+       "text": "Z Nidaly Pro lub wyższym planem widać też wykres z 3 miesięcy, roku lub całego okresu, najlepszy wynik i listę dni. „Raport PDF” zapisuje miesiąc lub rok, bez wagi, kalorii, posiłków i notatek."
+      },
+      {
+       "type": "privacy",
+       "text": "Widzisz to tylko ty, a serie nigdy nie są wysyłane do AI ani do asystenta. PDF zawiera dane o zdrowiu: przechowuj go tam, gdzie nikt inny go nie zobaczy."
+      },
+      {
+       "type": "warn",
+       "text": "To zapis twoich danych, a nie porada sportowa ani medyczna."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Posiłki i waga",
      "blocks": [
@@ -1448,7 +1474,7 @@
       },
       {
        "type": "privacy",
-       "text": "Waga, cel wagowy i notatki z treningów nigdy nie są wysyłane. Zgodę możesz wycofać w menu ⋮ w Sporcie lub w Ustawienia › Prywatność; twoje dane nie zostaną usunięte."
+       "text": "Waga, cel wagowy, zapisane serie i notatki z treningów nigdy nie są wysyłane. Zgodę możesz wycofać w menu ⋮ w Sporcie lub w Ustawienia › Prywatność; twoje dane nie zostaną usunięte."
       },
       {
        "type": "warn",

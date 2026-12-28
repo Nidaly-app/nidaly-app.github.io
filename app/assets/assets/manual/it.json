@@ -1377,6 +1377,32 @@
      ]
     },
     {
+     "id": "progreso",
+     "title": "Progressi per esercizio",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In un allenamento, «Aggiungi esercizio» segna quello che hai fatto in ognuno: chili e ripetizioni, secondi o minuti di ogni serie. Scegline uno dall'elenco o scrivi il tuo. Se l'avevi già fatto, vedrai «L'ultima volta» e potrai ripetere uguale."
+      },
+      {
+       "type": "p",
+       "text": "In «Riepilogo», «Progressi per esercizio» raccoglie quelli che fai di più; nella scheda di ogni esercizio c'è «I tuoi progressi». Segnare è gratis, e vedi sempre l'ultima volta e quanti giorni l'hai fatto."
+      },
+      {
+       "type": "p",
+       "text": "Con Nidaly Pro o superiore vedi anche il grafico di 3 mesi, di un anno o di tutto, il miglior risultato e l'elenco dei giorni. «Report in PDF» salva un mese o un anno, senza peso, calorie, pasti né note."
+      },
+      {
+       "type": "privacy",
+       "text": "Lo vedi solo tu, e le serie non vengono mai inviate all'IA né all'assistente. Il PDF contiene dati sulla salute: conservalo dove puoi vederlo solo tu."
+      },
+      {
+       "type": "warn",
+       "text": "È un registro di quello che hai segnato, non un consiglio sportivo né medico."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Pasti e peso",
      "blocks": [
@@ -1448,7 +1474,7 @@
       },
       {
        "type": "privacy",
-       "text": "Peso, obiettivo di peso e note degli allenamenti non vengono mai inviati. Puoi ritirare il permesso nel menu ⋮ di Sport o in Impostazioni › Privacy; i tuoi dati non vengono cancellati."
+       "text": "Peso, obiettivo di peso, serie segnate e note degli allenamenti non vengono mai inviati. Puoi ritirare il permesso nel menu ⋮ di Sport o in Impostazioni › Privacy; i tuoi dati non vengono cancellati."
       },
       {
        "type": "warn",

@@ -1377,6 +1377,32 @@
      ]
     },
     {
+     "id": "progreso",
+     "title": "Progrès par exercice",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans une séance, « Ajouter un exercice » note ce que vous avez fait pour chacun : kilos et répétitions, secondes ou minutes de chaque série. Choisissez-en un dans la liste ou écrivez le vôtre. Si vous l'avez déjà fait, vous verrez « La dernière fois » et pourrez refaire pareil."
+      },
+      {
+       "type": "p",
+       "text": "Dans « Résumé », « Progrès par exercice » réunit ceux que vous faites le plus ; la fiche de chaque exercice contient « Vos progrès ». Noter est gratuit, et vous voyez toujours la dernière fois et le nombre de jours."
+      },
+      {
+       "type": "p",
+       "text": "Avec Nidaly Pro ou une offre supérieure, vous voyez aussi le graphique sur 3 mois, un an ou tout l'historique, la meilleure marque et la liste des jours. « Rapport PDF » enregistre un mois ou une année, sans votre poids, vos calories, vos repas ni vos notes."
+      },
+      {
+       "type": "privacy",
+       "text": "Vous seul les voyez, et les séries ne sont jamais envoyées à l'IA ni à l'assistant. Le PDF contient des données de santé : gardez-le là où personne d'autre ne peut le voir."
+      },
+      {
+       "type": "warn",
+       "text": "C'est un relevé de ce que vous avez noté, pas un conseil sportif ni médical."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Repas et poids",
      "blocks": [
@@ -1448,7 +1474,7 @@
       },
       {
        "type": "privacy",
-       "text": "Votre poids, votre objectif de poids et les notes de vos entraînements ne sont jamais envoyés. Vous pouvez retirer l'autorisation dans le menu ⋮ de Sport ou dans Paramètres › Confidentialité ; vos données ne sont pas supprimées."
+       "text": "Votre poids, votre objectif de poids, les séries que vous notez et les notes de vos entraînements ne sont jamais envoyés. Vous pouvez retirer l'autorisation dans le menu ⋮ de Sport ou dans Paramètres › Confidentialité ; vos données ne sont pas supprimées."
       },
       {
        "type": "warn",

@@ -1377,6 +1377,32 @@
      ]
     },
     {
+     "id": "progreso",
+     "title": "Progress by exercise",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In a workout, “Add exercise” logs what you did in each one: kilos and reps, seconds or minutes for every set. Pick one from the list or type your own. If you've done it before, you'll see “Last time” and can repeat the same."
+      },
+      {
+       "type": "p",
+       "text": "In “Summary”, “Progress by exercise” gathers the ones you do most; each exercise's page has “Your progress”. Logging is free, and you always see the last time and how many days you've done it."
+      },
+      {
+       "type": "p",
+       "text": "With Nidaly Pro or higher you also see the chart for 3 months, a year or all time, your best mark and the list of days. “PDF report” saves a month or a year, without your weight, calories, meals or notes."
+      },
+      {
+       "type": "privacy",
+       "text": "Only you see it, and your sets are never sent to the AI or the assistant. The PDF contains health data: keep it where only you can see it."
+      },
+      {
+       "type": "warn",
+       "text": "It is a record of what you logged, not sports or medical advice."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Meals and weight",
      "blocks": [
@@ -1448,7 +1474,7 @@
       },
       {
        "type": "privacy",
-       "text": "Your weight, weight goal and workout notes are never sent. You can withdraw the permission in the ⋮ menu of Fitness or in Settings › Privacy; your data is not deleted."
+       "text": "Your weight, weight goal, logged sets and workout notes are never sent. You can withdraw the permission in the ⋮ menu of Fitness or in Settings › Privacy; your data is not deleted."
       },
       {
        "type": "warn",
