@@ -1187,6 +1187,24 @@
      ]
     },
     {
+     "id": "plan",
+     "title": "Plan z AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Utwórz plan przeglądów z AI” w sekcji przeglądów proponuje, co ile wykonać każdą czynność, na podstawie marki, modelu, roku, paliwa i przebiegu. To, co już masz, jest odznaczone, a plan liczy od ostatniego zapisu. Usuwasz lub zmieniasz, co chcesz, a nic się nie zapisuje bez potwierdzenia."
+      },
+      {
+       "type": "privacy",
+       "text": "Nazwa samochodu, tablice, miejsce parkowania, dokumenty i notatki nigdy nie są wysyłane."
+      },
+      {
+       "type": "warn",
+       "text": "To przybliżona propozycja: ważniejsza jest instrukcja samochodu i opinia warsztatu."
+      }
+     ]
+    },
+    {
      "id": "repostajes",
      "title": "Tankowania i wydatki",
      "blocks": [
@@ -1259,6 +1277,24 @@
       {
        "type": "p",
        "text": "Zapisuj wizyty u weterynarza, szczepienia, odrobaczanie, leki czy strzyżenie, z datą i powtórzeniem. „Zrobione” zapisuje to w historii (z kosztem, który możesz przenieść do Finansów) i przechodzi na następny raz. Wizyty widać też w kalendarzu."
+      }
+     ]
+    },
+    {
+     "id": "plan",
+     "title": "Plan z AI",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Utwórz plan opieki z AI” w dzisiejszym planie proponuje godziny posiłków i spacerów oraz częstotliwość stałej opieki, na podstawie gatunku, rasy, wieku i Waszych godzin w domu. To, co już masz, jest odznaczone. Usuwasz lub zmieniasz, co chcesz, a nic się nie zapisuje bez potwierdzenia."
+      },
+      {
+       "type": "privacy",
+       "text": "Imię, czip, alergie, weterynarz, dokumenty i notatki nigdy nie są wysyłane."
+      },
+      {
+       "type": "warn",
+       "text": "To przybliżona propozycja, nie porada weterynaryjna: o szczepieniach, lekach i dawkach decyduje weterynarz."
       }
      ]
     },

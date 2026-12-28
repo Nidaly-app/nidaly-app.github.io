@@ -1187,6 +1187,24 @@
      ]
     },
     {
+     "id": "plan",
+     "title": "Plan con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Crear plan de mantenimiento con IA», en Mantenimiento, propone cada cuánto toca cada cosa según la marca, el modelo, el año, el combustible y los kilómetros. Lo que ya tienes sale sin marcar, y cuenta desde la última vez que lo apuntaste. Tú quitas o cambias lo que quieras y nada se guarda hasta que lo confirmas."
+      },
+      {
+       "type": "privacy",
+       "text": "Nunca se envían el nombre del coche, la matrícula, dónde está aparcado, los documentos ni las notas."
+      },
+      {
+       "type": "warn",
+       "text": "Es una propuesta aproximada: manda el manual del coche y lo que diga tu taller."
+      }
+     ]
+    },
+    {
      "id": "repostajes",
      "title": "Repostajes y gastos",
      "blocks": [
@@ -1259,6 +1277,24 @@
       {
        "type": "p",
        "text": "Apunta veterinario, vacunas, desparasitación, medicinas o peluquería, con fecha y repetición. «Hecho» lo guarda en el historial (con su importe, que puedes pasar a Economía) y pasa a la próxima vez. Las citas salen también en el calendario."
+      }
+     ]
+    },
+    {
+     "id": "plan",
+     "title": "Plan con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Crear plan de cuidados con IA», en el horario de hoy, propone las horas de comer y pasear y cada cuánto tocan los cuidados que se repiten, según la especie, la raza, la edad y vuestro horario en casa. Lo que ya tienes sale sin marcar. Tú quitas o cambias lo que quieras y nada se guarda hasta que lo confirmas."
+      },
+      {
+       "type": "privacy",
+       "text": "Nunca se envían el nombre, el chip, las alergias, el veterinario, los documentos ni las notas."
+      },
+      {
+       "type": "warn",
+       "text": "Es una propuesta aproximada, no consejo veterinario: las vacunas, las medicinas y las dosis las decide tu veterinario."
       }
      ]
     },

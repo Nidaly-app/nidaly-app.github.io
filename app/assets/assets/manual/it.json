@@ -1187,6 +1187,24 @@
      ]
     },
     {
+     "id": "plan",
+     "title": "Piano con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Crea il piano di manutenzione con l'IA», in Manutenzione, propone ogni quanto va fatta ogni cosa in base a marca, modello, anno, carburante e chilometri. Ciò che hai già compare senza spunta, e conta dall'ultima volta annotata. Togli o cambi ciò che vuoi e nulla si salva finché non confermi."
+      },
+      {
+       "type": "privacy",
+       "text": "Il nome dell'auto, la targa, dove è parcheggiata, i documenti e le note non vengono mai inviati."
+      },
+      {
+       "type": "warn",
+       "text": "È una proposta approssimativa: valgono il manuale dell'auto e il parere della tua officina."
+      }
+     ]
+    },
+    {
      "id": "repostajes",
      "title": "Rifornimenti e spese",
      "blocks": [
@@ -1259,6 +1277,24 @@
       {
        "type": "p",
        "text": "Annota veterinario, vaccini, sverminazione, medicine o toelettatura, con data e ripetizione. «Fatto» lo salva nello storico (con il costo, che puoi registrare in Finanze) e passa alla volta successiva. Gli appuntamenti compaiono anche nel calendario."
+      }
+     ]
+    },
+    {
+     "id": "plan",
+     "title": "Piano con IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Crea il piano di cura con l'IA», nell'orario di oggi, propone gli orari dei pasti e delle passeggiate e ogni quanto servono le cure periodiche, in base a specie, razza, età e ai vostri orari a casa. Ciò che hai già compare senza spunta. Togli o cambi ciò che vuoi e nulla si salva finché non confermi."
+      },
+      {
+       "type": "privacy",
+       "text": "Il nome, il microchip, le allergie, il veterinario, i documenti e le note non vengono mai inviati."
+      },
+      {
+       "type": "warn",
+       "text": "È una proposta approssimativa, non un consiglio veterinario: vaccini, medicinali e dosi li decide il tuo veterinario."
       }
      ]
     },

@@ -1187,6 +1187,24 @@
      ]
     },
     {
+     "id": "plan",
+     "title": "Plan avec l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "« Créer un plan d'entretien avec l'IA », dans Entretien, propose la fréquence de chaque opération selon la marque, le modèle, l'année, le carburant et les kilomètres. Ce que vous avez déjà apparaît décoché, et il compte à partir de la dernière fois notée. Vous retirez ou modifiez ce que vous voulez et rien n'est enregistré sans votre confirmation."
+      },
+      {
+       "type": "privacy",
+       "text": "Le nom de la voiture, la plaque, l'endroit où elle est garée, les documents et les notes ne sont jamais envoyés."
+      },
+      {
+       "type": "warn",
+       "text": "C'est une proposition approximative : suivez le manuel de la voiture et l'avis de votre garage."
+      }
+     ]
+    },
+    {
      "id": "repostajes",
      "title": "Pleins et dépenses",
      "blocks": [
@@ -1259,6 +1277,24 @@
       {
        "type": "p",
        "text": "Notez vétérinaire, vaccins, vermifuges, médicaments ou toilettage, avec date et répétition. « Fait » l'enregistre dans l'historique (avec son coût, que vous pouvez envoyer dans Finances) et passe à la fois suivante. Les rendez-vous apparaissent aussi dans le calendrier."
+      }
+     ]
+    },
+    {
+     "id": "plan",
+     "title": "Plan avec l'IA",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "« Créer un plan de soins avec l'IA », dans l'horaire du jour, propose les heures des repas et des promenades et la fréquence des soins réguliers, selon l'espèce, la race, l'âge et vos horaires à la maison. Ce que vous avez déjà apparaît décoché. Vous retirez ou modifiez ce que vous voulez et rien n'est enregistré sans votre confirmation."
+      },
+      {
+       "type": "privacy",
+       "text": "Le nom, la puce, les allergies, le vétérinaire, les documents et les notes ne sont jamais envoyés."
+      },
+      {
+       "type": "warn",
+       "text": "C'est une proposition approximative, pas un conseil vétérinaire : les vaccins, les médicaments et les doses sont décidés par votre vétérinaire."
       }
      ]
     },

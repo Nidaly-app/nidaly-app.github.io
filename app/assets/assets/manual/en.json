@@ -1187,6 +1187,24 @@
      ]
     },
     {
+     "id": "plan",
+     "title": "AI plan",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Create maintenance plan with AI\", under Maintenance, suggests how often each job is due based on the make, model, year, fuel and mileage. What you already have comes unticked, and it counts from the last time you logged it. You remove or change whatever you like, and nothing is saved until you confirm."
+      },
+      {
+       "type": "privacy",
+       "text": "The car's name, number plate, where it's parked, documents and notes are never sent."
+      },
+      {
+       "type": "warn",
+       "text": "It's an approximate suggestion: follow the car's manual and your garage's advice."
+      }
+     ]
+    },
+    {
      "id": "repostajes",
      "title": "Refuelling and expenses",
      "blocks": [
@@ -1259,6 +1277,24 @@
       {
        "type": "p",
        "text": "Add vet visits, vaccines, deworming, medicines or grooming, with date and repeat. \"Done\" saves it in the history (with its cost, which you can send to Finances) and moves on to the next time. Appointments also appear in the calendar."
+      }
+     ]
+    },
+    {
+     "id": "plan",
+     "title": "AI plan",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "\"Create care plan with AI\", in today's schedule, suggests meal and walk times and how often recurring care is due, based on the species, breed, age and your hours at home. What you already have comes unticked. You remove or change whatever you like, and nothing is saved until you confirm."
+      },
+      {
+       "type": "privacy",
+       "text": "The name, chip, allergies, vet, documents and notes are never sent."
+      },
+      {
+       "type": "warn",
+       "text": "It's an approximate suggestion, not veterinary advice: your vet decides on vaccines, medicines and doses."
       }
      ]
     },
