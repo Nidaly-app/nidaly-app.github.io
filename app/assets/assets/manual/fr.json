@@ -1355,6 +1355,28 @@
      ]
     },
     {
+     "id": "ejercicios",
+     "title": "Exercices en 3D",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "« Exercices » en propose plus de 60, classés par muscle. Une silhouette en 3D montre comment faire chacun d'eux : vous pouvez l'arrêter, la ralentir et la tourner. En dessous figurent les muscles sollicités, les étapes et l'erreur fréquente. Cherchez par nom, par muscle ou par ce qui est écrit sur la machine."
+      },
+      {
+       "type": "p",
+       "text": "Les exercices à la maison sont gratuits. Pour ceux de salle (poids, poulies, machines et cardio), l'animation et les étapes sont incluses à partir de Nidaly Plus ; les muscles, l'erreur fréquente et les avertissements s'affichent avec toutes les offres."
+      },
+      {
+       "type": "p",
+       "text": "Les séances de « Créer ma semaine avec l'IA » utilisent ces exercices : touchez-en un pour voir comment le faire. Cela marche aussi si vous écrivez le nom d'un exercice au début d'une ligne dans les notes d'une séance."
+      },
+      {
+       "type": "warn",
+       "text": "Ce sont des indications générales, pas un avis médical ni sportif. Arrêtez en cas de douleur. En cas de blessure, de maladie ou de grossesse, consultez d'abord un professionnel."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Repas et poids",
      "blocks": [

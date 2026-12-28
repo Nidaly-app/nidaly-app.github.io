@@ -1355,6 +1355,28 @@
      ]
     },
     {
+     "id": "ejercicios",
+     "title": "Esercizi in 3D",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Esercizi» ce ne sono più di 60, ordinati per muscolo. Una figura in 3D mostra come si fa ognuno: puoi fermarla, rallentarla e ruotarla. Sotto trovi i muscoli coinvolti, i passi e l'errore comune. Cerca per nome, per muscolo o per quello che c'è scritto sulla macchina."
+      },
+      {
+       "type": "p",
+       "text": "Quelli da casa sono gratis. Per quelli da palestra (pesi, cavi, macchine e cardio), l'animazione e i passi si aprono da Nidaly Plus in su; i muscoli, l'errore comune e gli avvisi si vedono con qualsiasi piano."
+      },
+      {
+       "type": "p",
+       "text": "Gli allenamenti di «Crea la mia settimana con l'IA» usano questi esercizi: toccane uno per vedere come si fa. Funziona anche se scrivi il nome di un esercizio all'inizio di una riga nelle note di un allenamento."
+      },
+      {
+       "type": "warn",
+       "text": "È una guida indicativa, non un consiglio medico né sportivo. Fermati se senti dolore. In caso di infortunio, malattia o gravidanza, chiedi prima a un professionista."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Pasti e peso",
      "blocks": [

@@ -1355,6 +1355,28 @@
      ]
     },
     {
+     "id": "ejercicios",
+     "title": "Exercises in 3D",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "“Exercises” has more than 60, sorted by muscle. A 3D figure shows how each one is done: you can pause it, slow it down and rotate it. Below are the muscles it works, the steps and the common mistake. Search by name, by muscle or by what the machine says."
+      },
+      {
+       "type": "p",
+       "text": "Home exercises are free. For gym exercises (weights, cables, machines and cardio), the animation and steps come with Nidaly Plus and above; the muscles, the common mistake and the warnings are shown on every plan."
+      },
+      {
+       "type": "p",
+       "text": "Workouts from “Create my week with AI” use these exercises: tap one to see how it's done. It also works if you write an exercise's name at the start of a line in a workout's notes."
+      },
+      {
+       "type": "warn",
+       "text": "This is general guidance, not medical or training advice. Stop if you feel pain. If you have an injury or a medical condition, or you're pregnant, check with a professional first."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Meals and weight",
      "blocks": [

@@ -1355,6 +1355,28 @@
      ]
     },
     {
+     "id": "ejercicios",
+     "title": "Ejercicios en 3D",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En «Ejercicios» hay más de 60, ordenados por músculos. Un muñeco en 3D enseña cómo se hace cada uno: puedes pararlo, verlo despacio y girarlo. Debajo están los músculos que trabajan, los pasos y el error habitual. Busca por nombre, por músculo o por lo que pone en la máquina."
+      },
+      {
+       "type": "p",
+       "text": "Los de casa son gratis. En los de gimnasio (pesos, poleas, máquinas y cardio), la animación y los pasos se abren a partir de Nidaly Plus; los músculos, el error habitual y los avisos se ven con cualquier plan."
+      },
+      {
+       "type": "p",
+       "text": "Los entrenos de «Crear mi semana con IA» usan estos ejercicios: toca uno para ver cómo se hace. También funciona si escribes su nombre al principio de una línea en las notas de un entreno."
+      },
+      {
+       "type": "warn",
+       "text": "Es una guía orientativa, no consejo médico ni deportivo. Para si notas dolor. Si tienes una lesión, una enfermedad o estás embarazada, consulta antes con un profesional."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Comidas y peso",
      "blocks": [

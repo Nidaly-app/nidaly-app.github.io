@@ -1355,6 +1355,28 @@
      ]
     },
     {
+     "id": "ejercicios",
+     "title": "Ćwiczenia w 3D",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Ćwiczeniach” jest ich ponad 60, ułożonych według mięśni. Postać w 3D pokazuje, jak wykonać każde z nich: można ją zatrzymać, zwolnić i obrócić. Niżej są pracujące mięśnie, kroki i częsty błąd. Szukaj po nazwie, mięśniu albo napisie na maszynie."
+      },
+      {
+       "type": "p",
+       "text": "Ćwiczenia w domu są bezpłatne. W ćwiczeniach na siłowni (ciężary, wyciągi, maszyny i cardio) animacja i kroki są dostępne od Nidaly Plus; mięśnie, częsty błąd i ostrzeżenia widać w każdym planie."
+      },
+      {
+       "type": "p",
+       "text": "Treningi z „Utwórz mój tydzień z AI” korzystają z tych ćwiczeń: dotknij jednego, żeby zobaczyć, jak je wykonać. Działa to też, gdy wpiszesz nazwę ćwiczenia na początku linii w notatkach treningu."
+      },
+      {
+       "type": "warn",
+       "text": "To ogólne wskazówki, a nie porada medyczna ani treningowa. Przerwij, jeśli poczujesz ból. W razie urazu, choroby lub ciąży najpierw skonsultuj się ze specjalistą."
+      }
+     ]
+    },
+    {
      "id": "comidas-peso",
      "title": "Posiłki i waga",
      "blocks": [
