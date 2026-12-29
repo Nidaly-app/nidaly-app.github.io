@@ -33,6 +33,33 @@
      ]
     },
     {
+     "id": "menor14",
+     "title": "Jeśli masz mniej niż 14 lat",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Twoje konto zakłada rodzic lub opiekun, a Ty wchodzisz kodem QR. Nie potrzebujesz adresu e-mail."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Poproś o dodanie w Mojej przestrzeni. Zobaczysz kod QR ważny 24 godziny.",
+        "Na ekranie logowania dotknij „Mam mniej niż 14 lat” i zeskanuj kod QR albo wpisz kod.",
+        "Sprawdź, kto Cię dodaje, i wybierz hasło. Aplikacja zaproponuje łatwe do zapamiętania.",
+        "Zapisz swoją nazwę użytkownika. Od tej pory wchodzisz, podając ją i hasło."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Twoje prywatne notatki czytasz tylko Ty. Twoje czaty – tylko ich uczestnicy."
+      },
+      {
+       "type": "tip",
+       "text": "Jeśli zapomnisz hasła, poproś rodzica lub opiekuna o nowy kod QR."
+      }
+     ]
+    },
+    {
      "id": "espacio",
      "title": "Twoja pierwsza przestrzeń",
      "blocks": [
@@ -1877,6 +1904,70 @@
      ]
     },
     {
+     "id": "menores",
+     "title": "Dodawanie dziecka poniżej 14 lat",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Osoba dorosła, która zarządza przestrzenią rodzinną, może założyć konto dziecku pod swoją opieką. Konto nie ma adresu e-mail. Wiek zależy od prawa danego kraju; na razie dostępna jest tylko Hiszpania, gdzie to 14 lat."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Dodaj dziecko poniżej 14 lat” i podaj imię, kraj oraz miesiąc, w którym dziecko osiągnie ten wiek.",
+        "Przeczytaj zgodę, zaznacz, że jesteś rodzicem lub opiekunem prawnym, i potwierdź swoją tożsamość.",
+        "Pokaż dziecku kod QR. Jest ważny 24 godziny i działa tylko raz."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Dziecko może korzystać z zadań, kalendarza, zakupów, lodówki, notatek, nauki, zwierząt, podróży, samochodu i czatu rodzinnego. Znajomi spoza domu i „Mój cykl” wymagają osobnej zgody. AI, Ogłoszenia, Finanse, bank i Sport są zamknięte i nikt nie może ich otworzyć."
+      },
+      {
+       "type": "warn",
+       "text": "Zgodę może dać tylko rodzic lub opiekun prawny. Samo pokrewieństwo nie wystarczy."
+      }
+     ]
+    },
+    {
+     "id": "ficha-menor",
+     "title": "Dzieci pod Twoją opieką",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dotknij imienia w „Dzieci pod Twoją opieką”, aby otworzyć kartę dziecka. Widzi ją opiekun; sama rola administratora nie wystarczy."
+      },
+      {
+       "type": "list",
+       "items": [
+        "Nowy kod QR: gdy hasło zostało zapomniane. Dziecko wybiera je samo, a na innych urządzeniach następuje wylogowanie.",
+        "Pobierz dane dziecka: kopia w pliku. O prywatnych rzeczach podaje tylko ich liczbę.",
+        "Zgoda na drugi dom: aby dziecko było też w przestrzeni innej rodziny. Akceptuje to administrator tamtej przestrzeni.",
+        "Wycofaj zgodę: konto zamyka się od razu. Masz 30 dni, aby otworzyć je ponownie; potem zostanie usunięte.",
+        "Usuń konto teraz: tego nie można cofnąć."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Jeśli inna dorosła osoba z przestrzeni też jest opiekunem, prosi o to w Mojej przestrzeni, a zgadza się obecny opiekun. Każdy opiekun może wycofać tylko swoją zgodę; konto działa, dopóki zostaje choć jeden."
+      },
+      {
+       "type": "privacy",
+       "text": "Nigdy nie zobaczysz prywatnych notatek dziecka, jego czatów ani zapisów w „Mój cykl”."
+      }
+     ]
+    },
+    {
+     "id": "cumplir-edad",
+     "title": "Ukończenie 14 lat",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Trzydzieści dni wcześniej aplikacja informuje dziecko i opiekuna. Od 1. dnia miesiąca po urodzinach dziecko akceptuje warunki, podaje swój e-mail i potwierdza go kodem. Konto staje się jego własnością, a zgoda opiekuna wygasa. Nic nie jest usuwane."
+      }
+     ]
+    },
+    {
      "id": "roles",
      "title": "Role",
      "blocks": [
@@ -1915,7 +2006,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Osoba, która nie jest administratorem, może opuścić przestrzeń. Administrator może zaproponować komuś przejście do innej przestrzeni, którą też zarządza, a ta osoba akceptuje to w swoim Nidaly."
+       "text": "Osoba, która nie jest administratorem, może opuścić przestrzeń. Administrator może zaproponować komuś przejście do innej przestrzeni, którą też zarządza, a ta osoba akceptuje to w swoim Nidaly. Dziecko poniżej 14 lat prosi o to opiekuna."
       }
      ]
     }
@@ -2023,7 +2114,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu. W „Twój plan” widzisz swój plan (Darmowy, Nidaly Plus, Nidaly Pro lub Nidaly Ultimate) i do kiedy obowiązuje; potem wracasz do Darmowego. Dotknij go, aby porównać, co zawiera każdy plan i ile ma kosztować miesięcznie i rocznie. Dziś Nidaly niczego nie pobiera: prośba o plan tylko powiadamia zespół, który odpowiada e-mailem. Dziecko może zobaczyć plany, ale prosi o nie osoba dorosła. Po osiągnięciu limitu zachowujesz wszystko, co masz, ale nie możesz dodać więcej. Limity dotyczą każdej osoby i zależą od jej planu. Jeśli administrator przestrzeni ma Ultimate, jego 5 GB jest dla całego domu i nie ma limitu samochodów ani zwierząt; w pozostałych sprawach (podróże, banki, czytnik paragonów, AI i style) każdy zostaje przy swoim planie."
+       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu. W „Twój plan” widzisz swój plan (Darmowy, Nidaly Plus, Nidaly Pro lub Nidaly Ultimate) i do kiedy obowiązuje; potem wracasz do Darmowego. Dotknij go, aby porównać, co zawiera każdy plan i ile ma kosztować miesięcznie i rocznie. Dziś Nidaly niczego nie pobiera: prośba o plan tylko powiadamia zespół, który odpowiada e-mailem. Dziecko może zobaczyć plany, ale prosi o nie osoba dorosła. Po osiągnięciu limitu zachowujesz wszystko, co masz, ale nie możesz dodać więcej. Limity dotyczą każdej osoby i zależą od jej planu. Jeśli administrator przestrzeni ma Ultimate, jego 5 GB jest dla całego domu i nie ma limitu samochodów ani zwierząt; w pozostałych sprawach (podróże, banki, czytnik paragonów, AI i style) każdy zostaje przy swoim planie. Konta dzieci poniżej 14 lat nie mają adresu e-mail, planów ani weryfikacji dwuetapowej; o usunięcie takiego konta trzeba poprosić opiekuna."
       }
      ]
     },
@@ -2092,7 +2183,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dzieci poniżej 14 lat potrzebują zgody rodzica lub opiekuna. Administrator nie widzi prywatnych treści niepełnoletnich."
+       "text": "Do wieku określonego w prawie danego kraju (w Hiszpanii 14 lat) konto zakłada rodzic lub opiekun, który wyraża zgodę i może ją wycofać w każdej chwili. Ani administrator, ani opiekun nie widzą prywatnych treści niepełnoletnich. Rozdział „Moja przestrzeń” wyjaśnia to krok po kroku."
       }
      ]
     }

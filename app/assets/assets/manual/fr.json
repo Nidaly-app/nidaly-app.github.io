@@ -33,6 +33,33 @@
      ]
     },
     {
+     "id": "menor14",
+     "title": "Si tu as moins de 14 ans",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "C'est ta mère, ton père ou ton tuteur qui crée ton compte, et tu entres avec un QR. Pas besoin d'e-mail."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Demande-lui de t'ajouter dans Mon espace. Tu verras un QR valable 24 heures.",
+        "Sur l'écran de connexion, touche « J'ai moins de 14 ans », puis scanne le QR ou écris le code.",
+        "Regarde qui t'ajoute et choisis ton mot de passe. L'app t'en propose un facile à retenir.",
+        "Note ton nom d'utilisateur. Ensuite, tu entres avec lui et ton mot de passe."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Tes notes privées, toi seul les lis. Tes chats, seulement ceux qui y participent."
+      },
+      {
+       "type": "tip",
+       "text": "Si tu oublies ton mot de passe, demande un nouveau QR à ta mère, à ton père ou à ton tuteur."
+      }
+     ]
+    },
+    {
      "id": "espacio",
      "title": "Votre premier espace",
      "blocks": [
@@ -1877,6 +1904,70 @@
      ]
     },
     {
+     "id": "menores",
+     "title": "Ajouter un enfant de moins de 14 ans",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Un adulte qui administre un espace familial peut créer le compte d'un mineur à sa charge. Ce compte n'a pas d'e-mail. L'âge dépend de la loi de chaque pays ; pour l'instant, seule l'Espagne est disponible, avec 14 ans."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Touchez « Ajouter un enfant de moins de 14 ans » et indiquez son prénom, son pays et le mois où il atteint cet âge.",
+        "Lisez l'autorisation, cochez que vous êtes son père, sa mère ou son tuteur légal et confirmez que c'est bien vous.",
+        "Montrez-lui le QR. Il est valable 24 heures et une seule fois."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Il peut utiliser les tâches, le calendrier, les courses, le frigo, les notes, les études, les animaux, les voyages, la voiture et le chat de la famille. Les amis extérieurs et « Mon cycle » demandent une autorisation à part. L'IA, le Marché, les Finances, la banque et Sport sont fermés et personne ne peut les ouvrir."
+      },
+      {
+       "type": "warn",
+       "text": "Seul son père, sa mère ou son tuteur légal peut donner l'autorisation. Être de la famille ne suffit pas."
+      }
+     ]
+    },
+    {
+     "id": "ficha-menor",
+     "title": "Mineurs à votre charge",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Touchez son prénom dans « Mineurs à votre charge » pour ouvrir sa fiche. Son tuteur la voit ; être administrateur ne suffit pas."
+      },
+      {
+       "type": "list",
+       "items": [
+        "Nouveau QR : si le mot de passe est oublié. L'enfant le choisit et ses autres appareils sont déconnectés.",
+        "Télécharger ses données : une copie dans un fichier. Pour ce qui est privé, elle indique seulement le nombre d'éléments.",
+        "Autorisation pour un autre foyer : pour qu'il soit aussi dans l'espace d'une autre famille. La personne qui administre cet espace doit accepter.",
+        "Retirer l'autorisation : le compte est fermé aussitôt. Vous avez 30 jours pour le rouvrir ; ensuite, il est supprimé.",
+        "Supprimer le compte maintenant : c'est irréversible."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Si un autre adulte de l'espace est aussi son tuteur, il en fait la demande dans Mon espace et le tuteur actuel accepte. Chaque tuteur ne peut retirer que sa propre autorisation ; le compte reste ouvert tant qu'il en reste un."
+      },
+      {
+       "type": "privacy",
+       "text": "Vous ne verrez jamais ses notes privées, ses chats ni ce qu'il note dans « Mon cycle »."
+      }
+     ]
+    },
+    {
+     "id": "cumplir-edad",
+     "title": "À 14 ans",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Trente jours avant, l'app prévient l'enfant et son tuteur. À partir du 1er du mois suivant l'anniversaire, l'enfant accepte les conditions, ajoute son e-mail et le confirme avec un code. Le compte devient le sien et l'autorisation du tuteur prend fin. Rien n'est supprimé."
+      }
+     ]
+    },
+    {
      "id": "roles",
      "title": "Rôles",
      "blocks": [
@@ -1915,7 +2006,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Une personne qui n'administre pas peut quitter un espace. L'administrateur peut proposer à quelqu'un de passer dans un autre espace qu'il administre aussi, et cette personne accepte dans son propre Nidaly."
+       "text": "Une personne qui n'administre pas peut quitter un espace. L'administrateur peut proposer à quelqu'un de passer dans un autre espace qu'il administre aussi, et cette personne accepte dans son propre Nidaly. Un enfant de moins de 14 ans le demande à son tuteur."
       }
      ]
     }
@@ -2023,7 +2114,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans « Votre compte », vous voyez votre e-mail, pouvez télécharger toutes vos données dans un fichier et supprimer le compte (il faut taper SUPPRIMER). Si vous êtes le seul administrateur d'un espace avec d'autres personnes, vous devez d'abord passer le rôle à un autre adulte. Dans « Votre offre », vous voyez votre offre (Gratuit, Nidaly Plus, Nidaly Pro ou Nidaly Ultimate) et sa date de fin ; ensuite, vous revenez à Gratuit. Touchez-la pour comparer le contenu de chaque offre et son prix prévu par mois et par an. Aujourd'hui, Nidaly ne facture rien : demander une offre prévient seulement l'équipe, qui vous répond par e-mail. Un enfant peut voir les offres, mais c'est un adulte qui les demande. Quand vous atteignez une limite, vous gardez tout ce que vous avez, mais vous ne pouvez plus rien ajouter. Les limites sont par personne et dépendent de son offre. Si un administrateur de l'espace a Ultimate, ses 5 Go sont pour toute la maison et il n'y a pas de limite de voitures ni d'animaux ; pour le reste (voyages, banques, lecteur de tickets, IA et styles), chacun garde son offre."
+       "text": "Dans « Votre compte », vous voyez votre e-mail, pouvez télécharger toutes vos données dans un fichier et supprimer le compte (il faut taper SUPPRIMER). Si vous êtes le seul administrateur d'un espace avec d'autres personnes, vous devez d'abord passer le rôle à un autre adulte. Dans « Votre offre », vous voyez votre offre (Gratuit, Nidaly Plus, Nidaly Pro ou Nidaly Ultimate) et sa date de fin ; ensuite, vous revenez à Gratuit. Touchez-la pour comparer le contenu de chaque offre et son prix prévu par mois et par an. Aujourd'hui, Nidaly ne facture rien : demander une offre prévient seulement l'équipe, qui vous répond par e-mail. Un enfant peut voir les offres, mais c'est un adulte qui les demande. Quand vous atteignez une limite, vous gardez tout ce que vous avez, mais vous ne pouvez plus rien ajouter. Les limites sont par personne et dépendent de son offre. Si un administrateur de l'espace a Ultimate, ses 5 Go sont pour toute la maison et il n'y a pas de limite de voitures ni d'animaux ; pour le reste (voyages, banques, lecteur de tickets, IA et styles), chacun garde son offre. Les comptes des moins de 14 ans n'ont ni e-mail, ni offres, ni vérification en deux étapes ; pour en supprimer un, il faut le demander au tuteur."
       }
      ]
     },
@@ -2092,7 +2183,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Les moins de 14 ans ont besoin du consentement de leur parent ou tuteur. L'administrateur ne voit pas le contenu privé des mineurs."
+       "text": "Jusqu'à l'âge fixé par la loi de son pays (14 ans en Espagne), le compte est créé par le parent ou tuteur, qui donne son autorisation et peut la retirer à tout moment. Ni l'administrateur ni le tuteur ne voient le contenu privé des mineurs. Le chapitre « Mon espace » l'explique étape par étape."
       }
      ]
     }

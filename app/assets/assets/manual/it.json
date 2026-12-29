@@ -33,6 +33,33 @@
      ]
     },
     {
+     "id": "menor14",
+     "title": "Se hai meno di 14 anni",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Il tuo account lo crea tua madre, tuo padre o il tuo tutore, e tu entri con un QR. Non ti serve un'email."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Chiedi di aggiungerti in Il mio spazio. Ti mostrerà un QR che vale 24 ore.",
+        "Nella schermata di accesso, tocca «Ho meno di 14 anni» e scansiona il QR o scrivi il codice.",
+        "Guarda chi ti aggiunge e scegli la tua password. L'app te ne propone una facile da ricordare.",
+        "Annota il tuo nome utente. Da quel momento entri con quello e con la tua password."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Le tue note private le leggi solo tu. Le tue chat, solo chi ne fa parte."
+      },
+      {
+       "type": "tip",
+       "text": "Se dimentichi la password, chiedi un nuovo QR a tua madre, a tuo padre o al tuo tutore."
+      }
+     ]
+    },
+    {
      "id": "espacio",
      "title": "Il tuo primo spazio",
      "blocks": [
@@ -1877,6 +1904,70 @@
      ]
     },
     {
+     "id": "menores",
+     "title": "Aggiungere un minore di 14 anni",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Chi amministra uno spazio di famiglia ed è maggiorenne può creare l'account di un minore a suo carico. Non ha email. L'età dipende dalla legge di ogni paese; per ora c'è solo la Spagna, con 14 anni."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Tocca «Aggiungi un minore di 14 anni» e scrivi il suo nome, il suo paese e il mese in cui compie quell'età.",
+        "Leggi il permesso, spunta che sei suo padre, sua madre o il suo tutore legale e conferma che sei tu.",
+        "Mostragli il QR. Vale 24 ore e una sola volta."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Può usare attività, calendario, spesa, frigo, note, studi, animali, viaggi, auto e la chat di famiglia. Per avere amici esterni e per «Il mio ciclo» serve un altro permesso. IA, Mercatino, Finanze, banca e Sport sono chiusi e nessuno può aprirli."
+      },
+      {
+       "type": "warn",
+       "text": "Il permesso può darlo solo suo padre, sua madre o il suo tutore legale. Non basta essere di famiglia."
+      }
+     ]
+    },
+    {
+     "id": "ficha-menor",
+     "title": "Minori a tuo carico",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tocca il suo nome in «Minori a tuo carico» per aprire la sua scheda. La vede il suo tutore, non l'amministratore in quanto tale."
+      },
+      {
+       "type": "list",
+       "items": [
+        "Nuovo QR: se dimentica la password. La sceglie il minore e si chiude la sessione sugli altri suoi dispositivi.",
+        "Scarica i suoi dati: una copia in un file. Di ciò che è privato dice solo quante cose ci sono.",
+        "Permesso per un'altra casa: perché sia anche nello spazio di un'altra famiglia. Lo accetta chi amministra quello spazio.",
+        "Ritira il permesso: l'account si chiude subito. Hai 30 giorni per riaprirlo; poi viene eliminato.",
+        "Elimina l'account adesso: non si può annullare."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Se un altro adulto dello spazio è anche lui suo tutore, lo chiede in Il mio spazio e lo accetta chi lo è già. Ogni tutore può ritirare solo il proprio permesso; l'account resta aperto finché ne rimane uno."
+      },
+      {
+       "type": "privacy",
+       "text": "Non vedrai mai le sue note private, le sue chat né ciò che annota in «Il mio ciclo»."
+      }
+     ]
+    },
+    {
+     "id": "cumplir-edad",
+     "title": "Al compimento dei 14 anni",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Trenta giorni prima, l'app avvisa il minore e il suo tutore. Dal giorno 1 del mese dopo il compleanno, il minore accetta le condizioni, inserisce la sua email e la conferma con un codice. L'account diventa suo e il permesso del tutore finisce. Non si cancella nulla."
+      }
+     ]
+    },
+    {
      "id": "roles",
      "title": "Ruoli",
      "blocks": [
@@ -1915,7 +2006,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Chi non amministra può uscire da uno spazio. L'amministratore può proporre a qualcuno di spostarsi in un altro spazio che amministra, e quella persona accetta nel suo Nidaly."
+       "text": "Chi non amministra può uscire da uno spazio. L'amministratore può proporre a qualcuno di spostarsi in un altro spazio che amministra, e quella persona accetta nel suo Nidaly. Un minore di 14 anni lo chiede al suo tutore."
       }
      ]
     }
@@ -2023,7 +2114,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto. In «Il tuo piano» vedi il tuo piano (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) e fino a quando dura; poi torni a Gratis. Toccalo per confrontare cosa include ogni piano e il prezzo previsto al mese e all'anno. Oggi Nidaly non fa pagare nulla: se chiedi un piano, si avvisa solo il team, che ti risponde via email. Un figlio può vedere i piani, ma li chiede un adulto. Quando raggiungi un limite tieni tutto quello che hai, ma non puoi aggiungere altro. I limiti sono di ciascuna persona e dipendono dal suo piano. Se un amministratore dello spazio ha Ultimate, i suoi 5 GB sono per tutta la casa e non c'è limite di auto né animali; per il resto (viaggi, banche, lettore di scontrini, IA e stili) ognuno mantiene il proprio piano."
+       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto. In «Il tuo piano» vedi il tuo piano (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) e fino a quando dura; poi torni a Gratis. Toccalo per confrontare cosa include ogni piano e il prezzo previsto al mese e all'anno. Oggi Nidaly non fa pagare nulla: se chiedi un piano, si avvisa solo il team, che ti risponde via email. Un figlio può vedere i piani, ma li chiede un adulto. Quando raggiungi un limite tieni tutto quello che hai, ma non puoi aggiungere altro. I limiti sono di ciascuna persona e dipendono dal suo piano. Se un amministratore dello spazio ha Ultimate, i suoi 5 GB sono per tutta la casa e non c'è limite di auto né animali; per il resto (viaggi, banche, lettore di scontrini, IA e stili) ognuno mantiene il proprio piano. Gli account dei minori di 14 anni non hanno email, piani né verifica in due passaggi; per eliminarli bisogna chiederlo al tutore."
       }
      ]
     },
@@ -2092,7 +2183,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "I minori di 14 anni hanno bisogno del consenso del genitore o tutore. L'amministratore non vede i contenuti privati dei minori."
+       "text": "Fino all'età stabilita dalla legge del suo paese (in Spagna, 14 anni), l'account lo crea il padre, la madre o il tutore, che dà il permesso e può ritirarlo quando vuole. Né l'amministratore né il tutore vedono i contenuti privati dei minori. Il capitolo «Il mio spazio» lo spiega passo per passo."
       }
      ]
     }

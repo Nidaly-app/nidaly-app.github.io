@@ -33,6 +33,33 @@
      ]
     },
     {
+     "id": "menor14",
+     "title": "Si tienes menos de 14 años",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tu cuenta la crea tu madre, tu padre o tu tutor, y tú entras con un QR. No necesitas correo."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Pídele que te añada en Mi espacio. Te enseñará un QR que vale 24 horas.",
+        "En la pantalla de entrar, toca «Tengo menos de 14 años» y escanea el QR o escribe el código.",
+        "Mira quién te añade y elige tu contraseña. La app te propone una fácil de recordar.",
+        "Apunta tu usuario. Desde entonces entras con él y con tu contraseña."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Tus notas privadas solo las lees tú. Tus chats, solo quien está en ellos."
+      },
+      {
+       "type": "tip",
+       "text": "Si se te olvida la contraseña, pide un QR nuevo a tu madre, a tu padre o a tu tutor."
+      }
+     ]
+    },
+    {
      "id": "espacio",
      "title": "Tu primer espacio",
      "blocks": [
@@ -1877,6 +1904,70 @@
      ]
     },
     {
+     "id": "menores",
+     "title": "Añadir a un menor de 14 años",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Quien administra un espacio de familia y es mayor de edad puede crear la cuenta de un menor a su cargo. No lleva correo. La edad depende de la ley de cada país; de momento solo está España, con 14 años."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Toca «Añadir a un menor de 14 años» y escribe su nombre, su país y el mes en que cumple esa edad.",
+        "Lee el permiso, marca que eres su padre, su madre o su tutor legal y confirma que eres tú.",
+        "Enséñale el QR. Vale 24 horas y para una sola vez."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Puede usar tareas, calendario, compra, nevera, notas, estudios, mascotas, viajes, coche y el chat de la familia. Para tener amigos de fuera y para «Mi ciclo» hace falta otro permiso. La IA, el Mercado, la Economía, el banco y Deporte están cerrados y nadie los puede abrir."
+      },
+      {
+       "type": "warn",
+       "text": "El permiso solo lo puede dar su padre, su madre o su tutor legal. No basta con ser de la familia."
+      }
+     ]
+    },
+    {
+     "id": "ficha-menor",
+     "title": "Menores a tu cargo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Toca su nombre en «Menores a tu cargo» para abrir su ficha. La ve su tutor, no el administrador por serlo."
+      },
+      {
+       "type": "list",
+       "items": [
+        "QR nuevo: si olvida la contraseña. La elige el menor y se cierra su sesión en los otros dispositivos.",
+        "Descargar sus datos: una copia en un archivo. De lo privado solo dice cuántas cosas hay.",
+        "Permiso para otra casa: para que esté también en el espacio de otra familia. Lo acepta quien administra ese espacio.",
+        "Retirar el permiso: la cuenta se cierra al momento. Tienes 30 días para volver a abrirla; después se borra.",
+        "Borrar la cuenta ya: no se puede deshacer."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Si otro adulto del espacio también es su tutor, lo pide en Mi espacio y lo acepta quien ya lo es. Cada tutor solo puede retirar su propio permiso; la cuenta sigue mientras quede uno."
+      },
+      {
+       "type": "privacy",
+       "text": "Nunca verás sus notas privadas, sus chats ni lo que apunte en «Mi ciclo»."
+      }
+     ]
+    },
+    {
+     "id": "cumplir-edad",
+     "title": "Al cumplir los 14 años",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Treinta días antes, la app avisa al menor y a su tutor. Desde el día 1 del mes siguiente al cumpleaños, el menor acepta las condiciones, pone su correo y lo confirma con un código. La cuenta pasa a ser suya y termina el permiso del tutor. No se borra nada."
+      }
+     ]
+    },
+    {
      "id": "roles",
      "title": "Roles",
      "blocks": [
@@ -1915,7 +2006,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Quien no administra puede salir de un espacio. El administrador puede proponer a alguien moverse a otro espacio que también administre, y esa persona lo acepta en su Nidaly."
+       "text": "Quien no administra puede salir de un espacio. El administrador puede proponer a alguien moverse a otro espacio que también administre, y esa persona lo acepta en su Nidaly. Un menor de 14 años se lo pide a su tutor."
       }
      ]
     }
@@ -2023,7 +2114,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En «Tu cuenta» ves tu correo, puedes descargar todos tus datos en un archivo y borrar la cuenta (hay que escribir BORRAR). Si eres el único administrador de un espacio con más gente, antes tienes que pasar el rol a otro adulto. En «Tu plan» ves tu plan (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) y hasta cuándo dura; cuando se acaba, vuelves a Gratis. Tócalo para comparar qué lleva cada plan y su precio previsto al mes y al año. Hoy Nidaly no cobra nada: si pides un plan, solo se avisa al equipo, que te contesta por correo. Un hijo puede ver los planes, pero los pide un adulto. Al llegar a un límite no pierdes nada de lo que tienes, pero no puedes añadir más. Los límites son de cada persona y de su plan. Si un administrador del espacio tiene Ultimate, sus 5 GB son para toda la casa y no hay límite de coches ni mascotas; en lo demás (viajes, bancos, lector de tickets, IA y estilos) cada persona sigue con su plan."
+       "text": "En «Tu cuenta» ves tu correo, puedes descargar todos tus datos en un archivo y borrar la cuenta (hay que escribir BORRAR). Si eres el único administrador de un espacio con más gente, antes tienes que pasar el rol a otro adulto. En «Tu plan» ves tu plan (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) y hasta cuándo dura; cuando se acaba, vuelves a Gratis. Tócalo para comparar qué lleva cada plan y su precio previsto al mes y al año. Hoy Nidaly no cobra nada: si pides un plan, solo se avisa al equipo, que te contesta por correo. Un hijo puede ver los planes, pero los pide un adulto. Al llegar a un límite no pierdes nada de lo que tienes, pero no puedes añadir más. Los límites son de cada persona y de su plan. Si un administrador del espacio tiene Ultimate, sus 5 GB son para toda la casa y no hay límite de coches ni mascotas; en lo demás (viajes, bancos, lector de tickets, IA y estilos) cada persona sigue con su plan. Las cuentas de menores de 14 años no tienen correo, planes ni verificación en dos pasos; para borrarlas hay que pedírselo a su tutor."
       }
      ]
     },
@@ -2092,7 +2183,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Los menores de 14 años necesitan el consentimiento de su padre, madre o tutor. El administrador no ve lo privado de los menores."
+       "text": "Hasta la edad que marca la ley de su país (en España, 14 años), la cuenta la crea su padre, madre o tutor, que da el permiso y puede retirarlo cuando quiera. Ni el administrador ni el tutor ven lo privado de los menores. En el capítulo «Mi espacio» se explica paso a paso."
       }
      ]
     }

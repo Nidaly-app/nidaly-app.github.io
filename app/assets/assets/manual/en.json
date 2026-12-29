@@ -33,6 +33,33 @@
      ]
     },
     {
+     "id": "menor14",
+     "title": "If you are under 14",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Your parent or guardian creates your account, and you get in with a QR. You don't need an email."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Ask them to add you in My space. They will show you a QR that works for 24 hours.",
+        "On the sign-in screen, tap “I'm under 14” and scan the QR or type the code.",
+        "Check who is adding you and choose your password. The app suggests one that is easy to remember.",
+        "Write down your username. From then on you get in with it and your password."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Only you read your private notes. Your chats, only the people in them."
+      },
+      {
+       "type": "tip",
+       "text": "If you forget your password, ask your parent or guardian for a new QR."
+      }
+     ]
+    },
+    {
      "id": "espacio",
      "title": "Your first space",
      "blocks": [
@@ -1877,6 +1904,70 @@
      ]
     },
     {
+     "id": "menores",
+     "title": "Add a child under 14",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "An adult who manages a family space can create an account for a child in their care. It has no email. The age depends on the law of each country; for now only Spain is available, with 14."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Tap “Add a child under 14” and enter their name, their country and the month they reach that age.",
+        "Read the permission, tick that you are their parent or legal guardian and confirm it's you.",
+        "Show them the QR. It works for 24 hours and only once."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "They can use tasks, calendar, shopping, fridge, notes, studies, pets, trips, car and the family chat. Friends from outside and “My cycle” need a separate permission. AI, the Marketplace, Finances, the bank and Fitness are closed and nobody can open them."
+      },
+      {
+       "type": "warn",
+       "text": "Only a parent or legal guardian can give permission. Being family is not enough."
+      }
+     ]
+    },
+    {
+     "id": "ficha-menor",
+     "title": "Children in your care",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tap their name under “Children in your care” to open their page. Their guardian sees it; an administrator doesn't, just for being one."
+      },
+      {
+       "type": "list",
+       "items": [
+        "New QR: if they forget the password. The child chooses it, and their other devices are signed out.",
+        "Download their data: a copy in a file. For private things it only says how many there are.",
+        "Permission for another home: so they can also be in another family's space. Whoever manages that space accepts it.",
+        "Withdraw permission: the account closes at once. You have 30 days to open it again; after that it is deleted.",
+        "Delete the account now: this can't be undone."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "If another adult in the space is also their guardian, they ask in My space and the current guardian accepts. Each guardian can only withdraw their own permission; the account stays open while one remains."
+      },
+      {
+       "type": "privacy",
+       "text": "You will never see their private notes, their chats or what they log in “My cycle”."
+      }
+     ]
+    },
+    {
+     "id": "cumplir-edad",
+     "title": "Turning 14",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Thirty days before, the app tells the child and their guardian. From the 1st of the month after the birthday, the child accepts the terms, adds an email and confirms it with a code. The account becomes theirs and the guardian's permission ends. Nothing is deleted."
+      }
+     ]
+    },
+    {
      "id": "roles",
      "title": "Roles",
      "blocks": [
@@ -1915,7 +2006,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Anyone who is not an administrator can leave a space. The administrator can suggest that someone move to another space they also manage, and that person accepts in their own Nidaly."
+       "text": "Anyone who is not an administrator can leave a space. The administrator can suggest that someone move to another space they also manage, and that person accepts in their own Nidaly. A child under 14 asks their guardian."
       }
      ]
     }
@@ -2023,7 +2114,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult. Under \"Your plan\" you see your plan (Free, Nidaly Plus, Nidaly Pro or Nidaly Ultimate) and when it ends; after that you go back to Free. Tap it to compare what each plan includes and its planned monthly and yearly price. Nidaly doesn't charge anything today: if you ask for a plan, it only lets the team know, and they reply by email. A child can see the plans, but an adult has to ask. When you reach a limit you keep everything you have, but can't add more. Limits are per person and depend on their plan. If an administrator of the space has Ultimate, their 5 GB are for the whole household and there's no limit on cars or pets; for everything else (trips, banks, the receipt reader, AI and styles) each person keeps their own plan."
+       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult. Under \"Your plan\" you see your plan (Free, Nidaly Plus, Nidaly Pro or Nidaly Ultimate) and when it ends; after that you go back to Free. Tap it to compare what each plan includes and its planned monthly and yearly price. Nidaly doesn't charge anything today: if you ask for a plan, it only lets the team know, and they reply by email. A child can see the plans, but an adult has to ask. When you reach a limit you keep everything you have, but can't add more. Limits are per person and depend on their plan. If an administrator of the space has Ultimate, their 5 GB are for the whole household and there's no limit on cars or pets; for everything else (trips, banks, the receipt reader, AI and styles) each person keeps their own plan. Accounts for children under 14 have no email, plans or two-step verification; to delete one, the child asks their guardian."
       }
      ]
     },
@@ -2092,7 +2183,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Children under 14 need the consent of their parent or guardian. The administrator does not see minors' private content."
+       "text": "Until the age set by the law of their country (14 in Spain), a parent or guardian creates the account, gives permission and can withdraw it at any time. Neither the administrator nor the guardian sees minors' private content. The “My space” chapter explains it step by step."
       }
      ]
     }
