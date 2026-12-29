@@ -1637,6 +1637,98 @@
    "section": "/deporte"
   },
   {
+   "id": "mi-ciclo",
+   "title": "My cycle",
+   "summary": "Log your period and know roughly when the next one is due.",
+   "sections": [
+    {
+     "id": "activar",
+     "title": "Turning it on",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "“My cycle” is off at first and does not appear in any menu. Each person turns it on in Settings › My cycle, which explains what is stored and asks for permission, because it is health data. Then there are two questions you can skip: when your last period started and how long your cycle usually is."
+      },
+      {
+       "type": "privacy",
+       "text": "Only you see it: not the administrator, not your parent or guardian, and not the Nidaly team in the Panel. It does not appear in the history, the search, Home or the family calendar, and it is never sent to the AI or the assistant."
+      }
+     ]
+    },
+    {
+     "id": "hoy",
+     "title": "How long to go",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "The ring has one dot for each day of the cycle: filled for period days and outlined for expected ones. Below it you see between which days the next one is expected, worked out from your latest cycles. Tap “My period has started” on the first day and “It has ended” on the last; if you make a mistake, “Undo”."
+      },
+      {
+       "type": "warn",
+       "text": "The dates are approximate and are not medical advice. “My cycle” does not work out fertile days: it is not for seeking or avoiding pregnancy. If something worries you, see a health professional."
+      }
+     ]
+    },
+    {
+     "id": "apuntar",
+     "title": "Logging a day",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In “Log” you can note the flow, pain, symptoms, mood and a note. Everything is optional. The arrows take you to another day, and what you have entered is saved by itself."
+      },
+      {
+       "type": "p",
+       "text": "The calendar shows logged and expected days; tap one to open it. You can also add an older period there."
+      }
+     ]
+    },
+    {
+     "id": "resumen",
+     "title": "Summary and report",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "“Summary” shows how often your period comes, how long it lasts, your latest cycles and what you log most. Cycles under 15 days or over 90 do not count towards the average."
+      },
+      {
+       "type": "p",
+       "text": "From Nidaly Pro, “Report for the doctor” saves a PDF of 3, 6 or 12 months. Your notes are only included if you tick them. Everything else is free."
+      },
+      {
+       "type": "privacy",
+       "text": "The PDF contains health data: keep it where only you can see it."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Alerts, fingerprint and deleting",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In “Alerts and privacy” you can ask for an alert 1 to 5 days before. The screen will only say “You have a reminder in Nidaly”. If your device allows it, you can also ask for your fingerprint or PIN to open it."
+      },
+      {
+       "type": "p",
+       "text": "“Delete everything and turn off” really deletes it, with no bin. On your other devices it is deleted when they connect."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Minors",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Anyone under the age set by the law of their country (14 in Spain) asks for permission from “My cycle”, and their parent or guardian approves it in My space. They will know it is being used, but will never see what is logged. If they withdraw the permission, nothing new can be logged, but what was there can still be seen, downloaded and deleted."
+      }
+     ]
+    }
+   ],
+   "section": "/mi-ciclo"
+  },
+  {
    "id": "chat",
    "title": "Chat",
    "summary": "Space conversations, groups, friends and photos.",

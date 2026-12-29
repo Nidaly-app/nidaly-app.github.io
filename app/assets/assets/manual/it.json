@@ -1637,6 +1637,98 @@
    "section": "/deporte"
   },
   {
+   "id": "mi-ciclo",
+   "title": "Il mio ciclo",
+   "summary": "Annotare le mestruazioni e sapere, più o meno, quando arriveranno le prossime.",
+   "sections": [
+    {
+     "id": "activar",
+     "title": "Attivarlo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Il mio ciclo» all'inizio è spento e non compare in nessun menu. Ogni persona lo attiva in Impostazioni › Il mio ciclo, dove si spiega che cosa si salva e si chiede il permesso, perché sono dati sulla salute. Poi ci sono due domande che puoi saltare: quando sono iniziate le ultime mestruazioni e quanto dura di solito il tuo ciclo."
+      },
+      {
+       "type": "privacy",
+       "text": "Lo vedi solo tu: né l'amministratore, né tuo padre, tua madre o il tutore, né il team di Nidaly nel Pannello. Non compare nella cronologia, nella ricerca, in Home né nel calendario di famiglia, e non viene mai inviato all'IA né all'assistente."
+      }
+     ]
+    },
+    {
+     "id": "hoy",
+     "title": "Quanto manca",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L'anello ha un punto per ogni giorno del ciclo: pieni quelli delle mestruazioni e con il bordo quelli previsti. Sotto vedi tra quali giorni si attendono le prossime, in base ai tuoi ultimi cicli. Tocca «Sono iniziate le mestruazioni» il primo giorno e «Sono finite» l'ultimo; se sbagli, «Annulla»."
+      },
+      {
+       "type": "warn",
+       "text": "Le date sono approssimative e non sono un consiglio medico. «Il mio ciclo» non calcola i giorni fertili: non serve per cercare né per evitare una gravidanza. Se qualcosa ti preoccupa, consulta un professionista della salute."
+      }
+     ]
+    },
+    {
+     "id": "apuntar",
+     "title": "Annotare un giorno",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Annota» puoi indicare la quantità, il dolore, i sintomi, l'umore e una nota. Tutto è facoltativo. Con le frecce passi a un altro giorno, e ciò che hai inserito si salva da solo."
+      },
+      {
+       "type": "p",
+       "text": "Il calendario mostra i giorni annotati e quelli previsti; toccane uno per aprirlo. Lì puoi anche aggiungere mestruazioni passate."
+      }
+     ]
+    },
+    {
+     "id": "resumen",
+     "title": "Riepilogo e report",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Riepilogo» mostra ogni quanto arrivano le mestruazioni, quanto durano, i tuoi ultimi cicli e ciò che annoti di più. I cicli di meno di 15 giorni o di più di 90 non contano per la media."
+      },
+      {
+       "type": "p",
+       "text": "Da Nidaly Pro, «Report per il medico» salva un PDF di 3, 6 o 12 mesi. Le tue note ci sono solo se lo selezioni. Tutto il resto è gratis."
+      },
+      {
+       "type": "privacy",
+       "text": "Il PDF contiene dati sulla salute: conservalo dove lo vedi solo tu."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Avvisi, impronta ed eliminazione",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Avvisi e privacy» puoi chiedere un avviso da 1 a 5 giorni prima. Sullo schermo ci sarà solo «Hai un promemoria in Nidaly». Se il dispositivo lo permette, puoi anche chiedere l'impronta o il PIN all'apertura."
+      },
+      {
+       "type": "p",
+       "text": "«Elimina tutto e disattiva» cancella davvero, senza cestino. Sugli altri tuoi dispositivi si cancella quando si collegano."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Minori",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Chi non ha l'età stabilita dalla legge del proprio paese (in Spagna, 14 anni) chiede il permesso da «Il mio ciclo», e il padre, la madre o il tutore lo approva in Il mio spazio. Saprà che viene usato, ma non vedrà mai ciò che si annota. Se ritira il permesso, non si può annotare nulla di nuovo, ma si può ancora vedere, scaricare e cancellare ciò che c'era."
+      }
+     ]
+    }
+   ],
+   "section": "/mi-ciclo"
+  },
+  {
    "id": "chat",
    "title": "Chat",
    "summary": "Conversazioni dello spazio, gruppi, amici e foto.",

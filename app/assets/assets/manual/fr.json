@@ -1637,6 +1637,98 @@
    "section": "/deporte"
   },
   {
+   "id": "mi-ciclo",
+   "title": "Mon cycle",
+   "summary": "Noter vos règles et savoir, à peu près, quand viendront les prochaines.",
+   "sections": [
+    {
+     "id": "activar",
+     "title": "L'activer",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "« Mon cycle » est désactivé au départ et n'apparaît dans aucun menu. Chaque personne l'active dans Paramètres › Mon cycle, où l'on explique ce qui est enregistré et où l'on demande l'accord, car ce sont des données de santé. Viennent ensuite deux questions que vous pouvez passer : quand ont commencé vos dernières règles et la durée habituelle de votre cycle."
+      },
+      {
+       "type": "privacy",
+       "text": "Vous seul y avez accès : ni l'administrateur, ni votre parent ou tuteur, ni l'équipe Nidaly dans le Panneau. Rien n'apparaît dans l'historique, la recherche, l'Accueil ou le calendrier familial, et rien n'est jamais envoyé à l'IA ni à l'assistant."
+      }
+     ]
+    },
+    {
+     "id": "hoy",
+     "title": "Combien de jours restent",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "L'anneau a un point par jour du cycle : pleins pour les règles, avec un contour pour les jours prévus. En dessous, vous voyez entre quels jours les prochaines sont attendues, d'après vos derniers cycles. Appuyez sur « Mes règles ont commencé » le premier jour et sur « Elles sont terminées » le dernier ; en cas d'erreur, « Annuler »."
+      },
+      {
+       "type": "warn",
+       "text": "Les dates sont approximatives et ne constituent pas un avis médical. « Mon cycle » ne calcule pas les jours fertiles : il ne sert ni à chercher ni à éviter une grossesse. Si quelque chose vous inquiète, consultez un professionnel de santé."
+      }
+     ]
+    },
+    {
+     "id": "apuntar",
+     "title": "Noter un jour",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans « Noter », vous pouvez indiquer le flux, la douleur, les symptômes, l'humeur et une note. Tout est facultatif. Les flèches mènent à un autre jour, et ce que vous avez saisi est enregistré tout seul."
+      },
+      {
+       "type": "p",
+       "text": "Le calendrier montre les jours notés et prévus ; touchez-en un pour l'ouvrir. Vous pouvez aussi y ajouter des règles plus anciennes."
+      }
+     ]
+    },
+    {
+     "id": "resumen",
+     "title": "Résumé et rapport",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "« Résumé » montre la fréquence de vos règles, leur durée, vos derniers cycles et ce que vous notez le plus. Les cycles de moins de 15 jours ou de plus de 90 ne comptent pas dans la moyenne."
+      },
+      {
+       "type": "p",
+       "text": "À partir de Nidaly Pro, « Rapport pour le médecin » enregistre un PDF de 3, 6 ou 12 mois. Vos notes n'y sont que si vous le cochez. Tout le reste est gratuit."
+      },
+      {
+       "type": "privacy",
+       "text": "Le PDF contient des données de santé : gardez-le là où vous seul pouvez le voir."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Alertes, empreinte et suppression",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans « Alertes et confidentialité », vous pouvez demander une alerte de 1 à 5 jours avant. L'écran indiquera seulement « Vous avez un rappel dans Nidaly ». Si votre appareil le permet, vous pouvez aussi demander l'empreinte ou le code à l'ouverture."
+      },
+      {
+       "type": "p",
+       "text": "« Tout supprimer et désactiver » supprime vraiment tout, sans corbeille. Sur vos autres appareils, la suppression se fait à leur prochaine connexion."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Mineurs",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Toute personne qui n'a pas l'âge fixé par la loi de son pays (14 ans en Espagne) demande l'accord depuis « Mon cycle », et son parent ou tuteur l'approuve dans Mon espace. Il saura que la fonction est utilisée, mais ne verra jamais ce qui est noté. S'il retire son accord, on ne peut plus rien noter de nouveau, mais on peut encore voir, télécharger et supprimer ce qui existait."
+      }
+     ]
+    }
+   ],
+   "section": "/mi-ciclo"
+  },
+  {
    "id": "chat",
    "title": "Discussions",
    "summary": "Conversations de l'espace, groupes, amis et photos.",

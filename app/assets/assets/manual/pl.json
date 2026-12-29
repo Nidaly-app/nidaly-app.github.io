@@ -1637,6 +1637,98 @@
    "section": "/deporte"
   },
   {
+   "id": "mi-ciclo",
+   "title": "Mój cykl",
+   "summary": "Zapisywanie miesiączki i przybliżony termin następnej.",
+   "sections": [
+    {
+     "id": "activar",
+     "title": "Włączanie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Mój cykl” jest na początku wyłączony i nie widać go w żadnym menu. Każda osoba włącza go w Ustawienia › Mój cykl, gdzie wyjaśniamy, co jest zapisywane, i prosimy o zgodę, bo to dane o zdrowiu. Potem są dwa pytania, które można pominąć: kiedy zaczęła się ostatnia miesiączka i ile zwykle trwa cykl."
+      },
+      {
+       "type": "privacy",
+       "text": "Widzisz to tylko ty: ani administrator, ani rodzic lub opiekun, ani zespół Nidaly w Panelu. Nie pojawia się w historii, w wyszukiwarce, na ekranie Start ani w kalendarzu rodzinnym i nigdy nie trafia do AI ani do asystenta."
+      }
+     ]
+    },
+    {
+     "id": "hoy",
+     "title": "Ile zostało",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pierścień ma kropkę na każdy dzień cyklu: pełne to dni miesiączki, z obwódką – przewidywane. Pod nim widać, między którymi dniami spodziewana jest następna, na podstawie ostatnich cykli. Pierwszego dnia naciśnij „Miesiączka się zaczęła”, a ostatniego „Skończyła się”; w razie pomyłki – „Cofnij”."
+      },
+      {
+       "type": "warn",
+       "text": "Daty są przybliżone i nie są poradą medyczną. „Mój cykl” nie oblicza dni płodnych: nie służy do planowania ani unikania ciąży. Jeśli coś Cię niepokoi, skonsultuj się z lekarzem."
+      }
+     ]
+    },
+    {
+     "id": "apuntar",
+     "title": "Zapisywanie dnia",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Zapisz” można podać obfitość, ból, objawy, nastrój i notatkę. Wszystko jest opcjonalne. Strzałki prowadzą do innego dnia, a wpisane dane zapisują się same."
+      },
+      {
+       "type": "p",
+       "text": "Kalendarz pokazuje dni zapisane i przewidywane; dotknij dnia, aby go otworzyć. Można tam też dodać dawniejszą miesiączkę."
+      }
+     ]
+    },
+    {
+     "id": "resumen",
+     "title": "Podsumowanie i raport",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Podsumowanie” pokazuje, co ile dni pojawia się miesiączka, ile trwa, ostatnie cykle i to, co zapisujesz najczęściej. Cykle krótsze niż 15 dni lub dłuższe niż 90 nie liczą się do średniej."
+      },
+      {
+       "type": "p",
+       "text": "Od Nidaly Pro „Raport dla lekarza” zapisuje PDF z 3, 6 lub 12 miesięcy. Notatki trafiają do niego tylko po zaznaczeniu. Cała reszta jest bezpłatna."
+      },
+      {
+       "type": "privacy",
+       "text": "PDF zawiera dane o zdrowiu: trzymaj go tam, gdzie widzisz go tylko ty."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Powiadomienia, odcisk palca i usuwanie",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Powiadomienia i prywatność” można ustawić powiadomienie od 1 do 5 dni wcześniej. Na ekranie pojawi się tylko „Masz przypomnienie w Nidaly”. Jeśli urządzenie na to pozwala, można też wymagać odcisku palca lub PIN-u przy otwieraniu."
+      },
+      {
+       "type": "p",
+       "text": "„Usuń wszystko i wyłącz” naprawdę usuwa dane, bez kosza. Na innych Twoich urządzeniach znikną, gdy się połączą."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Niepełnoletni",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Osoba, która nie ma wieku określonego w prawie swojego kraju (w Hiszpanii 14 lat), prosi o zgodę w „Mój cykl”, a rodzic lub opiekun zatwierdza ją w Mojej przestrzeni. Będzie wiedzieć, że funkcja jest używana, ale nigdy nie zobaczy zapisów. Po wycofaniu zgody nie można dodać nic nowego, ale można nadal zobaczyć, pobrać i usunąć to, co było."
+      }
+     ]
+    }
+   ],
+   "section": "/mi-ciclo"
+  },
+  {
    "id": "chat",
    "title": "Czat",
    "summary": "Rozmowy w przestrzeni, grupy, znajomi i zdjęcia.",

@@ -1637,6 +1637,98 @@
    "section": "/deporte"
   },
   {
+   "id": "mi-ciclo",
+   "title": "Mi ciclo",
+   "summary": "Apuntar la regla y saber, más o menos, cuándo toca la próxima.",
+   "sections": [
+    {
+     "id": "activar",
+     "title": "Activarlo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Mi ciclo» viene apagado y no sale en ningún menú. Cada persona lo activa en Ajustes › Mi ciclo, donde se explica qué se guarda y se pide permiso, porque son datos de salud. Después hay dos preguntas que puedes saltar: cuándo empezó la última regla y cada cuánto te suele venir."
+      },
+      {
+       "type": "privacy",
+       "text": "Solo lo ves tú: ni el administrador, ni tu padre, madre o tutor, ni el equipo de Nidaly en el Panel. No sale en el historial, el buscador, Inicio ni el calendario de la familia, y nunca se envía a la IA ni al asistente."
+      }
+     ]
+    },
+    {
+     "id": "hoy",
+     "title": "Cuánto falta",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "El anillo tiene un punto por cada día del ciclo: llenos los de la regla y con borde los previstos. Debajo verás entre qué días se espera la próxima, calculado con tus últimos ciclos. Pulsa «Ha empezado la regla» el primer día y «Ha terminado» el último; si te equivocas, «Deshacer»."
+      },
+      {
+       "type": "warn",
+       "text": "Las fechas son aproximadas y no son consejo médico. «Mi ciclo» no calcula días fértiles: no sirve para buscar ni para evitar un embarazo. Si algo te preocupa, consulta con un profesional de la salud."
+      }
+     ]
+    },
+    {
+     "id": "apuntar",
+     "title": "Apuntar un día",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En «Apuntar» puedes poner la cantidad, el dolor, los síntomas, el ánimo y una nota. Todo es opcional. Con las flechas pasas a otro día, y lo que hayas puesto se guarda solo."
+      },
+      {
+       "type": "p",
+       "text": "En el calendario ves los días apuntados y los previstos; toca uno para abrirlo. Con «Apuntar una regla» añades una antigua."
+      }
+     ]
+    },
+    {
+     "id": "resumen",
+     "title": "Resumen e informe",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Resumen» enseña cada cuánto te viene, cuánto dura, tus últimos ciclos y lo que más apuntas. Los ciclos de menos de 15 días o de más de 90 no cuentan para la media."
+      },
+      {
+       "type": "p",
+       "text": "A partir de Nidaly Pro, «Informe para el médico» guarda un PDF de 3, 6 o 12 meses. Tus notas solo van si lo marcas. Todo lo demás es gratis."
+      },
+      {
+       "type": "privacy",
+       "text": "El PDF lleva datos de salud: guárdalo donde solo lo veas tú."
+      }
+     ]
+    },
+    {
+     "id": "avisos",
+     "title": "Avisos, huella y borrar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En «Avisos y privacidad» puedes pedir un aviso de 1 a 5 días antes. En la pantalla solo pondrá «Tienes un recordatorio en Nidaly». Si tu dispositivo lo permite, también puedes pedir la huella o el PIN al entrar."
+      },
+      {
+       "type": "p",
+       "text": "«Borrar todo y desactivar» lo borra de verdad, sin papelera. En tus otros dispositivos se borra cuando se conecten."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Menores",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Quien no llega a la edad que marca la ley de su país (en España, 14 años) pide permiso desde «Mi ciclo», y su padre, madre o tutor lo aprueba en Mi espacio. Sabrá que lo usa, pero nunca verá lo que apunta. Si retira el permiso, ya no se puede apuntar nada nuevo, pero sí ver, descargar y borrar lo que había."
+      }
+     ]
+    }
+   ],
+   "section": "/mi-ciclo"
+  },
+  {
    "id": "chat",
    "title": "Chat",
    "summary": "Conversaciones del espacio, grupos, amigos y fotos.",
