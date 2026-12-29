@@ -983,7 +983,7 @@
   {
    "id": "mercado",
    "title": "Marché",
-   "summary": "Petites annonces d'occasion entre particuliers.",
+   "summary": "Tableau d'annonces : objets d'occasion, cours et services en ligne.",
    "sections": [
     {
      "id": "que-es",
@@ -991,11 +991,11 @@
      "blocks": [
       {
        "type": "p",
-       "text": "C'est un tableau d'annonces : chacun publie ses objets et les personnes intéressées lui écrivent. Nidaly ne vend pas, n'encaisse pas, ne vérifie pas les produits et ne participe pas à la vente."
+       "text": "C'est un tableau d'annonces en deux parties. Dans « Objets », des particuliers vendent ce qu'ils n'utilisent plus. « Cours et services » propose des leçons, des cours et des travaux en ligne, par des particuliers ou des professionnels. Nidaly ne vend pas, n'encaisse pas, ne vérifie pas ce qui est annoncé et ne participe pas à la vente."
       },
       {
        "type": "warn",
-       "text": "Vérifiez l'objet en personne avant de payer, ne payez pas d'avance ni en ligne, et ne donnez jamais de mots de passe ni de coordonnées bancaires."
+       "text": "Vérifiez l'objet en personne avant de payer et ne payez pas d'avance. Pour un cours ou un service, demandez d'abord un exemple ou une première leçon et payez en plusieurs fois. Ne donnez jamais de mots de passe ni de coordonnées bancaires."
       }
      ]
     },
@@ -1007,14 +1007,14 @@
        "type": "steps",
        "items": [
         "Acceptez les règles la première fois.",
-        "Touchez publier et choisissez la catégorie.",
-        "Ajoutez jusqu'à 8 photos, un titre, une description et un prix (ou gratuit ou négociable).",
+        "Touchez « Vendre » et choisissez « Objets » ou « Cours et services ».",
+        "Ajoutez jusqu'à 8 photos, un titre, une description et un prix. Pour un cours ou un service, choisissez aussi les langues, la façon de facturer (au total, à l'heure, par séance ou par mois) et indiquez si vous le faites à titre professionnel.",
         "Publiez. Si le texte semble douteux, il attend la vérification de l'équipe de modération."
        ]
       },
       {
        "type": "p",
-       "text": "Vous ne pouvez pas mettre de téléphone, d'e-mail ni de lien. Les autres voient seulement votre prénom, votre commune et depuis quand vous utilisez Nidaly."
+       "text": "Vous ne pouvez pas mettre de téléphone, d'e-mail ni de lien."
       }
      ]
     },
@@ -1024,7 +1024,39 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans « Rechercher », filtrez par catégorie ; gardez ce qui vous plaît dans « Favoris ». Écrivez au vendeur depuis l'annonce : les conversations sont dans « Messages », séparées des discussions de la famille."
+       "text": "Dans « Rechercher », choisissez en haut « Objets » ou « Cours et services », puis filtrez par catégorie, prix, lieu ou langue. Gardez ce qui vous plaît dans « Favoris ». Écrivez au vendeur depuis l'annonce : les conversations sont dans « Messages », séparées des discussions de la famille."
+      }
+     ]
+    },
+    {
+     "id": "tratos",
+     "title": "Accords et avis",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Quand vous êtes décidé, touchez « Je vais l'acheter » dans la conversation.",
+        "Le vendeur a 7 jours pour accepter l'accord. Ce n'est ni un paiement ni un contrat : cela permet de donner un avis.",
+        "S'il accepte, vous avez 60 jours pour laisser votre avis, avec des étoiles et un texte."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Vous pouvez modifier ou supprimer votre avis. La personne qui le reçoit peut répondre une fois et le signaler, mais pas le supprimer. Un avis est retiré s'il enfreint les règles, jamais parce qu'il est mauvais."
+      }
+     ]
+    },
+    {
+     "id": "perfil",
+     "title": "Votre profil sur le marché",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Touchez le nom d'un vendeur pour ouvrir son profil : ses annonces, ses accords et ses avis. Le vôtre est dans « Mes annonces », avec « À propos » pour dire ce que vous proposez."
+      },
+      {
+       "type": "privacy",
+       "text": "Les autres voient seulement votre prénom, depuis quand vous utilisez Nidaly, vos annonces, ce que vous écrivez dans « À propos » et vos avis. Jamais votre nom de famille, votre photo, votre e-mail ni votre espace."
       }
      ]
     },
@@ -1034,7 +1066,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Une annonce dure 60 jours. Vous pouvez la renouveler, la réserver, la marquer comme vendue, la modifier ou la supprimer."
+       "text": "Une annonce dure 60 jours. Vous pouvez la renouveler, la réserver, la marquer comme vendue, la modifier ou la supprimer. Un cours ou un service peut être mis en pause."
       }
      ]
     },
@@ -1044,7 +1076,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Si quelque chose ne va pas, utilisez « Signaler » sur l'annonce ou dans la conversation, et bloquez qui vous voulez. Les modérateurs ne peuvent pas lire vos messages."
+       "text": "Si quelque chose ne va pas, utilisez « Signaler » sur l'annonce, dans la conversation ou sur l'avis, et bloquez qui vous voulez. Les modérateurs ne peuvent pas lire vos messages."
       }
      ]
     }

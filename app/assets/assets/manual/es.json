@@ -983,7 +983,7 @@
   {
    "id": "mercado",
    "title": "Mercado",
-   "summary": "Tablón de anuncios de segunda mano entre particulares.",
+   "summary": "Tablón de anuncios: cosas de segunda mano, cursos y servicios online.",
    "sections": [
     {
      "id": "que-es",
@@ -991,11 +991,11 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Es un tablón de anuncios: cada persona publica sus cosas y quien esté interesado le escribe. Nidaly no vende, no cobra, no comprueba los productos y no participa en la compraventa."
+       "text": "Es un tablón de anuncios con dos partes. En «Cosas», particulares venden lo que ya no usan. En «Cursos y servicios» se ofrecen clases, cursos y trabajos online, de particulares o de profesionales. Nidaly no vende, no cobra, no comprueba lo que se anuncia y no participa en la compraventa."
       },
       {
        "type": "warn",
-       "text": "Comprueba el producto en persona antes de pagar, no pagues por adelantado ni por internet y nunca des contraseñas ni datos del banco."
+       "text": "Comprueba el producto en persona antes de pagar y no pagues por adelantado. En un curso o servicio, pide antes una muestra o una primera clase y paga por partes. Nunca des contraseñas ni datos del banco."
       }
      ]
     },
@@ -1007,14 +1007,14 @@
        "type": "steps",
        "items": [
         "Acepta las normas la primera vez.",
-        "Pulsa publicar y elige la categoría.",
-        "Añade hasta 8 fotos, título, descripción y precio (o gratis o negociable).",
+        "Pulsa «Vender» y elige «Cosas» o «Cursos y servicios».",
+        "Añade hasta 8 fotos, título, descripción y precio. En un curso o servicio, elige también en qué idiomas, cómo se cobra (en total, por hora, por sesión o al mes) y si lo haces como profesional.",
         "Publica. Si el texto parece dudoso, espera a que lo revise el equipo de moderación."
        ]
       },
       {
        "type": "p",
-       "text": "No se pueden poner teléfonos, correos ni enlaces. Los demás ven solo tu nombre de pila, el municipio y desde cuándo usas Nidaly."
+       "text": "No se pueden poner teléfonos, correos ni enlaces."
       }
      ]
     },
@@ -1024,7 +1024,39 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En «Buscar» filtras por categoría; guarda en «Favoritos» lo que te guste. Escribe a quien vende desde el anuncio: las conversaciones están en «Mensajes», separadas del chat de la familia."
+       "text": "En «Buscar» eliges arriba «Cosas» o «Cursos y servicios», y filtras por categoría, precio, lugar o idioma. Guarda en «Favoritos» lo que te guste. Escribe a quien vende desde el anuncio: las conversaciones están en «Mensajes», separadas del chat de la familia."
+      }
+     ]
+    },
+    {
+     "id": "tratos",
+     "title": "Tratos y opiniones",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Si te decides, pulsa «Lo voy a comprar» en la conversación.",
+        "Quien vende tiene 7 días para aceptar el trato. No es un pago ni un contrato: sirve para poder opinar.",
+        "Si lo acepta, tienes 60 días para dejar tu opinión, con estrellas y texto."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Puedes cambiar o borrar tu opinión. Quien la recibe puede contestar una vez y denunciarla, pero no borrarla. Una opinión se retira si incumple las normas, nunca por ser mala."
+      }
+     ]
+    },
+    {
+     "id": "perfil",
+     "title": "Tu perfil en el mercado",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Al tocar el nombre de quien vende se abre su perfil: sus anuncios, sus tratos y sus opiniones. El tuyo está en «Mis anuncios», con «Sobre mí» para contar qué ofreces."
+      },
+      {
+       "type": "privacy",
+       "text": "Los demás ven solo tu nombre de pila, desde cuándo usas Nidaly, tus anuncios, lo que escribas en «Sobre mí» y tus opiniones. Nunca tus apellidos, tu foto, tu correo ni tu espacio."
       }
      ]
     },
@@ -1034,7 +1066,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Un anuncio dura 60 días. Puedes renovarlo, reservarlo, marcarlo como vendido, modificarlo o borrarlo."
+       "text": "Un anuncio dura 60 días. Puedes renovarlo, reservarlo, marcarlo como vendido, modificarlo o borrarlo. Un curso o servicio se puede poner en pausa."
       }
      ]
     },
@@ -1044,7 +1076,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Si algo no está bien, usa «Denunciar» en el anuncio o en la conversación, y bloquea a quien quieras. Quien modera no puede leer tus mensajes."
+       "text": "Si algo no está bien, usa «Denunciar» en el anuncio, en la conversación o en la opinión, y bloquea a quien quieras. Quien modera no puede leer tus mensajes."
       }
      ]
     }

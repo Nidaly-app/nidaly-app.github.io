@@ -983,7 +983,7 @@
   {
    "id": "mercado",
    "title": "Ogłoszenia",
-   "summary": "Tablica ogłoszeń z rzeczami używanymi między osobami prywatnymi.",
+   "summary": "Tablica ogłoszeń: rzeczy używane, kursy i usługi online.",
    "sections": [
     {
      "id": "que-es",
@@ -991,11 +991,11 @@
      "blocks": [
       {
        "type": "p",
-       "text": "To tablica ogłoszeń: każdy publikuje swoje rzeczy, a zainteresowani do niego piszą. Nidaly nie sprzedaje, nie przyjmuje płatności, nie sprawdza produktów i nie uczestniczy w transakcji."
+       "text": "To tablica ogłoszeń z dwiema częściami. W „Rzeczach” osoby prywatne sprzedają to, czego już nie używają. W „Kursach i usługach” są lekcje, kursy i prace online, od osób prywatnych lub firm. Nidaly nie sprzedaje, nie przyjmuje płatności, nie sprawdza ogłaszanych rzeczy i nie uczestniczy w transakcji."
       },
       {
        "type": "warn",
-       "text": "Sprawdź rzecz osobiście przed zapłatą, nie płać z góry ani przez internet i nigdy nie podawaj haseł ani danych bankowych."
+       "text": "Sprawdź rzecz osobiście przed zapłatą i nie płać z góry. Przy kursie lub usłudze poproś najpierw o próbkę albo pierwszą lekcję i płać w częściach. Nigdy nie podawaj haseł ani danych bankowych."
       }
      ]
     },
@@ -1007,14 +1007,14 @@
        "type": "steps",
        "items": [
         "Za pierwszym razem zaakceptuj zasady.",
-        "Dotknij publikowania i wybierz kategorię.",
-        "Dodaj do 8 zdjęć, tytuł, opis i cenę (albo za darmo lub do negocjacji).",
+        "Dotknij „Sprzedaj” i wybierz „Rzeczy” albo „Kursy i usługi”.",
+        "Dodaj do 8 zdjęć, tytuł, opis i cenę. Przy kursie lub usłudze wybierz też języki, sposób rozliczenia (za całość, za godzinę, za sesję lub za miesiąc) i zaznacz, czy robisz to zawodowo.",
         "Opublikuj. Jeśli tekst wygląda podejrzanie, czeka na sprawdzenie przez moderację."
        ]
       },
       {
        "type": "p",
-       "text": "Nie można podawać telefonów, e-maili ani linków. Inni widzą tylko twoje imię, miejscowość i od kiedy używasz Nidaly."
+       "text": "Nie można podawać telefonów, e-maili ani linków."
       }
      ]
     },
@@ -1024,7 +1024,39 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W „Szukaj” filtrujesz po kategorii; to, co ci się podoba, zapisz w „Ulubione”. Napisz do sprzedającego z ogłoszenia: rozmowy są w „Wiadomości”, osobno od czatu rodzinnego."
+       "text": "W „Szukaj” wybierz u góry „Rzeczy” albo „Kursy i usługi” i filtruj po kategorii, cenie, miejscu lub języku. To, co ci się podoba, zapisz w „Ulubione”. Napisz do sprzedającego z ogłoszenia: rozmowy są w „Wiadomości”, osobno od czatu rodzinnego."
+      }
+     ]
+    },
+    {
+     "id": "tratos",
+     "title": "Umowy i opinie",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Gdy się zdecydujesz, dotknij „Kupuję” w rozmowie.",
+        "Sprzedający ma 7 dni na przyjęcie umowy. To nie płatność ani kontrakt: dzięki temu można potem wystawić opinię.",
+        "Po przyjęciu masz 60 dni na opinię z gwiazdkami i tekstem."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Swoją opinię możesz zmienić lub usunąć. Osoba, której dotyczy, może raz odpowiedzieć i ją zgłosić, ale nie może jej usunąć. Opinię usuwa się, gdy łamie zasady, nigdy dlatego, że jest zła."
+      }
+     ]
+    },
+    {
+     "id": "perfil",
+     "title": "Twój profil w ogłoszeniach",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dotknij imienia sprzedającego, aby otworzyć jego profil: ogłoszenia, umowy i opinie. Twój jest w „Moich ogłoszeniach”, z miejscem „O mnie” na opis tego, co oferujesz."
+      },
+      {
+       "type": "privacy",
+       "text": "Inni widzą tylko twoje imię, od kiedy używasz Nidaly, twoje ogłoszenia, to, co napiszesz w „O mnie”, i twoje opinie. Nigdy nazwiska, zdjęcia, e-maila ani twojej przestrzeni."
       }
      ]
     },
@@ -1034,7 +1066,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Ogłoszenie trwa 60 dni. Możesz je odnowić, zarezerwować, oznaczyć jako sprzedane, edytować lub usunąć."
+       "text": "Ogłoszenie trwa 60 dni. Możesz je odnowić, zarezerwować, oznaczyć jako sprzedane, edytować lub usunąć. Kurs lub usługę można wstrzymać."
       }
      ]
     },
@@ -1044,7 +1076,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Jeśli coś jest nie tak, użyj „Zgłoś” w ogłoszeniu lub w rozmowie i zablokuj, kogo chcesz. Moderatorzy nie mogą czytać twoich wiadomości."
+       "text": "Jeśli coś jest nie tak, użyj „Zgłoś” w ogłoszeniu, w rozmowie lub przy opinii i zablokuj, kogo chcesz. Moderatorzy nie mogą czytać twoich wiadomości."
       }
      ]
     }

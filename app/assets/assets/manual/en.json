@@ -983,7 +983,7 @@
   {
    "id": "mercado",
    "title": "Marketplace",
-   "summary": "Second-hand classified ads between individuals.",
+   "summary": "Noticeboard: second-hand items, online courses and services.",
    "sections": [
     {
      "id": "que-es",
@@ -991,11 +991,11 @@
      "blocks": [
       {
        "type": "p",
-       "text": "It is a noticeboard: each person posts their things and anyone interested writes to them. Nidaly does not sell, does not take payments, does not check the products and does not take part in the sale."
+       "text": "It is a noticeboard with two parts. In \"Items\", private individuals sell what they no longer use. \"Courses & services\" has online lessons, courses and work, from individuals or professionals. Nidaly does not sell, does not take payments, does not check what is advertised and does not take part in the sale."
       },
       {
        "type": "warn",
-       "text": "Check the item in person before paying, do not pay in advance or online, and never give out passwords or bank details."
+       "text": "Check the item in person before paying and do not pay in advance. For a course or service, first ask for a sample or a first lesson and pay in parts. Never give out passwords or bank details."
       }
      ]
     },
@@ -1007,14 +1007,14 @@
        "type": "steps",
        "items": [
         "Accept the rules the first time.",
-        "Tap post and choose the category.",
-        "Add up to 8 photos, a title, a description and a price (or free or negotiable).",
+        "Tap \"Sell\" and choose \"Items\" or \"Courses & services\".",
+        "Add up to 8 photos, a title, a description and a price. For a course or service, also choose the languages, how you charge (in total, per hour, per session or per month) and whether you do it professionally.",
         "Post it. If the text looks doubtful, it waits for the moderation team to review it."
        ]
       },
       {
        "type": "p",
-       "text": "You cannot include phone numbers, emails or links. Others see only your first name, your town and how long you have used Nidaly."
+       "text": "You cannot include phone numbers, emails or links."
       }
      ]
     },
@@ -1024,7 +1024,39 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In \"Search\" you filter by category; save what you like in \"Favourites\". Write to the seller from the ad: conversations are in \"Messages\", separate from the family chat."
+       "text": "In \"Search\", choose \"Items\" or \"Courses & services\" at the top, and filter by category, price, place or language. Save what you like in \"Favourites\". Write to the seller from the ad: conversations are in \"Messages\", separate from the family chat."
+      }
+     ]
+    },
+    {
+     "id": "tratos",
+     "title": "Deals and reviews",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "When you decide, tap \"I'm going to buy it\" in the conversation.",
+        "The seller has 7 days to accept the deal. It is not a payment or a contract: it is what lets you leave a review.",
+        "If they accept, you have 60 days to leave your review, with stars and text."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "You can change or delete your review. The person who receives it can reply once and report it, but not delete it. A review is removed if it breaks the rules, never for being bad."
+      }
+     ]
+    },
+    {
+     "id": "perfil",
+     "title": "Your marketplace profile",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tap a seller's name to open their profile: their ads, deals and reviews. Yours is in \"My ads\", with \"About me\" to say what you offer."
+      },
+      {
+       "type": "privacy",
+       "text": "Others see only your first name, how long you have used Nidaly, your ads, what you write in \"About me\" and your reviews. Never your surname, photo, email or space."
       }
      ]
     },
@@ -1034,7 +1066,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "An ad lasts 60 days. You can renew it, reserve it, mark it as sold, edit it or delete it."
+       "text": "An ad lasts 60 days. You can renew it, reserve it, mark it as sold, edit it or delete it. A course or service can be paused."
       }
      ]
     },
@@ -1044,7 +1076,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "If something is wrong, use \"Report\" on the ad or in the conversation, and block anyone you want. Moderators cannot read your messages."
+       "text": "If something is wrong, use \"Report\" on the ad, in the conversation or on the review, and block anyone you want. Moderators cannot read your messages."
       }
      ]
     }

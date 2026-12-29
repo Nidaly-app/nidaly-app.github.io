@@ -983,7 +983,7 @@
   {
    "id": "mercado",
    "title": "Mercatino",
-   "summary": "Bacheca di annunci dell'usato tra privati.",
+   "summary": "Bacheca di annunci: cose usate, corsi e servizi online.",
    "sections": [
     {
      "id": "que-es",
@@ -991,11 +991,11 @@
      "blocks": [
       {
        "type": "p",
-       "text": "È una bacheca di annunci: ognuno pubblica le sue cose e chi è interessato gli scrive. Nidaly non vende, non incassa, non controlla i prodotti e non partecipa alla compravendita."
+       "text": "È una bacheca di annunci in due parti. In «Oggetti» i privati vendono ciò che non usano più. In «Corsi e servizi» si offrono lezioni, corsi e lavori online, da privati o da professionisti. Nidaly non vende, non incassa, non controlla ciò che si annuncia e non partecipa alla compravendita."
       },
       {
        "type": "warn",
-       "text": "Controlla il prodotto di persona prima di pagare, non pagare in anticipo né online e non dare mai password né dati bancari."
+       "text": "Controlla il prodotto di persona prima di pagare e non pagare in anticipo. Per un corso o un servizio, chiedi prima un esempio o una prima lezione e paga in più volte. Non dare mai password né dati bancari."
       }
      ]
     },
@@ -1007,14 +1007,14 @@
        "type": "steps",
        "items": [
         "Accetta le regole la prima volta.",
-        "Tocca pubblica e scegli la categoria.",
-        "Aggiungi fino a 8 foto, titolo, descrizione e prezzo (o gratis o trattabile).",
+        "Tocca «Vendi» e scegli «Oggetti» o «Corsi e servizi».",
+        "Aggiungi fino a 8 foto, titolo, descrizione e prezzo. Per un corso o un servizio scegli anche le lingue, come ti fai pagare (in totale, all'ora, a sessione o al mese) e se lo fai come professionista.",
         "Pubblica. Se il testo sembra dubbio, aspetta la revisione del team di moderazione."
        ]
       },
       {
        "type": "p",
-       "text": "Non si possono inserire telefoni, email né link. Gli altri vedono solo il tuo nome, il comune e da quando usi Nidaly."
+       "text": "Non si possono inserire telefoni, email né link."
       }
      ]
     },
@@ -1024,7 +1024,39 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In «Cerca» filtri per categoria; salva in «Preferiti» ciò che ti piace. Scrivi a chi vende dall'annuncio: le conversazioni sono in «Messaggi», separate dalla chat di famiglia."
+       "text": "In «Cerca» scegli in alto «Oggetti» o «Corsi e servizi» e filtra per categoria, prezzo, luogo o lingua. Salva in «Preferiti» ciò che ti piace. Scrivi a chi vende dall'annuncio: le conversazioni sono in «Messaggi», separate dalla chat di famiglia."
+      }
+     ]
+    },
+    {
+     "id": "tratos",
+     "title": "Accordi e recensioni",
+     "blocks": [
+      {
+       "type": "steps",
+       "items": [
+        "Quando hai deciso, tocca «Lo compro» nella conversazione.",
+        "Chi vende ha 7 giorni per accettare l'accordo. Non è un pagamento né un contratto: serve per poter lasciare una recensione.",
+        "Se accetta, hai 60 giorni per lasciare la recensione, con stelle e testo."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Puoi modificare o eliminare la tua recensione. Chi la riceve può rispondere una volta e segnalarla, ma non eliminarla. Una recensione si rimuove se viola le regole, mai perché è negativa."
+      }
+     ]
+    },
+    {
+     "id": "perfil",
+     "title": "Il tuo profilo nel mercatino",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Toccando il nome di chi vende si apre il suo profilo: annunci, accordi e recensioni. Il tuo è in «I miei annunci», con «Su di me» per raccontare che cosa offri."
+      },
+      {
+       "type": "privacy",
+       "text": "Gli altri vedono solo il tuo nome, da quando usi Nidaly, i tuoi annunci, ciò che scrivi in «Su di me» e le tue recensioni. Mai il cognome, la foto, l'email né il tuo spazio."
       }
      ]
     },
@@ -1034,7 +1066,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Un annuncio dura 60 giorni. Puoi rinnovarlo, prenotarlo, segnarlo come venduto, modificarlo o eliminarlo."
+       "text": "Un annuncio dura 60 giorni. Puoi rinnovarlo, prenotarlo, segnarlo come venduto, modificarlo o eliminarlo. Un corso o un servizio si può mettere in pausa."
       }
      ]
     },
@@ -1044,7 +1076,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Se qualcosa non va, usa «Segnala» sull'annuncio o nella conversazione e blocca chi vuoi. Chi modera non può leggere i tuoi messaggi."
+       "text": "Se qualcosa non va, usa «Segnala» sull'annuncio, nella conversazione o sulla recensione e blocca chi vuoi. Chi modera non può leggere i tuoi messaggi."
       }
      ]
     }
