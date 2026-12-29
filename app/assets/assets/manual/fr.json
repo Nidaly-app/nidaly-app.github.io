@@ -1914,7 +1914,7 @@
       {
        "type": "steps",
        "items": [
-        "Touchez « Ajouter un enfant de moins de 14 ans » et indiquez son prénom, son pays et le mois où il atteint cet âge.",
+        "Touchez « Ajouter un enfant de moins de 14 ans » et indiquez son prénom, son pays et le mois où il atteint cet âge. Le jour est facultatif.",
         "Lisez l'autorisation, cochez que vous êtes son père, sa mère ou son tuteur légal et confirmez que c'est bien vous.",
         "Montrez-lui le QR. Il est valable 24 heures et une seule fois."
        ]

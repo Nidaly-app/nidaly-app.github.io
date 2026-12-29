@@ -1914,7 +1914,7 @@
       {
        "type": "steps",
        "items": [
-        "Tap “Add a child under 14” and enter their name, their country and the month they reach that age.",
+        "Tap “Add a child under 14” and enter their name, their country and the month they reach that age. The day is optional.",
         "Read the permission, tick that you are their parent or legal guardian and confirm it's you.",
         "Show them the QR. It works for 24 hours and only once."
        ]

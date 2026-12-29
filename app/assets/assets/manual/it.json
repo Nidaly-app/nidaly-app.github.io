@@ -1914,7 +1914,7 @@
       {
        "type": "steps",
        "items": [
-        "Tocca «Aggiungi un minore di 14 anni» e scrivi il suo nome, il suo paese e il mese in cui compie quell'età.",
+        "Tocca «Aggiungi un minore di 14 anni» e scrivi il suo nome, il suo paese e il mese in cui compie quell'età. Il giorno è facoltativo.",
         "Leggi il permesso, spunta che sei suo padre, sua madre o il suo tutore legale e conferma che sei tu.",
         "Mostragli il QR. Vale 24 ore e una sola volta."
        ]

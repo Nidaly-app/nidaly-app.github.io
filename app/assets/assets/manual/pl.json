@@ -1914,7 +1914,7 @@
       {
        "type": "steps",
        "items": [
-        "Dotknij „Dodaj dziecko poniżej 14 lat” i podaj imię, kraj oraz miesiąc, w którym dziecko osiągnie ten wiek.",
+        "Dotknij „Dodaj dziecko poniżej 14 lat” i podaj imię, kraj oraz miesiąc, w którym dziecko osiągnie ten wiek. Dzień jest opcjonalny.",
         "Przeczytaj zgodę, zaznacz, że jesteś rodzicem lub opiekunem prawnym, i potwierdź swoją tożsamość.",
         "Pokaż dziecku kod QR. Jest ważny 24 godziny i działa tylko raz."
        ]
