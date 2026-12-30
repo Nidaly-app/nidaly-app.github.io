@@ -190,6 +190,24 @@
      ]
     },
     {
+     "id": "casa",
+     "title": "La casa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En el diseño Abstracto, Inicio empieza con una casa por dentro. Cada cosa abre su apartado y lleva una etiqueta con lo de hoy: la próxima cita en el calendario, las tareas, lo que caduca en la nevera, lo que falta en la cesta y los días que quedan para tu viaje."
+      },
+      {
+       "type": "p",
+       "text": "Tu coche, tu mascota y tu viaje salen solo si los tienes, y lo que no puedes ver no aparece."
+      },
+      {
+       "type": "p",
+       "text": "Por la noche, cuando ya no te queda nada, «Tu día» pasa a enseñarte lo de mañana. Si prefieres Inicio sin la casa, elige Clásico en Ajustes › Apariencia."
+      }
+     ]
+    },
+    {
      "id": "semana",
      "title": "Tu semana",
      "blocks": [
@@ -852,6 +870,20 @@
      ]
     },
     {
+     "id": "baldas",
+     "title": "Las baldas",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En el diseño Abstracto, los productos se colocan en baldas según la prisa: «Gastar primero» (tres días o menos, y lo caducado), «Esta semana», «Sin prisa» y «Sin fecha». Toca un producto para gastar uno, añadirlo a la compra o editarlo."
+      },
+      {
+       "type": "p",
+       "text": "La figura se elige por el nombre. Una estrellita junto a la fecha indica que se puso sola: compruébala en el envase. Los filtros de arriba (nevera, congelador, despensa u otro sitio) funcionan igual en los dos diseños."
+      }
+     ]
+    },
+    {
      "id": "escanear",
      "title": "Escanear códigos de barras",
      "blocks": [
@@ -1253,6 +1285,20 @@
       {
        "type": "privacy",
        "text": "Un viaje solo lo ven quien lo crea y las personas que añade."
+      }
+     ]
+    },
+    {
+     "id": "paisaje",
+     "title": "El paisaje de cada viaje",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En el diseño Abstracto, cada viaje lleva un paisaje: ciudad, playa, montaña, nieve o campo. Se elige solo por el nombre y el destino, y lo cambias dentro del viaje con «Cambiar el paisaje». El cambio se guarda solo en ese dispositivo."
+      },
+      {
+       "type": "p",
+       "text": "El primer viaje de la lista enseña además cómo va el equipaje y la próxima reserva."
       }
      ]
     },
@@ -2064,6 +2110,10 @@
      "id": "apariencia",
      "title": "Apariencia e idioma",
      "blocks": [
+      {
+       "type": "p",
+       "text": "En «Diseño» eliges cómo se organizan las pantallas: Abstracto, con una figura en cada sección y «Más» por grupos, o Clásico, con iconos sencillos; se guarda en este dispositivo. En Abstracto, un apartado en el que aún no hay nada enseña su figura, para qué sirve y un botón para empezar; al apuntar lo primero, sale tu lista y el botón pasa abajo."
+      },
       {
        "type": "p",
        "text": "Elige el estilo (Aurora, Bento claro, Grafito neón o, con Nidaly Plus o superior, Modernista, todo en hexágonos, con Nidaly Pro o superior, Cronógrafo, con tu día en un reloj de 24 horas, y con Nidaly Ultimate, Horizonte, un paisaje que cambia con la hora y enciende una ventana por cada tarea de hoy; los que tu plan no lleva puedes verlos 30 segundos). Cada estilo se puede poner en claro o en oscuro tocando su miniatura, o dejar el modo del sistema. Elige también los botones de la barra de abajo del móvil. En «Idioma» eliges entre 7 idiomas o el del dispositivo. Se guarda en tu perfil."

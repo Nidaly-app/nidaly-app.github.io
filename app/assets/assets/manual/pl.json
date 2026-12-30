@@ -190,6 +190,24 @@
      ]
     },
     {
+     "id": "casa",
+     "title": "Dom",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W układzie Abstrakcyjnym ekran Start zaczyna się od przekroju domu. Każda rzecz otwiera swoją sekcję i ma etykietę z dzisiejszymi informacjami: najbliższe wydarzenie w kalendarzu, zadania, to, co traci ważność w lodówce, czego brakuje w koszyku i ile dni zostało do podróży."
+      },
+      {
+       "type": "p",
+       "text": "Samochód, zwierzę i podróż pojawiają się tylko wtedy, gdy je masz, a tego, czego nie możesz zobaczyć, nie ma na rysunku."
+      },
+      {
+       "type": "p",
+       "text": "Wieczorem, gdy na dziś nic już nie zostało, „Twój dzień” pokazuje plany na jutro. Jeśli wolisz ekran Start bez domu, wybierz Klasyczny w Ustawienia › Wygląd."
+      }
+     ]
+    },
+    {
      "id": "semana",
      "title": "Twój tydzień",
      "blocks": [
@@ -852,6 +870,20 @@
      ]
     },
     {
+     "id": "baldas",
+     "title": "Półki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W układzie Abstrakcyjnym produkty stoją na półkach według pilności: „Zużyj najpierw” (trzy dni lub mniej oraz przeterminowane), „W tym tygodniu”, „Bez pośpiechu” i „Bez daty”. Dotknij produktu, aby zużyć jeden, dodać go do zakupów lub edytować."
+      },
+      {
+       "type": "p",
+       "text": "Obrazek jest dobierany na podstawie nazwy. Gwiazdka obok daty oznacza, że wpisała się automatycznie: sprawdź ją na opakowaniu. Filtry u góry (lodówka, zamrażarka, spiżarnia lub gdzie indziej) działają tak samo w obu układach."
+      }
+     ]
+    },
+    {
      "id": "escanear",
      "title": "Skanowanie kodów kreskowych",
      "blocks": [
@@ -1253,6 +1285,20 @@
       {
        "type": "privacy",
        "text": "Podróż widzi tylko jej autor i osoby, które doda."
+      }
+     ]
+    },
+    {
+     "id": "paisaje",
+     "title": "Krajobraz każdej podróży",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W układzie Abstrakcyjnym każda podróż ma krajobraz: miasto, plażę, góry, śnieg lub wieś. Jest dobierany na podstawie nazwy i celu podróży, a zmienisz go w podróży przyciskiem „Zmień krajobraz”. Zmiana zapisuje się tylko na tym urządzeniu."
+      },
+      {
+       "type": "p",
+       "text": "Pierwsza podróż na liście pokazuje też postęp pakowania i najbliższą rezerwację."
       }
      ]
     },
@@ -2064,6 +2110,10 @@
      "id": "apariencia",
      "title": "Wygląd i język",
      "blocks": [
+      {
+       "type": "p",
+       "text": "W „Układ” wybierasz sposób ułożenia ekranów: Abstrakcyjny, z grafiką w każdej sekcji i „Więcej” w grupach, albo Klasyczny, z prostymi ikonami; zapisuje się to na tym urządzeniu. W układzie Abstrakcyjnym pusta jeszcze sekcja pokazuje swoją grafikę, do czego służy i przycisk na początek; po dodaniu pierwszej rzeczy pojawia się lista, a przycisk przechodzi na dół."
+      },
       {
        "type": "p",
        "text": "Wybierz styl (Aurora, Jasne bento, Neonowy grafit lub, z Nidaly Plus albo wyższym planem, Modernizm, cały z sześciokątów, z Nidaly Pro albo wyższym planem Chronograf, z twoim dniem na 24-godzinnym zegarku, a z Nidaly Ultimate Horyzont, krajobraz, który zmienia się z porą dnia i zapala okno dla każdego dzisiejszego zadania; style spoza twojego planu możesz zobaczyć przez 30 sekund). Każdy styl może być jasny lub ciemny: dotknij jego miniatury albo zostaw tryb systemowy. Wybierz też przyciski dolnego paska na telefonie. W „Język” wybierasz spośród 7 języków lub język urządzenia. Zapisuje się w twoim profilu."

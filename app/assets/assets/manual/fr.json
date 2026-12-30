@@ -190,6 +190,24 @@
      ]
     },
     {
+     "id": "casa",
+     "title": "La maison",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans la présentation « Abstrait », l'Accueil commence par une maison vue de l'intérieur. Chaque objet ouvre sa rubrique et porte une étiquette avec l'essentiel du jour : le prochain événement sur le calendrier, les tâches, ce qui périme dans le frigo, ce qui manque dans le panier et les jours restants avant votre voyage."
+      },
+      {
+       "type": "p",
+       "text": "Votre voiture, votre animal et votre voyage n'apparaissent que si vous en avez, et ce que vous ne pouvez pas voir n'est pas affiché."
+      },
+      {
+       "type": "p",
+       "text": "Le soir, quand il ne vous reste plus rien, « Votre journée » passe au lendemain. Si vous préférez l'Accueil sans la maison, choisissez Classique dans Paramètres › Apparence."
+      }
+     ]
+    },
+    {
      "id": "semana",
      "title": "Votre semaine",
      "blocks": [
@@ -852,6 +870,20 @@
      ]
     },
     {
+     "id": "baldas",
+     "title": "Les étagères",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans la présentation « Abstrait », les articles sont rangés sur des étagères selon l'urgence : « À consommer d'abord » (trois jours ou moins, et ce qui est périmé), « Cette semaine », « Rien ne presse » et « Sans date ». Touchez un article pour en utiliser un, l'ajouter aux courses ou le modifier."
+      },
+      {
+       "type": "p",
+       "text": "L'image est choisie d'après le nom. Une petite étoile à côté de la date indique qu'elle a été remplie automatiquement : vérifiez-la sur l'emballage. Les filtres du haut (frigo, congélateur, placard ou ailleurs) fonctionnent de la même façon dans les deux présentations."
+      }
+     ]
+    },
+    {
      "id": "escanear",
      "title": "Scanner les codes-barres",
      "blocks": [
@@ -1253,6 +1285,20 @@
       {
        "type": "privacy",
        "text": "Un voyage n'est vu que par la personne qui le crée et celles qu'elle ajoute."
+      }
+     ]
+    },
+    {
+     "id": "paisaje",
+     "title": "Le paysage de chaque voyage",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans la présentation « Abstrait », chaque voyage a un paysage : ville, plage, montagne, neige ou campagne. Il est choisi d'après le nom et la destination, et vous le changez dans le voyage avec « Changer le paysage ». Le changement est enregistré uniquement sur cet appareil."
+      },
+      {
+       "type": "p",
+       "text": "Le premier voyage de la liste montre aussi l'avancement des bagages et la prochaine réservation."
       }
      ]
     },
@@ -2064,6 +2110,10 @@
      "id": "apariencia",
      "title": "Apparence et langue",
      "blocks": [
+      {
+       "type": "p",
+       "text": "Dans « Présentation », choisissez l'organisation des écrans : Abstrait, avec une illustration par section et « Plus » rangé par groupes, ou Classique, avec des icônes simples ; ce choix est enregistré sur cet appareil. Dans Abstrait, une rubrique encore vide montre son illustration, à quoi elle sert et un bouton pour commencer ; dès le premier ajout, votre liste s'affiche et le bouton passe en bas."
+      },
       {
        "type": "p",
        "text": "Choisissez le style (Aurora, Bento clair, Graphite néon ou, avec Nidaly Plus ou une offre supérieure, Moderniste, tout en hexagones, avec Nidaly Pro ou une offre supérieure, Chronographe, avec votre journée sur une montre de 24 heures, et avec Nidaly Ultimate, Horizon, un paysage qui change avec l'heure et allume une fenêtre pour chaque tâche du jour ; ceux que votre offre n'inclut pas peuvent être vus 30 secondes). Chaque style existe en clair et en sombre : touchez sa miniature, ou gardez le mode du système. Choisissez aussi les boutons de la barre du bas du téléphone. Dans « Langue », choisissez parmi 7 langues ou celle de l'appareil. C'est enregistré dans votre profil."

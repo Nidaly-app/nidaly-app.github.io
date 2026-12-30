@@ -190,6 +190,24 @@
      ]
     },
     {
+     "id": "casa",
+     "title": "The house",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In the Abstract layout, Home starts with a house seen from inside. Each thing opens its section and carries a label with today's information: your next event on the calendar, your tasks, what's expiring in the fridge, what's missing from the basket and the days left until your trip."
+      },
+      {
+       "type": "p",
+       "text": "Your car, your pet and your trip only appear if you have them, and anything you can't see is left out."
+      },
+      {
+       "type": "p",
+       "text": "In the evening, once nothing is left for the day, \"Your day\" switches to tomorrow. If you prefer Home without the house, choose Classic in Settings › Appearance."
+      }
+     ]
+    },
+    {
      "id": "semana",
      "title": "Your week",
      "blocks": [
@@ -852,6 +870,20 @@
      ]
     },
     {
+     "id": "baldas",
+     "title": "The shelves",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In the Abstract layout, items sit on shelves by how soon you need them: \"Use first\" (three days or less, and anything expired), \"This week\", \"No rush\" and \"No date\". Tap an item to use one, add it to shopping or edit it."
+      },
+      {
+       "type": "p",
+       "text": "The picture is chosen from the name. A small star next to the date means it was filled in automatically: check it on the package. The filters at the top (fridge, freezer, pantry or elsewhere) work the same in both layouts."
+      }
+     ]
+    },
+    {
      "id": "escanear",
      "title": "Scanning barcodes",
      "blocks": [
@@ -1253,6 +1285,20 @@
       {
        "type": "privacy",
        "text": "A trip is only seen by whoever creates it and the people they add."
+      }
+     ]
+    },
+    {
+     "id": "paisaje",
+     "title": "Each trip's landscape",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In the Abstract layout, each trip has a landscape: city, beach, mountains, snow or countryside. It's chosen from the name and destination, and you can change it inside the trip with \"Change landscape\". The change is saved only on that device."
+      },
+      {
+       "type": "p",
+       "text": "The first trip in the list also shows how packing is going and the next booking."
       }
      ]
     },
@@ -2064,6 +2110,10 @@
      "id": "apariencia",
      "title": "Appearance and language",
      "blocks": [
+      {
+       "type": "p",
+       "text": "Under \"Layout\" you choose how screens are organised: Abstract, with artwork for each section and More in groups, or Classic, with simple icons; it is saved on this device. In Abstract, a section that's still empty shows its artwork, what it's for and a button to get started; once you add something, your list appears and the button moves to the bottom."
+      },
       {
        "type": "p",
        "text": "Choose the style (Aurora, Light bento, Neon graphite or, with Nidaly Plus or higher, Modernista, all in hexagons, with Nidaly Pro or higher, Chronograph, with your day on a 24-hour watch, and with Nidaly Ultimate, Horizon, a landscape that changes with the hour and lights a window for each of today's tasks; the ones your plan does not include can be tried for 30 seconds). Each style can be light or dark: tap its thumbnail, or keep the system mode. You can also choose the buttons on the phone's bottom bar. In \"Language\" you choose among 7 languages or the device's. It is saved in your profile."

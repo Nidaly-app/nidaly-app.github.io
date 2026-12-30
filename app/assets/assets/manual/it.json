@@ -190,6 +190,24 @@
      ]
     },
     {
+     "id": "casa",
+     "title": "La casa",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con l'aspetto Astratto, la Home inizia con una casa vista dall'interno. Ogni oggetto apre la sua sezione e ha un'etichetta con le cose di oggi: il prossimo evento sul calendario, le attività, ciò che scade in frigo, ciò che manca nel cestino e i giorni che mancano al tuo viaggio."
+      },
+      {
+       "type": "p",
+       "text": "La tua auto, il tuo animale e il tuo viaggio compaiono solo se li hai, e ciò che non puoi vedere non appare."
+      },
+      {
+       "type": "p",
+       "text": "La sera, quando non ti resta più nulla, «La tua giornata» passa a domani. Se preferisci la Home senza la casa, scegli Classico in Impostazioni › Aspetto."
+      }
+     ]
+    },
+    {
      "id": "semana",
      "title": "La tua settimana",
      "blocks": [
@@ -852,6 +870,20 @@
      ]
     },
     {
+     "id": "baldas",
+     "title": "I ripiani",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con l'aspetto Astratto, i prodotti stanno sui ripiani in base all'urgenza: «Da usare prima» (tre giorni o meno, e ciò che è scaduto), «Questa settimana», «Senza fretta» e «Senza data». Tocca un prodotto per usarne uno, aggiungerlo alla spesa o modificarlo."
+      },
+      {
+       "type": "p",
+       "text": "L'immagine si sceglie in base al nome. Una stellina accanto alla data indica che è stata inserita da sola: controllala sulla confezione. I filtri in alto (frigo, congelatore, dispensa o altrove) funzionano allo stesso modo nei due aspetti."
+      }
+     ]
+    },
+    {
      "id": "escanear",
      "title": "Scansionare codici a barre",
      "blocks": [
@@ -1253,6 +1285,20 @@
       {
        "type": "privacy",
        "text": "Un viaggio lo vedono solo chi lo crea e le persone che aggiunge."
+      }
+     ]
+    },
+    {
+     "id": "paisaje",
+     "title": "Il paesaggio di ogni viaggio",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con l'aspetto Astratto, ogni viaggio ha un paesaggio: città, spiaggia, montagna, neve o campagna. Viene scelto in base al nome e alla destinazione, e lo cambi dentro il viaggio con «Cambia paesaggio». La modifica si salva solo su quel dispositivo."
+      },
+      {
+       "type": "p",
+       "text": "Il primo viaggio dell'elenco mostra anche a che punto è il bagaglio e la prossima prenotazione."
       }
      ]
     },
@@ -2064,6 +2110,10 @@
      "id": "apariencia",
      "title": "Aspetto e lingua",
      "blocks": [
+      {
+       "type": "p",
+       "text": "In «Aspetto» scegli come sono organizzate le schermate: Astratto, con una figura per ogni sezione e «Altro» diviso in gruppi, o Classico, con icone semplici; si salva su questo dispositivo. In Astratto, una sezione ancora vuota mostra la sua figura, a cosa serve e un pulsante per iniziare; appena aggiungi qualcosa, compare il tuo elenco e il pulsante passa in basso."
+      },
       {
        "type": "p",
        "text": "Scegli lo stile (Aurora, Bento chiaro, Grafite neon o, con Nidaly Plus o superiore, Modernista, tutto a esagoni, con Nidaly Pro o superiore, Cronografo, con la tua giornata su un orologio di 24 ore, e con Nidaly Ultimate, Orizzonte, un paesaggio che cambia con l'ora e accende una finestra per ogni compito di oggi; quelli che il tuo piano non include si possono provare per 30 secondi). Ogni stile può essere chiaro o scuro: tocca la sua miniatura, oppure lascia la modalità del sistema. Scegli anche i pulsanti della barra in basso del telefono. In «Lingua» scegli tra 7 lingue o quella del dispositivo. Si salva nel tuo profilo."
