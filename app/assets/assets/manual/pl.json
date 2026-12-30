@@ -1871,7 +1871,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "„Podsumowanie” pokazuje, co ile dni pojawia się miesiączka, ile trwa, ostatnie cykle i to, co zapisujesz najczęściej. Cykle krótsze niż 15 dni lub dłuższe niż 90 nie liczą się do średniej."
+       "text": "„Podsumowanie” pokazuje, co ile dni pojawia się miesiączka, ile trwa, wykres cykli, następne terminy i to, co zapisujesz najczęściej."
       },
       {
        "type": "p",
@@ -1880,6 +1880,42 @@
       {
        "type": "privacy",
        "text": "PDF zawiera dane o zdrowiu: trzymaj go tam, gdzie widzisz go tylko ty."
+      }
+     ]
+    },
+    {
+     "id": "grafica",
+     "title": "Wykres cykli",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Podsumowaniu” każda linia to cykl, a każda kropka to dzień. Duże kropki to dni miesiączki, a kółko to dzisiaj. Widać bieżący cykl i do 12 poprzednich."
+      },
+      {
+       "type": "p",
+       "text": "W „Pokaż też” wybierasz ból lub zapisany wcześniej objaw, a on zostaje oznaczony trójkątami. Pod spodem zdanie mówi, czy często pojawia się w zapisach w ciągu 3 dni przed miesiączką lub w jej pierwszych 3 dniach. Potrzebne są co najmniej trzy cykle."
+      },
+      {
+       "type": "privacy",
+       "text": "Wykres powstaje na Twoim urządzeniu, bez AI."
+      },
+      {
+       "type": "warn",
+       "text": "Liczy się tylko to, co zapisano: to nie jest porada medyczna ani zapowiedź tego, co się wydarzy."
+      }
+     ]
+    },
+    {
+     "id": "proximas",
+     "title": "Następne terminy i brakujące wpisy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "„Następne” pokazuje, między którymi dniami mogą się zacząć trzy kolejne. Im są dalej, tym szerszy przedział. Przy mniej niż trzech cyklach widać tylko najbliższą, a jeśli termin już minął i nic nie zapisano, nie widać żadnej. W kalendarzu mają przerywaną obwódkę."
+      },
+      {
+       "type": "p",
+       "text": "Jeśli między dwiema miesiączkami jest dużo więcej dni niż zwykle, pojawi się „Czy jakiejś brakuje?”. Naciśnij „Zapisz brakującą” lub „Żadnej nie brakuje”; do czasu odpowiedzi ten cykl nie jest używany w obliczeniach. Cykle krótsze niż 15 dni lub dłuższe niż 90 nigdy się nie liczą."
       }
      ]
     },

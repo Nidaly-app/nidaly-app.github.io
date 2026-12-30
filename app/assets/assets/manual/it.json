@@ -1871,7 +1871,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "«Riepilogo» mostra ogni quanto arrivano le mestruazioni, quanto durano, i tuoi ultimi cicli e ciò che annoti di più. I cicli di meno di 15 giorni o di più di 90 non contano per la media."
+       "text": "«Riepilogo» mostra ogni quanto arrivano le mestruazioni, quanto durano, il grafico dei tuoi cicli, le prossime e ciò che annoti di più."
       },
       {
        "type": "p",
@@ -1880,6 +1880,42 @@
       {
        "type": "privacy",
        "text": "Il PDF contiene dati sulla salute: conservalo dove lo vedi solo tu."
+      }
+     ]
+    },
+    {
+     "id": "grafica",
+     "title": "Il grafico dei tuoi cicli",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Riepilogo», ogni riga è un ciclo e ogni punto un giorno. I punti grandi sono i giorni di mestruazioni e il cerchio è oggi. Si vedono il ciclo in corso e fino a 12 precedenti."
+      },
+      {
+       "type": "p",
+       "text": "In «Mostra anche» scegli il dolore o un sintomo che hai annotato, e viene segnato con dei triangoli. Sotto, una frase dice se l'hai annotato spesso nei 3 giorni prima delle mestruazioni o nei primi 3. Servono almeno tre cicli."
+      },
+      {
+       "type": "privacy",
+       "text": "Il grafico si calcola sul tuo dispositivo, senza IA."
+      },
+      {
+       "type": "warn",
+       "text": "Conta solo ciò che hai annotato: non è un consiglio medico e non dice che cosa succederà."
+      }
+     ]
+    },
+    {
+     "id": "proximas",
+     "title": "Le prossime e le dimenticanze",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Le prossime» mostra tra quali giorni possono iniziare le tre successive. Più sono lontane, più il margine è ampio. Con meno di tre cicli si vede solo la prossima, e se era già attesa e non è annotata non se ne vede nessuna. Nel calendario hanno il bordo tratteggiato."
+      },
+      {
+       "type": "p",
+       "text": "Se tra due mestruazioni ci sono molti più giorni del solito, vedrai «Ne manca una?». Tocca «Annota quelle che mancano» o «Non ne manca nessuna»; finché non rispondi, quel ciclo non si usa per il calcolo. Quelli di meno di 15 giorni o di più di 90 non contano mai."
       }
      ]
     },

@@ -1871,7 +1871,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "« Résumé » montre la fréquence de vos règles, leur durée, vos derniers cycles et ce que vous notez le plus. Les cycles de moins de 15 jours ou de plus de 90 ne comptent pas dans la moyenne."
+       "text": "« Résumé » montre la fréquence de vos règles, leur durée, le graphique de vos cycles, les prochaines et ce que vous notez le plus."
       },
       {
        "type": "p",
@@ -1880,6 +1880,42 @@
       {
        "type": "privacy",
        "text": "Le PDF contient des données de santé : gardez-le là où vous seul pouvez le voir."
+      }
+     ]
+    },
+    {
+     "id": "grafica",
+     "title": "Le graphique de vos cycles",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans « Résumé », chaque ligne est un cycle et chaque point, un jour. Les grands points sont les jours de règles et le cercle, aujourd'hui. On y voit le cycle en cours et jusqu'à 12 cycles précédents."
+      },
+      {
+       "type": "p",
+       "text": "Dans « Voir aussi », vous choisissez la douleur ou un symptôme que vous avez noté, et il est marqué par des triangles. En dessous, une phrase indique si vous l'avez souvent noté dans les 3 jours avant les règles ou pendant leurs 3 premiers jours. Il faut au moins trois cycles."
+      },
+      {
+       "type": "privacy",
+       "text": "Le graphique est calculé sur votre appareil, sans IA."
+      },
+      {
+       "type": "warn",
+       "text": "Il ne compte que ce que vous avez noté : ce n'est pas un avis médical et il ne dit pas ce qui va se passer."
+      }
+     ]
+    },
+    {
+     "id": "proximas",
+     "title": "Les prochaines et les oublis",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "« Les prochaines » montre entre quels jours peuvent commencer les trois suivantes. Plus elles sont loin, plus la marge est large. Avec moins de trois cycles, seules les premières s'affichent, et si elles étaient déjà attendues sans être notées, rien ne s'affiche. Dans le calendrier, leur contour est en pointillés."
+      },
+      {
+       "type": "p",
+       "text": "S'il y a beaucoup plus de jours que d'habitude entre deux règles, vous verrez « En manque-t-il une ? ». Appuyez sur « Noter celles qui manquent » ou « Il n'en manque pas » ; tant que vous n'avez pas répondu, ce cycle ne sert pas au calcul. Ceux de moins de 15 jours ou de plus de 90 ne comptent jamais."
       }
      ]
     },

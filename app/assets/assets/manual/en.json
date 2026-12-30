@@ -1871,7 +1871,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "“Summary” shows how often your period comes, how long it lasts, your latest cycles and what you log most. Cycles under 15 days or over 90 do not count towards the average."
+       "text": "“Summary” shows how often your period comes, how long it lasts, the chart of your cycles, the next ones and what you log most."
       },
       {
        "type": "p",
@@ -1880,6 +1880,42 @@
       {
        "type": "privacy",
        "text": "The PDF contains health data: keep it where only you can see it."
+      }
+     ]
+    },
+    {
+     "id": "grafica",
+     "title": "The chart of your cycles",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In “Summary”, each line is a cycle and each dot is a day. The large dots are period days and the circle is today. It shows the current cycle and up to 12 earlier ones."
+      },
+      {
+       "type": "p",
+       "text": "Under “Also show” you choose pain or a symptom you have logged, and it is marked with triangles. Below, a sentence says whether you have often logged it in the 3 days before your period or in its first 3 days. It needs at least three cycles."
+      },
+      {
+       "type": "privacy",
+       "text": "The chart is worked out on your device, without AI."
+      },
+      {
+       "type": "warn",
+       "text": "It only counts what you have logged: it is not medical advice and does not say what will happen."
+      }
+     ]
+    },
+    {
+     "id": "proximas",
+     "title": "The next ones and missing entries",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "“The next ones” shows between which days the next three may start. The further ahead they are, the wider the range. With fewer than three cycles only the next one is shown, and if it was already due and is not logged, none is. In the calendar they have a dashed outline."
+      },
+      {
+       "type": "p",
+       "text": "If there are many more days than usual between two periods, you will see “Is one missing?”. Tap “Log the missing one” or “None is missing”; until you answer, that cycle is not used in the calculation. Cycles under 15 days or over 90 never count."
       }
      ]
     },

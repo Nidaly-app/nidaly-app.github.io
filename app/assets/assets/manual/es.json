@@ -1871,7 +1871,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "«Resumen» enseña cada cuánto te viene, cuánto dura, tus últimos ciclos y lo que más apuntas. Los ciclos de menos de 15 días o de más de 90 no cuentan para la media."
+       "text": "«Resumen» enseña cada cuánto te viene, cuánto dura, la gráfica de tus ciclos, las próximas y lo que más apuntas."
       },
       {
        "type": "p",
@@ -1880,6 +1880,42 @@
       {
        "type": "privacy",
        "text": "El PDF lleva datos de salud: guárdalo donde solo lo veas tú."
+      }
+     ]
+    },
+    {
+     "id": "grafica",
+     "title": "La gráfica de tus ciclos",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En «Resumen», cada línea es un ciclo y cada punto, un día. Los puntos grandes son los días de regla y el círculo es hoy. Salen el ciclo de ahora y hasta 12 anteriores."
+      },
+      {
+       "type": "p",
+       "text": "En «Ver también» eliges el dolor o un síntoma que hayas apuntado y se marca con triángulos. Debajo, una frase dice si lo has apuntado a menudo en los 3 días antes de la regla o en los 3 primeros. Hacen falta al menos tres ciclos."
+      },
+      {
+       "type": "privacy",
+       "text": "La gráfica se calcula en tu dispositivo, sin IA."
+      },
+      {
+       "type": "warn",
+       "text": "Solo cuenta lo que has apuntado: no es un consejo médico ni dice qué va a pasar."
+      }
+     ]
+    },
+    {
+     "id": "proximas",
+     "title": "Las próximas y los olvidos",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "«Las próximas» enseña entre qué días pueden empezar las tres siguientes. Cuanto más lejos están, más ancho es el margen. Con menos de tres ciclos solo sale la próxima, y si ya tocaba y no está apuntada, no sale ninguna. En el calendario llevan el borde a trazos."
+      },
+      {
+       "type": "p",
+       "text": "Si entre dos reglas hay muchos más días de lo habitual, verás «¿Falta una por apuntar?». Pulsa «Apuntar la que falta» o «No falta ninguna»; mientras no contestes, ese ciclo no se usa para calcular. Los de menos de 15 días o de más de 90 no cuentan nunca."
       }
      ]
     },
