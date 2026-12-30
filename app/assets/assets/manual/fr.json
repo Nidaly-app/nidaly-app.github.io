@@ -2314,6 +2314,36 @@
      ]
     },
     {
+     "id": "regalar",
+     "title": "Offrir un abonnement",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Vous pouvez offrir Nidaly Plus, Pro ou Ultimate à une personne de vos espaces. Peuvent offrir les personnes de 18 ans ou plus qui n'ont pas le rôle Enfant. Les comptes de mineurs gérés par leur tuteur n'apparaissent pas, car ils n'utilisent pas d'offres."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Dans Paramètres › « Votre offre », touchez « Offrir un abonnement ». C'est aussi dans le menu de chaque personne, dans « Mon espace ».",
+        "Choisissez l'offre et le nombre de mois : 1, 3, 6 ou 12. Si vous voulez, écrivez un petit mot.",
+        "Vérifiez et touchez « Demander le cadeau ». Rien n'est facturé aujourd'hui : le prix est celui prévu."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La demande arrive à l'équipe Nidaly et la réponse s'affiche dans « Votre offre », sous « Ce que vous avez offert ». Tant qu'elle attend une réponse, vous pouvez l'annuler. Le cadeau ne se renouvelle pas tout seul."
+      },
+      {
+       "type": "p",
+       "text": "Une fois le cadeau accepté, l'autre personne voit une carte sur l'accueil et n'a rien à faire. Si elle avait déjà une autre offre, elle ne perd aucun jour : la plus élevée passe d'abord et l'autre reprend ensuite. Dans « Votre offre », elle voit qui le lui a offert et ce qui vient ensuite. À la fin, rien de ce qui est enregistré n'est supprimé."
+      },
+      {
+       "type": "privacy",
+       "text": "Vous êtes les deux seules personnes à voir le petit mot, et il est supprimé à la fin du cadeau. La personne qui offre ne voit ni l'offre qu'avait l'autre, ni les dates du cadeau."
+      }
+     ]
+    },
+    {
      "id": "mas",
      "title": "Confidentialité, mentions légales et accueil",
      "blocks": [

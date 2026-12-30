@@ -2314,6 +2314,36 @@
      ]
     },
     {
+     "id": "regalar",
+     "title": "Give a subscription",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You can give Nidaly Plus, Pro or Ultimate to someone in your spaces. Gifts can be given by people aged 18 or over who aren't in the space as a Child. Children's accounts managed by a guardian don't appear, because they don't use plans."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "In Settings › \"Your plan\", tap \"Give a subscription\". It's also in each person's menu, in \"My space\".",
+        "Choose the plan and the months: 1, 3, 6 or 12. Write a message if you like.",
+        "Check it and tap \"Request the gift\". Nothing is charged today: the price is the planned one."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "The request goes to the Nidaly team and the answer appears in \"Your plan\", under \"What you've given\". While it's waiting for an answer, you can cancel it. The gift doesn't renew by itself."
+      },
+      {
+       "type": "p",
+       "text": "Once it's accepted, the other person sees a card on Home and doesn't have to do anything. If they already had another plan, they don't lose any days: the higher one goes first and the other continues afterwards. In \"Your plan\" they see who gave it and what comes next. When it ends, nothing they've saved is deleted."
+      },
+      {
+       "type": "privacy",
+       "text": "Only the two of you see the message, and it's deleted when the gift ends. The giver doesn't see which plan the other person had, nor the dates of the gift."
+      }
+     ]
+    },
+    {
      "id": "mas",
      "title": "Privacy, legal and welcome",
      "blocks": [

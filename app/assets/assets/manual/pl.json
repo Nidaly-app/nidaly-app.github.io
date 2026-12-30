@@ -2314,6 +2314,36 @@
      ]
     },
     {
+     "id": "regalar",
+     "title": "Podaruj subskrypcję",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Możesz podarować Nidaly Plus, Pro lub Ultimate osobie ze swoich przestrzeni. Prezenty mogą dawać osoby od 18 lat, które nie mają roli dziecka. Konta dzieci prowadzone przez opiekuna nie pojawiają się na liście, bo nie korzystają z planów."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "W Ustawieniach › „Twój plan” stuknij „Podaruj subskrypcję”. Znajdziesz to też w menu każdej osoby, w „Moja przestrzeń”.",
+        "Wybierz plan i liczbę miesięcy: 1, 3, 6 lub 12. Jeśli chcesz, napisz dedykację.",
+        "Sprawdź wszystko i stuknij „Poproś o prezent”. Dziś nic nie jest pobierane: cena jest planowana."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Prośba trafia do zespołu Nidaly, a odpowiedź pojawia się w „Twój plan”, w części „Twoje prezenty dla innych”. Dopóki czeka na odpowiedź, możesz ją anulować. Prezent nie odnawia się sam."
+      },
+      {
+       "type": "p",
+       "text": "Gdy prezent zostanie przyjęty, druga osoba zobaczy kartę na ekranie Start i nie musi nic robić. Jeśli miała już inny plan, nie traci żadnych dni: najpierw działa wyższy, a potem wraca drugi. W „Twój plan” widzi, od kogo jest prezent i co będzie potem. Po zakończeniu nic z zapisanych rzeczy nie znika."
+      },
+      {
+       "type": "privacy",
+       "text": "Dedykację widzicie tylko wy dwoje i jest usuwana, gdy prezent się kończy. Osoba dająca prezent nie widzi, jaki plan miała druga osoba, ani dat prezentu."
+      }
+     ]
+    },
+    {
      "id": "mas",
      "title": "Prywatność, informacje prawne i powitanie",
      "blocks": [

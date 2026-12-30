@@ -2314,6 +2314,36 @@
      ]
     },
     {
+     "id": "regalar",
+     "title": "Regala un abbonamento",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Puoi regalare Nidaly Plus, Pro o Ultimate a una persona dei tuoi spazi. Possono regalare le persone di 18 anni o più che non hanno il ruolo Figlio/a. Gli account dei minori gestiti dal tutore non compaiono, perché non usano piani."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "In Impostazioni › «Il tuo piano», tocca «Regala un abbonamento». Lo trovi anche nel menu di ogni persona, in «Il mio spazio».",
+        "Scegli il piano e i mesi: 1, 3, 6 o 12. Se vuoi, scrivi una dedica.",
+        "Controlla e tocca «Richiedi il regalo». Oggi non si paga nulla: il prezzo è quello previsto."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "La richiesta arriva al team di Nidaly e la risposta compare in «Il tuo piano», sotto «Cosa hai regalato». Finché è in attesa di risposta puoi annullarla. Il regalo non si rinnova da solo."
+      },
+      {
+       "type": "p",
+       "text": "Quando viene accettato, l'altra persona vede una scheda nella Home e non deve fare nulla. Se aveva già un altro piano, non perde giorni: prima va quello superiore e l'altro continua dopo. In «Il tuo piano» vede chi gliel'ha regalato e cosa viene dopo. Alla fine non si cancella nulla di ciò che ha salvato."
+      },
+      {
+       "type": "privacy",
+       "text": "La dedica la vedete solo voi due e si cancella quando il regalo finisce. Chi regala non vede quale piano aveva l'altra persona né le date del regalo."
+      }
+     ]
+    },
+    {
      "id": "mas",
      "title": "Privacy, note legali e benvenuto",
      "blocks": [
