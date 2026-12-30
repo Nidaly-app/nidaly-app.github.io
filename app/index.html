@@ -68,62 +68,56 @@
 <link rel="stylesheet" href="../site.css">
 <style>
 html[data-theme=light]{
-  --bg: #F3F2FA;
+  --bg: #EFEDFB;
   --surface: #FFFFFF;
-  --line: #E2E0F0;
-  --ink: #1B1B2F;
-  --muted: #5B5F7A;
+  --soft: #F6F4FF;
+  --line: #D9D4F0;
+  --ink: #17142E;
+  --muted: #56526F;
   --primary: #5B4BD6;
   --on-primary: #FFFFFF;
-  --cool: #0E8C99;
-  --warm: #D9573F;
-  --sun: #B8860B;
-  --ink-band: #161334;
-  --ink-band-text: #EEF0FF;
-  --ink-band-muted: #B9BCDA;
+  --track: #E1DDF6;
+  --night: #0D0B1C;
   --danger: #B3261E;
   --ok: #0E7A5A;
-  --radius-s: 10px;
-  --radius-m: 18px;
-  --font-display: "Unbounded", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
-  color-scheme: light dark;
+  --glow-a: #DCE6FF;
+  --glow-b: #F3DDF6;
+  --edge: #FFFFFF;
+  --shadow: 0 22px 44px -22px #6A5FC266, 0 2px 6px #6A5FC21A;
  color-scheme: light;}
 html[data-theme=dark]{
-  --bg: #F3F2FA;
+  --bg: #EFEDFB;
   --surface: #FFFFFF;
-  --line: #E2E0F0;
-  --ink: #1B1B2F;
-  --muted: #5B5F7A;
+  --soft: #F6F4FF;
+  --line: #D9D4F0;
+  --ink: #17142E;
+  --muted: #56526F;
   --primary: #5B4BD6;
   --on-primary: #FFFFFF;
-  --cool: #0E8C99;
-  --warm: #D9573F;
-  --sun: #B8860B;
-  --ink-band: #161334;
-  --ink-band-text: #EEF0FF;
-  --ink-band-muted: #B9BCDA;
+  --track: #E1DDF6;
+  --night: #0D0B1C;
   --danger: #B3261E;
   --ok: #0E7A5A;
-  --radius-s: 10px;
-  --radius-m: 18px;
-  --font-display: "Unbounded", "Segoe UI", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
-  color-scheme: light dark;
+  --glow-a: #DCE6FF;
+  --glow-b: #F3DDF6;
+  --edge: #FFFFFF;
+  --shadow: 0 22px 44px -22px #6A5FC266, 0 2px 6px #6A5FC21A;
 
-    --bg: #0B0D17;
-    --surface: #161927;
-    --line: #262A3D;
-    --ink: #EEF0FF;
-    --muted: #A5AAC8;
-    --primary: #8B7CFF;
-    --on-primary: #0B0D17;
-    --cool: #3FD9E8;
-    --warm: #FF8A7A;
-    --sun: #F5C76B;
-    --ink-band: #1C1846;
-    --danger: #FF8A80;
-    --ok: #5BD6A8;
+    --bg: #100D22;
+    --surface: #1D1938;
+    --soft: #262146;
+    --line: #3A3363;
+    --ink: #F3F1FF;
+    --muted: #C0BADF;
+    --primary: #A99DFF;
+    --on-primary: #15112C;
+    --track: #3A3466;
+    --danger: #FF9A90;
+    --ok: #6BE0B4;
+    --glow-a: #1F2A5A;
+    --glow-b: #3B1F4C;
+    --edge: #FFFFFF1F;
+    --shadow: 0 22px 44px -22px #000000B3;
    color-scheme: dark;}
 html, body { height: 100%; }
 body.app-shell { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; margin: 0; }
@@ -140,7 +134,7 @@ body.app-shell { display: flex; flex-direction: column; height: 100vh; height: 1
 </style>
 <script>
 (function () {
-  var L = {"es": {"brand_home": "Nidaly, ir al inicio", "nav_label": "Principal", "menu_label": "Menú", "nav_features": "Qué hace", "nav_download": "Descargar", "nav_news": "Noticias", "nav_contact": "Contacto", "nav_myspace": "Mi espacio", "nav_signin": "Entrar"}, "en": {"brand_home": "Nidaly, go to home page", "nav_label": "Main", "menu_label": "Menu", "nav_features": "Features", "nav_download": "Download", "nav_news": "News", "nav_contact": "Contact", "nav_myspace": "My space", "nav_signin": "Sign in"}, "fr": {"brand_home": "Nidaly, aller à l'accueil", "nav_label": "Principal", "menu_label": "Menu", "nav_features": "Fonctions", "nav_download": "Télécharger", "nav_news": "Actualités", "nav_contact": "Contact", "nav_myspace": "Mon espace", "nav_signin": "Se connecter"}, "it": {"brand_home": "Nidaly, vai alla home", "nav_label": "Principale", "menu_label": "Menu", "nav_features": "Funzioni", "nav_download": "Scarica", "nav_news": "Notizie", "nav_contact": "Contatti", "nav_myspace": "Il mio spazio", "nav_signin": "Accedi"}, "zh": {"brand_home": "Nidaly，返回首页", "nav_label": "主导航", "menu_label": "菜单", "nav_features": "功能", "nav_download": "下载", "nav_news": "新闻", "nav_contact": "联系我们", "nav_myspace": "我的空间", "nav_signin": "登录"}, "pl": {"brand_home": "Nidaly, przejdź na stronę główną", "nav_label": "Główne", "menu_label": "Menu", "nav_features": "Funkcje", "nav_download": "Pobierz", "nav_news": "Aktualności", "nav_contact": "Kontakt", "nav_myspace": "Moja przestrzeń", "nav_signin": "Zaloguj się"}, "ru": {"brand_home": "Nidaly, на главную", "nav_label": "Основное", "menu_label": "Меню", "nav_features": "Возможности", "nav_download": "Скачать", "nav_news": "Новости", "nav_contact": "Контакты", "nav_myspace": "Моё пространство", "nav_signin": "Войти"}};
+  var L = {"es": {"brand_home": "Nidaly, ir al inicio", "nav_label": "Principal", "menu_label": "Menú", "nav_features": "Qué hace", "ft_privacy": "Privacidad", "nav_download": "Descargar", "nav_news": "Noticias", "nav_contact": "Contacto", "nav_myspace": "Mi espacio", "nav_signin": "Entrar"}, "en": {"brand_home": "Nidaly, go to home page", "nav_label": "Main", "menu_label": "Menu", "nav_features": "Features", "ft_privacy": "Privacy", "nav_download": "Download", "nav_news": "News", "nav_contact": "Contact", "nav_myspace": "My space", "nav_signin": "Sign in"}, "fr": {"brand_home": "Nidaly, aller à l'accueil", "nav_label": "Principal", "menu_label": "Menu", "nav_features": "Fonctions", "ft_privacy": "Confidentialité", "nav_download": "Télécharger", "nav_news": "Actualités", "nav_contact": "Contact", "nav_myspace": "Mon espace", "nav_signin": "Se connecter"}, "it": {"brand_home": "Nidaly, vai alla home", "nav_label": "Principale", "menu_label": "Menu", "nav_features": "Funzioni", "ft_privacy": "Privacy", "nav_download": "Scarica", "nav_news": "Notizie", "nav_contact": "Contatti", "nav_myspace": "Il mio spazio", "nav_signin": "Accedi"}, "zh": {"brand_home": "Nidaly，返回首页", "nav_label": "主导航", "menu_label": "菜单", "nav_features": "功能", "ft_privacy": "隐私", "nav_download": "下载", "nav_news": "新闻", "nav_contact": "联系我们", "nav_myspace": "我的空间", "nav_signin": "登录"}, "pl": {"brand_home": "Nidaly, przejdź na stronę główną", "nav_label": "Główne", "menu_label": "Menu", "nav_features": "Funkcje", "ft_privacy": "Prywatność", "nav_download": "Pobierz", "nav_news": "Aktualności", "nav_contact": "Kontakt", "nav_myspace": "Moja przestrzeń", "nav_signin": "Zaloguj się"}, "ru": {"brand_home": "Nidaly, на главную", "nav_label": "Основное", "menu_label": "Меню", "nav_features": "Возможности", "ft_privacy": "Конфиденциальность", "nav_download": "Скачать", "nav_news": "Новости", "nav_contact": "Контакты", "nav_myspace": "Моё пространство", "nav_signin": "Войти"}};
   var lang = null;
   try { lang = localStorage.getItem("nidaly-lang"); } catch (e) {}
   if (!L[lang]) {
@@ -201,6 +195,7 @@ body.app-shell { display: flex; flex-direction: column; height: 100vh; height: 1
     <nav class="nav" data-t-label="nav_label">
       <ul id="nav-list">
         <li><a data-to="index.html#dentro" data-t="nav_features" href="../es/index.html#dentro"></a></li>
+        <li><a data-to="index.html#privacidad" data-t="ft_privacy" href="../es/index.html#privacidad"></a></li>
         <li><a data-to="download.html" data-t="nav_download" href="../es/download.html"></a></li>
         <li><a data-to="news.html" data-t="nav_news" href="../es/news.html"></a></li>
         <li><a data-to="contact.html" data-t="nav_contact" href="../es/contact.html"></a></li>

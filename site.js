@@ -74,15 +74,76 @@
     if (d) { d.removeAttribute("open"); $("summary", d).focus(); }
   });
 
-  // ---------- Panal ----------
-  var cells = $all(".hive .cell[data-cell]");
-  cells.forEach(function (c) {
-    c.addEventListener("click", function () {
-      cells.forEach(function (o) { o.setAttribute("aria-pressed", String(o === c)); });
-      $("#hive-name").textContent = $("span", c).textContent;
-      $("#hive-desc").textContent = c.getAttribute("data-desc");
+  // ---------- Portada: las cuatro habitaciones ----------
+  var tabs = $all("[role=tab][data-room]");
+  // La foto de cada habitación se baja al ir a ella, no al abrir la web.
+  function loadPhoto(room) {
+    var pic = $(".bg-" + room), img = pic && $("img", pic);
+    if (!img || !img.hasAttribute("data-src")) return Promise.resolve();
+    $all("[data-srcset]", pic).forEach(function (s) {
+      s.srcset = s.getAttribute("data-srcset"); s.removeAttribute("data-srcset");
+    });
+    img.src = img.getAttribute("data-src");
+    img.removeAttribute("data-src");
+    return img.decode ? img.decode().catch(function () {}) : Promise.resolve();
+  }
+  var room = "";
+  function enter(name) {
+    room = name;
+    tabs.forEach(function (b) {
+      var on = b.getAttribute("data-room") === name;
+      b.setAttribute("aria-selected", String(on));
+      b.tabIndex = on ? 0 : -1;
+    });
+    $all(".room").forEach(function (r) { r.classList.toggle("on", r.getAttribute("data-room") === name); });
+    loadPhoto(name).then(function () {
+      if (room !== name) return;
+      $all(".bg").forEach(function (p) { p.classList.toggle("on", p.classList.contains("bg-" + name)); });
+    });
+  }
+  tabs.forEach(function (b, i) {
+    var name = b.getAttribute("data-room");
+    b.addEventListener("pointerenter", function () { loadPhoto(name); });
+    b.addEventListener("click", function () { enter(name); });
+    b.addEventListener("keydown", function (e) {
+      var step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      var next = tabs[(i + step + tabs.length) % tabs.length];
+      next.focus();
+      enter(next.getAttribute("data-room"));
     });
   });
+  // La lista de la compra, la tarjeta de repaso y el temporizador de muestra.
+  var buy = $all("#buy input"), left = $("#buy-left");
+  buy.forEach(function (c) {
+    c.addEventListener("change", function () {
+      var n = buy.filter(function (x) { return !x.checked; }).length;
+      left.textContent = n ? fmt(left.getAttribute("data-left"), { n: n }) : left.getAttribute("data-done");
+    });
+  });
+  var flash = $("#flash");
+  if (flash) flash.addEventListener("click", function () {
+    var seen = flash.getAttribute("data-seen") !== "1";
+    flash.setAttribute("data-seen", seen ? "1" : "0");
+    flash.textContent = flash.getAttribute(seen ? "data-a" : "data-q");
+  });
+  var timer = $("#timer");
+  if (timer) {
+    var ring = timer.parentNode, clock = $(".ring-big", ring), arc = $(".arc", ring);
+    var total = 25 * 60, secs = total, ticking = 0;
+    var round = parseFloat(arc.getAttribute("stroke-dasharray"));
+    timer.addEventListener("click", function () {
+      if (ticking) { clearInterval(ticking); ticking = 0; }
+      else ticking = setInterval(function () {
+        secs = secs > 0 ? secs - 1 : total;
+        clock.textContent = String(Math.floor(secs / 60)).padStart(2, "0") + ":" + String(secs % 60).padStart(2, "0");
+        arc.setAttribute("stroke-dashoffset", round * (1 - secs / total));
+      }, 1000);
+      timer.classList.toggle("going", !!ticking);
+      timer.setAttribute("aria-label", timer.getAttribute(ticking ? "data-pause" : "data-resume"));
+    });
+  }
 
   // ---------- Servidor ----------
   function rest(path) {
