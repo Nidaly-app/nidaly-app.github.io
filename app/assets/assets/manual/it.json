@@ -430,7 +430,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In alto c'è il mese e sotto l'agenda del giorno scelto. I punti segnano i giorni con qualcosa. Nel calendario compaiono anche i viaggi, il menù della settimana di Cucina e gli appuntamenti di Animali."
+       "text": "In alto c'è il mese e sotto l'agenda del giorno scelto. I punti segnano i giorni con qualcosa. Nel calendario compaiono anche i viaggi, il menù della settimana di Cucina e gli appuntamenti di Animali. Se colleghi altri calendari o scegli le festività in Connettori, compaiono anche qui."
       }
      ]
     },
@@ -502,6 +502,115 @@
     }
    ],
    "section": "/calendario"
+  },
+  {
+   "id": "conectores",
+   "title": "Connettori",
+   "summary": "Vedere gli altri tuoi calendari in Nidaly, portare fuori quello di Nidaly e segnare le festività.",
+   "sections": [
+    {
+     "id": "traer",
+     "title": "Aggiungere un calendario",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Puoi vedere in Nidaly il tuo calendario di Google, Outlook o Apple, oppure quello della scuola, della squadra o del lavoro. Sono 3 con Nidaly Plus, 10 con Pro e 20 con Ultimate."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "In Connettori, tocca «Aggiungi un calendario» e incolla il link. In «Dove si trova il link in Google, Outlook o Apple?» si spiega come trovarlo.",
+        "Tocca «Vedi cosa c'è» e controlla che sia quello giusto.",
+        "Dagli un nome e un colore, e scegli chi lo vede.",
+        "Tocca «Aggiungi calendario»."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Il link è come una password: Nidaly lo conserva cifrato e non lo mostra più."
+      }
+     ]
+    },
+    {
+     "id": "quien-lo-ve",
+     "title": "Chi lo vede",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con «Solo io», nessun altro sa che l'hai collegato, nemmeno l'amministratore. Con «Il mio spazio», lo vedono le persone del tuo spazio che possono vedere Calendario, con il titolo, il luogo e le note di ogni evento."
+      },
+      {
+       "type": "privacy",
+       "text": "I calendari collegati non vengono mai inviati all'IA né all'assistente, e non entrano in «La tua settimana»."
+      }
+     ]
+    },
+    {
+     "id": "al-dia",
+     "title": "Aggiornati e in sola lettura",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Gli eventi appaiono in Calendario e nella Home con il colore e il nome del loro calendario. Nidaly li legge soltanto: per modificarne uno, fallo dove si trova. Vengono riletti circa ogni ora, e con «Leggi ora» lo fai subito."
+      },
+      {
+       "type": "p",
+       "text": "Se un calendario non si può leggere, vedi l'ultima versione letta e da quando non funziona. «Scollega» toglie i suoi eventi da Nidaly; l'originale non cambia."
+      }
+     ]
+    },
+    {
+     "id": "sacar",
+     "title": "Portare fuori il tuo calendario",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con un link segreto puoi vedere ciò che hai in Nidaly su Google, Outlook o Apple. È incluso da Nidaly Plus in su."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Tocca «Porta fuori il tuo calendario» e scegli cosa contiene: gli eventi della famiglia, quelli personali o i viaggi.",
+        "Tocca «Crea il mio link» e poi «Copia link».",
+        "Incollalo nell'altro calendario. La stessa schermata spiega come fare."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Ci sono solo il titolo, la data, l'ora e il luogo. Google, Outlook e Apple decidono ogni quanto leggerlo: una modifica può impiegare ore ad apparire lì."
+      },
+      {
+       "type": "warn",
+       "text": "Chi ha il link può vedere quegli eventi. Se finisce in giro, tocca «Cambia il link con un altro» o «Smetti di condividerlo»."
+      }
+     ]
+    },
+    {
+     "id": "festivos",
+     "title": "Festività",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tocca «Festività» e scegli il tuo Paese e, se c'è, la tua regione. È gratis. Le festività sono segnate in Calendario e nella Home, non contano come eventi e le vedi solo tu."
+      },
+      {
+       "type": "p",
+       "text": "Ci sono solo i Paesi che abbiamo potuto verificare, e le feste locali del tuo comune non compaiono. Se quelle di un anno non sono ancora note, l'app te lo dice."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Minori",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Chi non ha l'età stabilita dalla legge del proprio Paese (in Spagna, 14 anni) vede i calendari condivisi con lui e può scegliere le festività, ma non può collegare calendari né portare fuori il proprio."
+      }
+     ]
+    }
+   ],
+   "section": "/conectores"
   },
   {
    "id": "recordatorios",
@@ -2164,7 +2273,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto. In «Il tuo piano» vedi il tuo piano (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) e fino a quando dura; poi torni a Gratis. Toccalo per confrontare cosa include ogni piano e il prezzo previsto al mese e all'anno. Oggi Nidaly non fa pagare nulla: se chiedi un piano, si avvisa solo il team, che ti risponde via email. Un figlio può vedere i piani, ma li chiede un adulto. Quando raggiungi un limite tieni tutto quello che hai, ma non puoi aggiungere altro. I limiti sono di ciascuna persona e dipendono dal suo piano. Se un amministratore dello spazio ha Ultimate, i suoi 5 GB sono per tutta la casa e non c'è limite di auto né animali; per il resto (viaggi, banche, lettore di scontrini, IA e stili) ognuno mantiene il proprio piano. Gli account dei minori di 14 anni non hanno email, piani né verifica in due passaggi; per eliminarli bisogna chiederlo al tutore."
+       "text": "In «Il tuo account» vedi la tua email, puoi scaricare tutti i tuoi dati in un file ed eliminare l'account (bisogna scrivere ELIMINA). Se sei l'unico amministratore di uno spazio con altre persone, prima devi passare il ruolo a un altro adulto. In «Il tuo piano» vedi il tuo piano (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) e fino a quando dura; poi torni a Gratis. Toccalo per confrontare cosa include ogni piano e il prezzo previsto al mese e all'anno. Oggi Nidaly non fa pagare nulla: se chiedi un piano, si avvisa solo il team, che ti risponde via email. Un figlio può vedere i piani, ma li chiede un adulto. Quando raggiungi un limite tieni tutto quello che hai, ma non puoi aggiungere altro. I limiti sono di ciascuna persona e dipendono dal suo piano. Se un amministratore dello spazio ha Ultimate, i suoi 5 GB sono per tutta la casa e non c'è limite di auto né animali; per il resto (viaggi, banche, calendari collegati, lettore di scontrini, IA e stili) ognuno mantiene il proprio piano. Gli account dei minori di 14 anni non hanno email, piani né verifica in due passaggi; per eliminarli bisogna chiederlo al tutore."
       }
      ]
     },
@@ -2194,7 +2303,8 @@
        "type": "list",
        "items": [
         "Privato: note, finanze, salute (sport e alimentazione), appunti ed eventi personali del calendario.",
-        "Condiviso con lo spazio: attività, spesa, Il mio frigo, ricette, auto, animali ed eventi familiari del calendario."
+        "Condiviso con lo spazio: attività, spesa, Il mio frigo, ricette, auto, animali ed eventi familiari del calendario.",
+        "I calendari che colleghi: li vedi solo tu, a meno che non li condivida con il tuo spazio."
        ]
       },
       {
@@ -2250,7 +2360,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Quasi tutto: puoi creare, modificare ed eliminare in tutte le sezioni, e l'itinerario dei viaggi si consulta senza connessione. Richiedono internet la scansione, posizione e mappe, l'IA, foto e file, il mercatino e ciò che è in tempo reale."
+       "text": "Quasi tutto: puoi creare, modificare ed eliminare in tutte le sezioni, e l'itinerario dei viaggi si consulta senza connessione. Richiedono internet la scansione, posizione e mappe, l'IA, collegare un calendario o scegliere le festività, foto e file, il mercatino e ciò che è in tempo reale."
       }
      ]
     },

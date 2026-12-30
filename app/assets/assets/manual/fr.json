@@ -430,7 +430,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En haut, le mois ; en dessous, l'agenda du jour choisi. Les points marquent les jours avec quelque chose. Le calendrier affiche aussi les voyages, le menu de la semaine de Cuisine et les rendez-vous des Animaux."
+       "text": "En haut, le mois ; en dessous, l'agenda du jour choisi. Les points marquent les jours avec quelque chose. Le calendrier affiche aussi les voyages, le menu de la semaine de Cuisine et les rendez-vous des Animaux. Si vous connectez d'autres calendriers ou choisissez vos jours fériés dans Connecteurs, ils apparaissent aussi ici."
       }
      ]
     },
@@ -502,6 +502,115 @@
     }
    ],
    "section": "/calendario"
+  },
+  {
+   "id": "conectores",
+   "title": "Connecteurs",
+   "summary": "Voir vos autres calendriers dans Nidaly, emporter celui de Nidaly et marquer les jours fériés.",
+   "sections": [
+    {
+     "id": "traer",
+     "title": "Ajouter un calendrier",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Vous pouvez voir dans Nidaly votre calendrier Google, Outlook ou Apple, ou celui de l'école, de l'équipe ou du travail. Nidaly Plus en comprend 3, Pro 10 et Ultimate 20."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Dans Connecteurs, touchez « Ajouter un calendrier » et collez le lien. « Où trouver le lien dans Google, Outlook ou Apple ? » explique comment le trouver.",
+        "Touchez « Voir le contenu » et vérifiez que c'est le bon.",
+        "Donnez-lui un nom et une couleur, et choisissez qui le voit.",
+        "Touchez « Ajouter le calendrier »."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Le lien est comme un mot de passe : Nidaly le garde chiffré et ne l'affiche plus."
+      }
+     ]
+    },
+    {
+     "id": "quien-lo-ve",
+     "title": "Qui le voit",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Avec « Moi seulement », personne d'autre ne sait que vous l'avez connecté, pas même l'administrateur. Avec « Mon espace », les personnes de votre espace qui peuvent voir Calendrier le voient, avec le titre, le lieu et les notes de chaque événement."
+      },
+      {
+       "type": "privacy",
+       "text": "Les calendriers connectés ne sont jamais envoyés à l'IA ni à l'assistant, et n'entrent pas dans « Votre semaine »."
+      }
+     ]
+    },
+    {
+     "id": "al-dia",
+     "title": "À jour et en lecture seule",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Les événements apparaissent dans Calendrier et sur l'accueil avec la couleur et le nom de leur calendrier. Nidaly ne fait que les lire : pour en modifier un, faites-le là où il se trouve. Ils sont relus environ toutes les heures, et « Lire maintenant » le fait tout de suite."
+      },
+      {
+       "type": "p",
+       "text": "Si un calendrier ne peut pas être lu, vous voyez la dernière version et depuis quand cela échoue. « Déconnecter » retire ses événements de Nidaly ; l'original ne change pas."
+      }
+     ]
+    },
+    {
+     "id": "sacar",
+     "title": "Emporter votre calendrier",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Avec un lien secret, vous pouvez voir le contenu de Nidaly dans Google, Outlook ou Apple. C'est inclus à partir de Nidaly Plus."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Touchez « Emporter votre calendrier » et choisissez ce qu'il contient : la famille, vos événements personnels ou les voyages.",
+        "Touchez « Créer mon lien », puis « Copier le lien ».",
+        "Collez-le dans votre autre calendrier. Le même écran explique comment faire."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Seuls le titre, la date, l'heure et le lieu en font partie. Google, Outlook et Apple décident de la fréquence de lecture : une modification peut mettre des heures à y apparaître."
+      },
+      {
+       "type": "warn",
+       "text": "Toute personne qui a le lien peut voir ces événements. S'il s'est échappé, touchez « Remplacer le lien par un autre » ou « Ne plus le partager »."
+      }
+     ]
+    },
+    {
+     "id": "festivos",
+     "title": "Jours fériés",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Touchez « Jours fériés » et choisissez votre pays et, s'il y en a, votre région. C'est gratuit. Les jours fériés sont marqués dans Calendrier et sur l'accueil, ne comptent pas comme des événements et vous seul les voyez."
+      },
+      {
+       "type": "p",
+       "text": "Seuls les pays que nous avons pu vérifier y sont, et les fêtes locales de votre commune n'y figurent pas. Si ceux d'une année ne sont pas encore connus, l'appli vous le dit."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Mineurs",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Une personne qui n'a pas l'âge fixé par la loi de son pays (14 ans en Espagne) voit les calendriers partagés avec elle et peut choisir ses jours fériés, mais ne peut ni connecter de calendrier ni emporter le sien."
+      }
+     ]
+    }
+   ],
+   "section": "/conectores"
   },
   {
    "id": "recordatorios",
@@ -2164,7 +2273,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans « Votre compte », vous voyez votre e-mail, pouvez télécharger toutes vos données dans un fichier et supprimer le compte (il faut taper SUPPRIMER). Si vous êtes le seul administrateur d'un espace avec d'autres personnes, vous devez d'abord passer le rôle à un autre adulte. Dans « Votre offre », vous voyez votre offre (Gratuit, Nidaly Plus, Nidaly Pro ou Nidaly Ultimate) et sa date de fin ; ensuite, vous revenez à Gratuit. Touchez-la pour comparer le contenu de chaque offre et son prix prévu par mois et par an. Aujourd'hui, Nidaly ne facture rien : demander une offre prévient seulement l'équipe, qui vous répond par e-mail. Un enfant peut voir les offres, mais c'est un adulte qui les demande. Quand vous atteignez une limite, vous gardez tout ce que vous avez, mais vous ne pouvez plus rien ajouter. Les limites sont par personne et dépendent de son offre. Si un administrateur de l'espace a Ultimate, ses 5 Go sont pour toute la maison et il n'y a pas de limite de voitures ni d'animaux ; pour le reste (voyages, banques, lecteur de tickets, IA et styles), chacun garde son offre. Les comptes des moins de 14 ans n'ont ni e-mail, ni offres, ni vérification en deux étapes ; pour en supprimer un, il faut le demander au tuteur."
+       "text": "Dans « Votre compte », vous voyez votre e-mail, pouvez télécharger toutes vos données dans un fichier et supprimer le compte (il faut taper SUPPRIMER). Si vous êtes le seul administrateur d'un espace avec d'autres personnes, vous devez d'abord passer le rôle à un autre adulte. Dans « Votre offre », vous voyez votre offre (Gratuit, Nidaly Plus, Nidaly Pro ou Nidaly Ultimate) et sa date de fin ; ensuite, vous revenez à Gratuit. Touchez-la pour comparer le contenu de chaque offre et son prix prévu par mois et par an. Aujourd'hui, Nidaly ne facture rien : demander une offre prévient seulement l'équipe, qui vous répond par e-mail. Un enfant peut voir les offres, mais c'est un adulte qui les demande. Quand vous atteignez une limite, vous gardez tout ce que vous avez, mais vous ne pouvez plus rien ajouter. Les limites sont par personne et dépendent de son offre. Si un administrateur de l'espace a Ultimate, ses 5 Go sont pour toute la maison et il n'y a pas de limite de voitures ni d'animaux ; pour le reste (voyages, banques, calendriers connectés, lecteur de tickets, IA et styles), chacun garde son offre. Les comptes des moins de 14 ans n'ont ni e-mail, ni offres, ni vérification en deux étapes ; pour en supprimer un, il faut le demander au tuteur."
       }
      ]
     },
@@ -2194,7 +2303,8 @@
        "type": "list",
        "items": [
         "Privé : notes, finances, santé (sport et alimentation), cours et événements personnels du calendrier.",
-        "Partagé avec l'espace : tâches, courses, Mon frigo, recettes, voitures, animaux et événements familiaux du calendrier."
+        "Partagé avec l'espace : tâches, courses, Mon frigo, recettes, voitures, animaux et événements familiaux du calendrier.",
+        "Les calendriers que vous connectez : vous seul les voyez, sauf si vous les partagez avec votre espace."
        ]
       },
       {
@@ -2250,7 +2360,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Presque tout : vous pouvez créer, modifier et supprimer dans toutes les rubriques, et l'itinéraire des voyages se consulte hors connexion. Le scan, la position et les cartes, l'IA, les photos et fichiers, le marché et le temps réel demandent internet."
+       "text": "Presque tout : vous pouvez créer, modifier et supprimer dans toutes les rubriques, et l'itinéraire des voyages se consulte hors connexion. Le scan, la position et les cartes, l'IA, la connexion d'un calendrier ou le choix des jours fériés, les photos et fichiers, le marché et le temps réel demandent internet."
       }
      ]
     },

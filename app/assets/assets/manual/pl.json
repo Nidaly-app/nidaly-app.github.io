@@ -430,7 +430,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Na górze jest miesiąc, a pod nim plan wybranego dnia. Kropki oznaczają dni, w których coś się dzieje. W kalendarzu widać też podróże, menu tygodnia z Kuchni i wizyty z Zwierząt."
+       "text": "Na górze jest miesiąc, a pod nim plan wybranego dnia. Kropki oznaczają dni, w których coś się dzieje. W kalendarzu widać też podróże, menu tygodnia z Kuchni i wizyty z Zwierząt. Jeśli w Połączeniach dodasz inne kalendarze lub wybierzesz dni świąteczne, też pojawią się tutaj."
       }
      ]
     },
@@ -502,6 +502,115 @@
     }
    ],
    "section": "/calendario"
+  },
+  {
+   "id": "conectores",
+   "title": "Połączenia",
+   "summary": "Inne Twoje kalendarze w Nidaly, kalendarz Nidaly poza aplikacją i dni świąteczne.",
+   "sections": [
+    {
+     "id": "traer",
+     "title": "Dodawanie kalendarza",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W Nidaly możesz widzieć swój kalendarz Google, Outlook lub Apple albo kalendarz szkoły, drużyny czy pracy. Nidaly Plus obejmuje 3, Pro 10, a Ultimate 20."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "W Połączeniach dotknij „Dodaj kalendarz” i wklej link. „Gdzie jest link w Google, Outlooku lub Apple?” wyjaśnia, jak go znaleźć.",
+        "Dotknij „Zobacz, co jest w środku” i sprawdź, czy to ten właściwy.",
+        "Nadaj mu nazwę i kolor oraz wybierz, kto go widzi.",
+        "Dotknij „Dodaj kalendarz”."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Link jest jak hasło: Nidaly przechowuje go w postaci zaszyfrowanej i już go nie pokazuje."
+      }
+     ]
+    },
+    {
+     "id": "quien-lo-ve",
+     "title": "Kto go widzi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Przy opcji „Tylko ja” nikt inny nie wie o tym połączeniu, nawet administrator. Przy opcji „Moja przestrzeń” widzą go osoby z Twojej przestrzeni, które mają dostęp do Kalendarza, razem z tytułem, miejscem i notatkami każdego wydarzenia."
+      },
+      {
+       "type": "privacy",
+       "text": "Połączone kalendarze nigdy nie trafiają do AI ani do asystenta i nie wchodzą do „Twojego tygodnia”."
+      }
+     ]
+    },
+    {
+     "id": "al-dia",
+     "title": "Aktualne i tylko do odczytu",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wydarzenia pojawiają się w Kalendarzu i na Starcie w kolorze i z nazwą swojego kalendarza. Nidaly tylko je odczytuje: zmiany wprowadzaj tam, gdzie je masz. Odczyt odbywa się mniej więcej co godzinę, a „Odczytaj teraz” robi to od razu."
+      },
+      {
+       "type": "p",
+       "text": "Jeśli kalendarza nie da się odczytać, widzisz ostatnią wersję i informację, od kiedy jest problem. „Odłącz” usuwa jego wydarzenia z Nidaly; oryginał się nie zmienia."
+      }
+     ]
+    },
+    {
+     "id": "sacar",
+     "title": "Twój kalendarz poza Nidaly",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dzięki tajnemu linkowi zobaczysz to, co masz w Nidaly, w Google, Outlooku lub Apple. Działa od planu Nidaly Plus."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Twój kalendarz poza Nidaly” i wybierz, co ma zawierać: wydarzenia rodzinne, prywatne czy podróże.",
+        "Dotknij „Utwórz mój link”, a potem „Kopiuj link”.",
+        "Wklej go w swoim innym kalendarzu. Ten sam ekran wyjaśnia, jak to zrobić."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Link zawiera tylko tytuł, datę, godzinę i miejsce. Google, Outlook i Apple same decydują, jak często go sprawdzają: zmiana może pojawić się tam dopiero po kilku godzinach."
+      },
+      {
+       "type": "warn",
+       "text": "Każdy, kto ma link, widzi te wydarzenia. Jeśli trafi w niepowołane ręce, dotknij „Zmień link na nowy” lub „Przestań udostępniać”."
+      }
+     ]
+    },
+    {
+     "id": "festivos",
+     "title": "Dni świąteczne",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dotknij „Dni świąteczne” i wybierz kraj oraz region, jeśli jest dostępny. To nic nie kosztuje. Święta są zaznaczone w Kalendarzu i na Starcie, nie liczą się jako wydarzenia i widzisz je tylko Ty."
+      },
+      {
+       "type": "p",
+       "text": "Są tu tylko kraje, które udało nam się sprawdzić, bez lokalnych świąt Twojej gminy. Jeśli święta na dany rok nie są jeszcze znane, aplikacja o tym informuje."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Niepełnoletni",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Osoba, która nie ma wieku określonego w prawie swojego kraju (w Hiszpanii 14 lat), widzi udostępnione jej kalendarze i może wybrać dni świąteczne, ale nie łączy kalendarzy ani nie udostępnia swojego na zewnątrz."
+      }
+     ]
+    }
+   ],
+   "section": "/conectores"
   },
   {
    "id": "recordatorios",
@@ -2164,7 +2273,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu. W „Twój plan” widzisz swój plan (Darmowy, Nidaly Plus, Nidaly Pro lub Nidaly Ultimate) i do kiedy obowiązuje; potem wracasz do Darmowego. Dotknij go, aby porównać, co zawiera każdy plan i ile ma kosztować miesięcznie i rocznie. Dziś Nidaly niczego nie pobiera: prośba o plan tylko powiadamia zespół, który odpowiada e-mailem. Dziecko może zobaczyć plany, ale prosi o nie osoba dorosła. Po osiągnięciu limitu zachowujesz wszystko, co masz, ale nie możesz dodać więcej. Limity dotyczą każdej osoby i zależą od jej planu. Jeśli administrator przestrzeni ma Ultimate, jego 5 GB jest dla całego domu i nie ma limitu samochodów ani zwierząt; w pozostałych sprawach (podróże, banki, czytnik paragonów, AI i style) każdy zostaje przy swoim planie. Konta dzieci poniżej 14 lat nie mają adresu e-mail, planów ani weryfikacji dwuetapowej; o usunięcie takiego konta trzeba poprosić opiekuna."
+       "text": "W „Twoje konto” widzisz swój e-mail, możesz pobrać wszystkie dane w pliku i usunąć konto (trzeba wpisać USUŃ). Jeśli jesteś jedynym administratorem przestrzeni z innymi osobami, najpierw musisz przekazać rolę innemu dorosłemu. W „Twój plan” widzisz swój plan (Darmowy, Nidaly Plus, Nidaly Pro lub Nidaly Ultimate) i do kiedy obowiązuje; potem wracasz do Darmowego. Dotknij go, aby porównać, co zawiera każdy plan i ile ma kosztować miesięcznie i rocznie. Dziś Nidaly niczego nie pobiera: prośba o plan tylko powiadamia zespół, który odpowiada e-mailem. Dziecko może zobaczyć plany, ale prosi o nie osoba dorosła. Po osiągnięciu limitu zachowujesz wszystko, co masz, ale nie możesz dodać więcej. Limity dotyczą każdej osoby i zależą od jej planu. Jeśli administrator przestrzeni ma Ultimate, jego 5 GB jest dla całego domu i nie ma limitu samochodów ani zwierząt; w pozostałych sprawach (podróże, banki, połączone kalendarze, czytnik paragonów, AI i style) każdy zostaje przy swoim planie. Konta dzieci poniżej 14 lat nie mają adresu e-mail, planów ani weryfikacji dwuetapowej; o usunięcie takiego konta trzeba poprosić opiekuna."
       }
      ]
     },
@@ -2194,7 +2303,8 @@
        "type": "list",
        "items": [
         "Prywatne: notatki, finanse, zdrowie (sport i odżywianie), notatki z nauki i osobiste wydarzenia w kalendarzu.",
-        "Wspólne z przestrzenią: zadania, zakupy, Moja lodówka, przepisy, samochody, zwierzęta i rodzinne wydarzenia w kalendarzu."
+        "Wspólne z przestrzenią: zadania, zakupy, Moja lodówka, przepisy, samochody, zwierzęta i rodzinne wydarzenia w kalendarzu.",
+        "Kalendarze, które łączysz: widzisz je tylko Ty, chyba że udostępnisz je swojej przestrzeni."
        ]
       },
       {
@@ -2250,7 +2360,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Prawie wszystko: możesz tworzyć, zmieniać i usuwać w każdej sekcji, a plan podróży jest dostępny bez połączenia. Internetu wymagają skanowanie, lokalizacja i mapy, AI, zdjęcia i pliki, ogłoszenia oraz funkcje w czasie rzeczywistym."
+       "text": "Prawie wszystko: możesz tworzyć, zmieniać i usuwać w każdej sekcji, a plan podróży jest dostępny bez połączenia. Internetu wymagają skanowanie, lokalizacja i mapy, AI, łączenie kalendarza lub wybór dni świątecznych, zdjęcia i pliki, ogłoszenia oraz funkcje w czasie rzeczywistym."
       }
      ]
     },

@@ -430,7 +430,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Arriba tienes el mes y debajo la agenda del día elegido. Los puntos marcan los días con algo. En el calendario salen también los viajes, el menú de la semana de Cocina y las citas de Mascotas."
+       "text": "Arriba tienes el mes y debajo la agenda del día elegido. Los puntos marcan los días con algo. En el calendario salen también los viajes, el menú de la semana de Cocina y las citas de Mascotas. Si conectas otros calendarios o eliges tus festivos en Conectores, también salen aquí."
       }
      ]
     },
@@ -502,6 +502,115 @@
     }
    ],
    "section": "/calendario"
+  },
+  {
+   "id": "conectores",
+   "title": "Conectores",
+   "summary": "Ver tus otros calendarios en Nidaly, sacar el de Nidaly y marcar los festivos.",
+   "sections": [
+    {
+     "id": "traer",
+     "title": "Traer un calendario",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Puedes ver en Nidaly tu calendario de Google, Outlook o Apple, o el del colegio, el equipo o el trabajo. Van 3 con Nidaly Plus, 10 con Pro y 20 con Ultimate."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "En Conectores, pulsa «Añadir un calendario» y pega el enlace. En «¿Dónde está el enlace en Google, Outlook o Apple?» se explica cómo encontrarlo.",
+        "Pulsa «Ver qué hay» y comprueba que es el que querías.",
+        "Ponle nombre y color, y elige quién lo ve.",
+        "Pulsa «Añadir calendario»."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "El enlace es como una contraseña: Nidaly lo guarda cifrado y no lo vuelve a enseñar."
+      }
+     ]
+    },
+    {
+     "id": "quien-lo-ve",
+     "title": "Quién lo ve",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con «Solo yo», nadie más sabe que lo has conectado, tampoco el administrador. Con «Mi espacio», lo ven las personas de tu espacio que pueden ver Calendario, con el título, el sitio y las notas de cada evento."
+      },
+      {
+       "type": "privacy",
+       "text": "Los calendarios conectados nunca se envían a la IA ni al asistente, y no entran en «Tu semana»."
+      }
+     ]
+    },
+    {
+     "id": "al-dia",
+     "title": "Al día y solo de lectura",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Los eventos salen en Calendario y en Inicio con el color y el nombre de su calendario. Nidaly solo los lee: para cambiar uno, hazlo donde lo tienes. Se vuelven a leer más o menos cada hora, y con «Leer ahora» los pides en el momento."
+      },
+      {
+       "type": "p",
+       "text": "Si un calendario no se puede leer, ves lo último que se leyó y desde cuándo falla. «Desconectar» quita sus eventos de Nidaly; el original no cambia."
+      }
+     ]
+    },
+    {
+     "id": "sacar",
+     "title": "Sacar tu calendario",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con un enlace secreto puedes ver lo de Nidaly en Google, Outlook o Apple. Va con Nidaly Plus o superior."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Pulsa «Sacar tu calendario» y elige qué lleva: lo de la familia, lo tuyo personal o los viajes.",
+        "Pulsa «Crear mi enlace» y después «Copiar enlace».",
+        "Pégalo en tu otro calendario. En la misma pantalla se explica cómo."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Solo salen el título, la fecha, la hora y el lugar. Google, Outlook y Apple deciden cada cuánto lo miran: un cambio puede tardar horas en verse allí."
+      },
+      {
+       "type": "warn",
+       "text": "Quien tenga el enlace puede ver esos eventos. Si se te escapa, pulsa «Cambiar el enlace por otro» o «Dejar de compartirlo»."
+      }
+     ]
+    },
+    {
+     "id": "festivos",
+     "title": "Festivos",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pulsa «Festivos» y elige tu país y, si la hay, tu región. Es gratis. Los festivos salen marcados en Calendario y en Inicio, no cuentan como eventos y solo los ves tú."
+      },
+      {
+       "type": "p",
+       "text": "Solo están los países que hemos podido comprobar, y las fiestas locales de tu municipio no salen. Si aún no se conocen los de un año, la app te lo dice."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Menores",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Quien no llega a la edad que marca la ley de su país (en España, 14 años) ve los calendarios que comparten con él y puede elegir sus festivos, pero no conecta calendarios ni saca el suyo."
+      }
+     ]
+    }
+   ],
+   "section": "/conectores"
   },
   {
    "id": "recordatorios",
@@ -2164,7 +2273,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En «Tu cuenta» ves tu correo, puedes descargar todos tus datos en un archivo y borrar la cuenta (hay que escribir BORRAR). Si eres el único administrador de un espacio con más gente, antes tienes que pasar el rol a otro adulto. En «Tu plan» ves tu plan (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) y hasta cuándo dura; cuando se acaba, vuelves a Gratis. Tócalo para comparar qué lleva cada plan y su precio previsto al mes y al año. Hoy Nidaly no cobra nada: si pides un plan, solo se avisa al equipo, que te contesta por correo. Un hijo puede ver los planes, pero los pide un adulto. Al llegar a un límite no pierdes nada de lo que tienes, pero no puedes añadir más. Los límites son de cada persona y de su plan. Si un administrador del espacio tiene Ultimate, sus 5 GB son para toda la casa y no hay límite de coches ni mascotas; en lo demás (viajes, bancos, lector de tickets, IA y estilos) cada persona sigue con su plan. Las cuentas de menores de 14 años no tienen correo, planes ni verificación en dos pasos; para borrarlas hay que pedírselo a su tutor."
+       "text": "En «Tu cuenta» ves tu correo, puedes descargar todos tus datos en un archivo y borrar la cuenta (hay que escribir BORRAR). Si eres el único administrador de un espacio con más gente, antes tienes que pasar el rol a otro adulto. En «Tu plan» ves tu plan (Gratis, Nidaly Plus, Nidaly Pro o Nidaly Ultimate) y hasta cuándo dura; cuando se acaba, vuelves a Gratis. Tócalo para comparar qué lleva cada plan y su precio previsto al mes y al año. Hoy Nidaly no cobra nada: si pides un plan, solo se avisa al equipo, que te contesta por correo. Un hijo puede ver los planes, pero los pide un adulto. Al llegar a un límite no pierdes nada de lo que tienes, pero no puedes añadir más. Los límites son de cada persona y de su plan. Si un administrador del espacio tiene Ultimate, sus 5 GB son para toda la casa y no hay límite de coches ni mascotas; en lo demás (viajes, bancos, calendarios conectados, lector de tickets, IA y estilos) cada persona sigue con su plan. Las cuentas de menores de 14 años no tienen correo, planes ni verificación en dos pasos; para borrarlas hay que pedírselo a su tutor."
       }
      ]
     },
@@ -2194,7 +2303,8 @@
        "type": "list",
        "items": [
         "Privado: notas, economía, salud (deporte y alimentación), apuntes y lo personal del calendario.",
-        "Compartido con el espacio: tareas, compra, Mi nevera, recetas, coches, mascotas y lo familiar del calendario."
+        "Compartido con el espacio: tareas, compra, Mi nevera, recetas, coches, mascotas y lo familiar del calendario.",
+        "Los calendarios que conectas: solo los ves tú, salvo que los compartas con tu espacio."
        ]
       },
       {
@@ -2250,7 +2360,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Casi todo: puedes crear, cambiar y borrar en todos los apartados, y el itinerario de los viajes se consulta sin conexión. Necesitan internet el escaneo, las ubicaciones y mapas, la IA, las fotos y archivos, el mercado y lo que es en tiempo real."
+       "text": "Casi todo: puedes crear, cambiar y borrar en todos los apartados, y el itinerario de los viajes se consulta sin conexión. Necesitan internet el escaneo, las ubicaciones y mapas, la IA, conectar un calendario o elegir los festivos, las fotos y archivos, el mercado y lo que es en tiempo real."
       }
      ]
     },

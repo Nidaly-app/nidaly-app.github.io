@@ -430,7 +430,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "At the top is the month and below it the agenda for the chosen day. Dots mark days with something on. The calendar also shows trips, the Cooking weekly menu and Pets appointments."
+       "text": "At the top is the month and below it the agenda for the chosen day. Dots mark days with something on. The calendar also shows trips, the Cooking weekly menu and Pets appointments. If you connect other calendars or choose your public holidays in Connectors, they show here too."
       }
      ]
     },
@@ -502,6 +502,115 @@
     }
    ],
    "section": "/calendario"
+  },
+  {
+   "id": "conectores",
+   "title": "Connectors",
+   "summary": "See your other calendars in Nidaly, take your Nidaly calendar elsewhere and mark public holidays.",
+   "sections": [
+    {
+     "id": "traer",
+     "title": "Bring in a calendar",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "You can see your Google, Outlook or Apple calendar in Nidaly, or the one from school, a team or work. You get 3 with Nidaly Plus, 10 with Pro and 20 with Ultimate."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "In Connectors, tap \"Add a calendar\" and paste the link. \"Where is the link in Google, Outlook or Apple?\" explains how to find it.",
+        "Tap \"See what's inside\" and check it's the one you wanted.",
+        "Give it a name and a colour, and choose who sees it.",
+        "Tap \"Add calendar\"."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "The link is like a password: Nidaly stores it encrypted and never shows it again."
+      }
+     ]
+    },
+    {
+     "id": "quien-lo-ve",
+     "title": "Who sees it",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "With \"Only me\", nobody else knows you've connected it, not even the administrator. With \"My space\", the people in your space who can see Calendar will see it, with each event's title, place and notes."
+      },
+      {
+       "type": "privacy",
+       "text": "Connected calendars are never sent to the AI or the assistant, and they aren't part of \"Your week\"."
+      }
+     ]
+    },
+    {
+     "id": "al-dia",
+     "title": "Up to date and read-only",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Events appear in Calendar and on Home with their calendar's colour and name. Nidaly only reads them: to change one, do it where you keep it. They are read again about every hour, and \"Read now\" does it right away."
+      },
+      {
+       "type": "p",
+       "text": "If a calendar can't be read, you see the last version and since when it has been failing. \"Disconnect\" removes its events from Nidaly; the original doesn't change."
+      }
+     ]
+    },
+    {
+     "id": "sacar",
+     "title": "Take your calendar with you",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "With a secret link you can see your Nidaly events in Google, Outlook or Apple. It comes with Nidaly Plus or higher."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Tap \"Take your calendar with you\" and choose what it includes: family events, your personal ones or trips.",
+        "Tap \"Create my link\" and then \"Copy link\".",
+        "Paste it into your other calendar. The same screen explains how."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Only the title, date, time and place are included. Google, Outlook and Apple decide how often they check it: a change may take hours to show there."
+      },
+      {
+       "type": "warn",
+       "text": "Anyone with the link can see those events. If it gets out, tap \"Replace the link with a new one\" or \"Stop sharing it\"."
+      }
+     ]
+    },
+    {
+     "id": "festivos",
+     "title": "Public holidays",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tap \"Public holidays\" and choose your country and, if there is one, your region. It's free. Holidays are marked in Calendar and on Home, don't count as events and only you see them."
+      },
+      {
+       "type": "p",
+       "text": "Only the countries we've been able to check are there, and your town's local holidays aren't included. If a year's holidays aren't known yet, the app tells you."
+      }
+     ]
+    },
+    {
+     "id": "menores",
+     "title": "Minors",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Anyone under the age set by the law of their country (14 in Spain) sees the calendars shared with them and can choose their public holidays, but can't connect calendars or take theirs out."
+      }
+     ]
+    }
+   ],
+   "section": "/conectores"
   },
   {
    "id": "recordatorios",
@@ -2164,7 +2273,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult. Under \"Your plan\" you see your plan (Free, Nidaly Plus, Nidaly Pro or Nidaly Ultimate) and when it ends; after that you go back to Free. Tap it to compare what each plan includes and its planned monthly and yearly price. Nidaly doesn't charge anything today: if you ask for a plan, it only lets the team know, and they reply by email. A child can see the plans, but an adult has to ask. When you reach a limit you keep everything you have, but can't add more. Limits are per person and depend on their plan. If an administrator of the space has Ultimate, their 5 GB are for the whole household and there's no limit on cars or pets; for everything else (trips, banks, the receipt reader, AI and styles) each person keeps their own plan. Accounts for children under 14 have no email, plans or two-step verification; to delete one, the child asks their guardian."
+       "text": "In \"Your account\" you see your email, can download all your data in a file and delete the account (you must type DELETE). If you are the only administrator of a space with other people, you must first hand over the role to another adult. Under \"Your plan\" you see your plan (Free, Nidaly Plus, Nidaly Pro or Nidaly Ultimate) and when it ends; after that you go back to Free. Tap it to compare what each plan includes and its planned monthly and yearly price. Nidaly doesn't charge anything today: if you ask for a plan, it only lets the team know, and they reply by email. A child can see the plans, but an adult has to ask. When you reach a limit you keep everything you have, but can't add more. Limits are per person and depend on their plan. If an administrator of the space has Ultimate, their 5 GB are for the whole household and there's no limit on cars or pets; for everything else (trips, banks, connected calendars, the receipt reader, AI and styles) each person keeps their own plan. Accounts for children under 14 have no email, plans or two-step verification; to delete one, the child asks their guardian."
       }
      ]
     },
@@ -2194,7 +2303,8 @@
        "type": "list",
        "items": [
         "Private: notes, finances, health (sport and nutrition), study notes and personal calendar events.",
-        "Shared with the space: tasks, shopping, My fridge, recipes, cars, pets and family calendar events."
+        "Shared with the space: tasks, shopping, My fridge, recipes, cars, pets and family calendar events.",
+        "The calendars you connect: only you see them, unless you share them with your space."
        ]
       },
       {
@@ -2250,7 +2360,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Almost everything: you can create, change and delete in every section, and trip itineraries can be viewed offline. Scanning, locations and maps, the AI, photos and files, the marketplace and real-time features need internet."
+       "text": "Almost everything: you can create, change and delete in every section, and trip itineraries can be viewed offline. Scanning, locations and maps, the AI, connecting a calendar or choosing public holidays, photos and files, the marketplace and real-time features need internet."
       }
      ]
     },
