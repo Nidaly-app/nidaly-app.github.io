@@ -506,7 +506,7 @@
   {
    "id": "conectores",
    "title": "Connettori",
-   "summary": "Vedere gli altri tuoi calendari in Nidaly, portare fuori quello di Nidaly e segnare le festività.",
+   "summary": "Vedere gli altri tuoi calendari, le festività e il meteo, e portare in Nidaly ricette, elenchi, carte e pacchi.",
    "sections": [
     {
      "id": "traer",
@@ -600,12 +600,138 @@
      ]
     },
     {
+     "id": "tiempo",
+     "title": "Il meteo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tocca «Il meteo» e scegli la tua città. Le previsioni compaiono anche nella Home e in Calendario, e dentro un viaggio se la sua città è nota. È gratis, come tutto in questo capitolo tranne i calendari."
+      },
+      {
+       "type": "warn",
+       "text": "Sono previsioni e possono sbagliare. Per le allerte, guarda sempre la fonte ufficiale del tuo Paese."
+      }
+     ]
+    },
+    {
+     "id": "gasolineras",
+     "title": "Distributori economici",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In «Distributori economici», anche in La mia auto, vedi i cinque più economici vicino a una città, entro 5, 10 o 20 km, con la distanza e il giorno del prezzo. Per ora ci sono i prezzi di Francia e Italia; se manca il tuo Paese, l'app lo dice."
+      },
+      {
+       "type": "warn",
+       "text": "Il prezzo può essere cambiato: controlla alla pompa."
+      },
+      {
+       "type": "privacy",
+       "text": "Alla fonte arriva solo la città. Mai la tua auto, la targa o dove hai parcheggiato."
+      }
+     ]
+    },
+    {
+     "id": "tarjetas",
+     "title": "Carte fedeltà",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tieni le carte dei tuoi negozi e mostrale in cassa a schermo intero, anche senza internet. Sono anche in alto in Spesa."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Tocca «Aggiungi carta» e scrivi il numero. Sul telefono puoi usare «Leggi con la fotocamera».",
+        "Confronta il codice con quello della tua carta. Se è diverso, cambia «Tipo di codice».",
+        "Scrivi il nome del negozio e scegli chi la vede."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Se in cassa non si legge, aumenta la luminosità dello schermo."
+      },
+      {
+       "type": "warn",
+       "text": "Qui non si salvano carte bancarie: se ne inserisci una, Nidaly la rifiuta."
+      }
+     ]
+    },
+    {
+     "id": "paquetes",
+     "title": "Pacchi",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Segna che cosa aspetti, il numero di tracciamento, il corriere e il giorno. Quel giorno te lo ricordiamo nella Home. «Vedi dov'è» apre il sito del corriere e copia il numero, e «È arrivato» lo sposta tra i ricevuti."
+      },
+      {
+       "type": "p",
+       "text": "Nidaly non traccia i pacchi. Si cancellano da soli 30 giorni dopo averli ricevuti."
+      },
+      {
+       "type": "privacy",
+       "text": "Un pacco lo vedi solo tu, a meno che tu non lo condivida."
+      }
+     ]
+    },
+    {
+     "id": "receta-web",
+     "title": "Ricetta da un sito",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Incolla il link di una ricetta e Nidaly la legge: titolo, porzioni, ingredienti e passaggi. La controlli, la cambi se vuoi e la salvi in Cucina, privata e con il link alla sua pagina. Alcuni siti non lasciano leggere le ricette; l'app te lo dice."
+      }
+     ]
+    },
+    {
+     "id": "traer-cosas",
+     "title": "Porta le mie cose",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con «Porta le mie cose» passi a Nidaly quello che avevi in un'altra app: una bacheca di Trello, un progetto di Todoist, un elenco incollato, un file di calendario (.ics) o i compleanni dei tuoi contatti (.vcf)."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Scegli il file o incolla l'elenco.",
+        "Spunta quello che vuoi portare. L'app segnala ciò che hai già.",
+        "Salva. Se non era quello che volevi, si annulla tutto in una volta."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Il file si legge sul tuo dispositivo e non viene caricato da nessuna parte."
+      }
+     ]
+    },
+    {
+     "id": "llegar",
+     "title": "Indicazioni e videochiamate",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Se un evento ha un luogo, «Indicazioni» lo apre in Google Maps, Mappe di Apple o OpenStreetMap. C'è anche in Viaggi e per l'auto parcheggiata."
+      },
+      {
+       "type": "p",
+       "text": "Se un evento contiene un link di Google Meet, Zoom, Teams, Jitsi o Whereby, compare «Entra nella videochiamata» e vedi l'indirizzo prima di aprirlo. Gli altri link non vengono proposti."
+      },
+      {
+       "type": "privacy",
+       "text": "La mappa che scegli vedrà il luogo e il tuo indirizzo IP."
+      }
+     ]
+    },
+    {
      "id": "menores",
      "title": "Minori",
      "blocks": [
       {
        "type": "p",
-       "text": "Chi non ha l'età stabilita dalla legge del proprio Paese (in Spagna, 14 anni) vede i calendari condivisi con lui e può scegliere le festività, ma non può collegare calendari né portare fuori il proprio."
+       "text": "Chi non ha l'età stabilita dalla legge del proprio Paese (in Spagna, 14 anni) vede i calendari condivisi con lui e può scegliere le festività, ma non può collegare calendari né portare fuori il proprio. Vede anche il meteo e le carte e i pacchi condivisi, ma non può salvare i propri né portare nulla."
       }
      ]
     }
@@ -2426,7 +2552,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Quasi tutto: puoi creare, modificare ed eliminare in tutte le sezioni, e l'itinerario dei viaggi si consulta senza connessione. Richiedono internet la scansione, posizione e mappe, l'IA, collegare un calendario o scegliere le festività, foto e file, il mercatino e ciò che è in tempo reale."
+       "text": "Quasi tutto: puoi creare, modificare ed eliminare in tutte le sezioni, e l'itinerario dei viaggi si consulta senza connessione. Richiedono internet la scansione, posizione e mappe, l'IA, collegare un calendario o scegliere le festività, foto e file, il mercatino e ciò che è in tempo reale. Il meteo e i distributori mostrano l'ultima lettura, con l'ora; per portare una ricetta da un sito serve internet."
       }
      ]
     },

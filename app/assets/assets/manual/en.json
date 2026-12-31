@@ -506,7 +506,7 @@
   {
    "id": "conectores",
    "title": "Connectors",
-   "summary": "See your other calendars in Nidaly, take your Nidaly calendar elsewhere and mark public holidays.",
+   "summary": "See your other calendars, public holidays and the weather, and bring recipes, lists, cards and parcels into Nidaly.",
    "sections": [
     {
      "id": "traer",
@@ -600,12 +600,138 @@
      ]
     },
     {
+     "id": "tiempo",
+     "title": "Weather",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Tap \"Weather\" and choose your city. The forecast also appears on Home and in Calendar, and inside a trip if its city is known. It's free, like everything in this chapter except calendars."
+      },
+      {
+       "type": "warn",
+       "text": "It's a forecast and can be wrong. For danger warnings, always check your country's official source."
+      }
+     ]
+    },
+    {
+     "id": "gasolineras",
+     "title": "Cheap petrol stations",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "In \"Cheap petrol stations\", also in My car, you see the five cheapest near a city, within 5, 10 or 20 km, with the distance and the date of the price. For now there are prices for France and Italy; if your country is missing, the app says so."
+      },
+      {
+       "type": "warn",
+       "text": "The price may have changed: check at the pump."
+      },
+      {
+       "type": "privacy",
+       "text": "The source only receives the city. Never your car, its plate or where you parked."
+      }
+     ]
+    },
+    {
+     "id": "tarjetas",
+     "title": "Loyalty cards",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Keep your shops' cards and show them full screen at the till, even offline. They're also at the top of Shopping."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Tap \"Add card\" and type the number. On a phone you can use \"Scan with the camera\".",
+        "Compare the code with the one on your card. If it's different, change \"Code type\".",
+        "Add the shop's name and choose who sees it."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "If it can't be read at the till, turn up your screen brightness."
+      },
+      {
+       "type": "warn",
+       "text": "Bank cards can't be kept here: if you enter one, Nidaly refuses it."
+      }
+     ]
+    },
+    {
+     "id": "paquetes",
+     "title": "Parcels",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Note what you're expecting, the tracking number, the carrier and the day. That day we remind you on Home. \"See where it is\" opens the carrier's website and copies the number, and \"It's arrived\" moves it to received."
+      },
+      {
+       "type": "p",
+       "text": "Nidaly doesn't track parcels. They're deleted automatically 30 days after you receive them."
+      },
+      {
+       "type": "privacy",
+       "text": "Only you see a parcel, unless you share it."
+      }
+     ]
+    },
+    {
+     "id": "receta-web",
+     "title": "Recipe from a website",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Paste a recipe's link and Nidaly reads it: title, servings, ingredients and steps. You check it, change it if you like and save it in Cooking, private and with the link to its page. Some websites don't let their recipes be read; the app tells you."
+      }
+     ]
+    },
+    {
+     "id": "traer-cosas",
+     "title": "Bring my things",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "With \"Bring my things\" you move what you had in another app into Nidaly: a Trello board, a Todoist project, a pasted list, a calendar file (.ics) or your contacts' birthdays (.vcf)."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Choose the file or paste the list.",
+        "Tick what you want to bring. You're told what you already have.",
+        "Save. If it wasn't what you wanted, everything is undone in one go."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "The file is read on your device and isn't uploaded anywhere."
+      }
+     ]
+    },
+    {
+     "id": "llegar",
+     "title": "Directions and video calls",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "If an event has a place, \"Directions\" opens it in Google Maps, Apple Maps or OpenStreetMap. It's also in Trips and for your parked car."
+      },
+      {
+       "type": "p",
+       "text": "If an event has a Google Meet, Zoom, Teams, Jitsi or Whereby link, \"Join the video call\" appears and you see the address before opening it. Other links aren't offered."
+      },
+      {
+       "type": "privacy",
+       "text": "The map you choose will see the place and your IP address."
+      }
+     ]
+    },
+    {
      "id": "menores",
      "title": "Minors",
      "blocks": [
       {
        "type": "p",
-       "text": "Anyone under the age set by the law of their country (14 in Spain) sees the calendars shared with them and can choose their public holidays, but can't connect calendars or take theirs out."
+       "text": "Anyone under the age set by the law of their country (14 in Spain) sees the calendars shared with them and can choose their public holidays, but can't connect calendars or take theirs out. They also see the weather and the cards and parcels shared with them, but can't save their own or bring anything in."
       }
      ]
     }
@@ -2426,7 +2552,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Almost everything: you can create, change and delete in every section, and trip itineraries can be viewed offline. Scanning, locations and maps, the AI, connecting a calendar or choosing public holidays, photos and files, the marketplace and real-time features need internet."
+       "text": "Almost everything: you can create, change and delete in every section, and trip itineraries can be viewed offline. Scanning, locations and maps, the AI, connecting a calendar or choosing public holidays, photos and files, the marketplace and real-time features need internet. Weather and petrol stations show what was last read, with its time; bringing a recipe from a website needs internet."
       }
      ]
     },

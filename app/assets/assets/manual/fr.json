@@ -506,7 +506,7 @@
   {
    "id": "conectores",
    "title": "Connecteurs",
-   "summary": "Voir vos autres calendriers dans Nidaly, emporter celui de Nidaly et marquer les jours fériés.",
+   "summary": "Voir vos autres calendriers, les jours fériés et la météo, et importer dans Nidaly recettes, listes, cartes et colis.",
    "sections": [
     {
      "id": "traer",
@@ -600,12 +600,138 @@
      ]
     },
     {
+     "id": "tiempo",
+     "title": "La météo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Touchez « La météo » et choisissez votre ville. Les prévisions apparaissent aussi sur l'accueil et dans Calendrier, et dans un voyage si sa ville est connue. C'est gratuit, comme tout ce chapitre sauf les calendriers."
+      },
+      {
+       "type": "warn",
+       "text": "Ce sont des prévisions, elles peuvent se tromper. Pour les alertes, consultez toujours la source officielle de votre pays."
+      }
+     ]
+    },
+    {
+     "id": "gasolineras",
+     "title": "Stations-service pas chères",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dans « Stations-service pas chères », aussi dans Ma voiture, vous voyez les cinq moins chères près d'une ville, à 5, 10 ou 20 km, avec la distance et le jour du prix. Pour l'instant, il y a les prix de la France et de l'Italie ; si votre pays manque, l'appli le dit."
+      },
+      {
+       "type": "warn",
+       "text": "Le prix peut avoir changé : vérifiez à la pompe."
+      },
+      {
+       "type": "privacy",
+       "text": "La source ne reçoit que la ville. Jamais votre voiture, sa plaque ni l'endroit où vous êtes garé."
+      }
+     ]
+    },
+    {
+     "id": "tarjetas",
+     "title": "Cartes de fidélité",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Gardez les cartes de vos magasins et présentez-les en caisse en plein écran, même sans Internet. Elles sont aussi en haut de Courses."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Touchez « Ajouter une carte » et saisissez le numéro. Sur le téléphone, vous pouvez utiliser « Lire avec l'appareil photo ».",
+        "Comparez le code avec celui de votre carte. S'il est différent, changez « Type de code ».",
+        "Indiquez le nom du magasin et choisissez qui la voit."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Si la caisse ne la lit pas, augmentez la luminosité de l'écran."
+      },
+      {
+       "type": "warn",
+       "text": "Les cartes bancaires ne sont pas acceptées ici : Nidaly les refuse."
+      }
+     ]
+    },
+    {
+     "id": "paquetes",
+     "title": "Colis",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Notez ce que vous attendez, le numéro de suivi, le transporteur et le jour. Ce jour-là, nous vous le rappelons sur l'accueil. « Voir où il est » ouvre le site du transporteur et copie le numéro, et « Il est arrivé » le classe dans les reçus."
+      },
+      {
+       "type": "p",
+       "text": "Nidaly ne suit pas les colis. Ils sont supprimés automatiquement 30 jours après leur réception."
+      },
+      {
+       "type": "privacy",
+       "text": "Vous seul voyez un colis, sauf si vous le partagez."
+      }
+     ]
+    },
+    {
+     "id": "receta-web",
+     "title": "Recette d'un site web",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Collez le lien d'une recette et Nidaly la lit : titre, portions, ingrédients et étapes. Vous la vérifiez, la modifiez si vous voulez et l'enregistrez dans Cuisine, privée et avec le lien vers sa page. Certains sites ne laissent pas lire leurs recettes ; l'appli vous le dit."
+      }
+     ]
+    },
+    {
+     "id": "traer-cosas",
+     "title": "Importer mes affaires",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Avec « Importer mes affaires », vous passez dans Nidaly ce que vous aviez dans une autre appli : un tableau Trello, un projet Todoist, une liste collée, un fichier de calendrier (.ics) ou les anniversaires de vos contacts (.vcf)."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Choisissez le fichier ou collez la liste.",
+        "Cochez ce que vous voulez importer. L'appli signale ce que vous avez déjà.",
+        "Enregistrez. Si ce n'était pas ce que vous vouliez, tout s'annule d'un coup."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Le fichier est lu sur votre appareil et n'est envoyé nulle part."
+      }
+     ]
+    },
+    {
+     "id": "llegar",
+     "title": "Itinéraire et appels vidéo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Si un événement a un lieu, « Itinéraire » l'ouvre dans Google Maps, Plans d'Apple ou OpenStreetMap. C'est aussi dans Voyages et pour la voiture garée."
+      },
+      {
+       "type": "p",
+       "text": "Si un événement contient un lien Google Meet, Zoom, Teams, Jitsi ou Whereby, « Rejoindre l'appel vidéo » apparaît et vous voyez l'adresse avant de l'ouvrir. Les autres liens ne sont pas proposés."
+      },
+      {
+       "type": "privacy",
+       "text": "La carte choisie verra le lieu et votre adresse IP."
+      }
+     ]
+    },
+    {
      "id": "menores",
      "title": "Mineurs",
      "blocks": [
       {
        "type": "p",
-       "text": "Une personne qui n'a pas l'âge fixé par la loi de son pays (14 ans en Espagne) voit les calendriers partagés avec elle et peut choisir ses jours fériés, mais ne peut ni connecter de calendrier ni emporter le sien."
+       "text": "Une personne qui n'a pas l'âge fixé par la loi de son pays (14 ans en Espagne) voit les calendriers partagés avec elle et peut choisir ses jours fériés, mais ne peut ni connecter de calendrier ni emporter le sien. Elle voit aussi la météo et les cartes et colis partagés avec elle, mais ne peut pas enregistrer les siens ni rien importer."
       }
      ]
     }
@@ -2426,7 +2552,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Presque tout : vous pouvez créer, modifier et supprimer dans toutes les rubriques, et l'itinéraire des voyages se consulte hors connexion. Le scan, la position et les cartes, l'IA, la connexion d'un calendrier ou le choix des jours fériés, les photos et fichiers, le marché et le temps réel demandent internet."
+       "text": "Presque tout : vous pouvez créer, modifier et supprimer dans toutes les rubriques, et l'itinéraire des voyages se consulte hors connexion. Le scan, la position et les cartes, l'IA, la connexion d'un calendrier ou le choix des jours fériés, les photos et fichiers, le marché et le temps réel demandent internet. La météo et les stations-service montrent la dernière lecture, avec son heure ; importer une recette d'un site demande Internet."
       }
      ]
     },

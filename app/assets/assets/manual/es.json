@@ -506,7 +506,7 @@
   {
    "id": "conectores",
    "title": "Conectores",
-   "summary": "Ver tus otros calendarios en Nidaly, sacar el de Nidaly y marcar los festivos.",
+   "summary": "Ver tus otros calendarios, los festivos y el tiempo, y traer a Nidaly recetas, listas, tarjetas y paquetes.",
    "sections": [
     {
      "id": "traer",
@@ -600,12 +600,138 @@
      ]
     },
     {
+     "id": "tiempo",
+     "title": "El tiempo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pulsa «El tiempo» y elige tu ciudad. La previsión sale también en Inicio y en Calendario, y dentro de un viaje si su ciudad es conocida. Es gratis, como todo lo de este capítulo menos los calendarios."
+      },
+      {
+       "type": "warn",
+       "text": "Es una previsión y puede fallar. Para avisos de peligro, mira siempre la fuente oficial de tu país."
+      }
+     ]
+    },
+    {
+     "id": "gasolineras",
+     "title": "Gasolineras baratas",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "En «Gasolineras baratas», también en Mi coche, ves las cinco más baratas cerca de una ciudad, a 5, 10 o 20 km, con la distancia y el día del precio. De momento hay precios de Francia y de Italia; si tu país falta, la app lo dice."
+      },
+      {
+       "type": "warn",
+       "text": "El precio puede haber cambiado: míralo en el surtidor."
+      },
+      {
+       "type": "privacy",
+       "text": "A la fuente solo le llega la ciudad. Nunca tu coche, la matrícula ni dónde has aparcado."
+      }
+     ]
+    },
+    {
+     "id": "tarjetas",
+     "title": "Tarjetas de socio",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Guarda las tarjetas de tus tiendas y enséñalas en la caja a pantalla completa, también sin internet. Están también arriba en Compra."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Pulsa «Añadir tarjeta» y escribe el número. En el móvil puedes usar «Leer con la cámara».",
+        "Compara el código con el de tu tarjeta. Si no es igual, cambia «Tipo de código».",
+        "Ponle el nombre de la tienda y elige quién la ve."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Si en la caja no se lee, sube el brillo de la pantalla."
+      },
+      {
+       "type": "warn",
+       "text": "Aquí no se guardan tarjetas del banco: si pones una, Nidaly la rechaza."
+      }
+     ]
+    },
+    {
+     "id": "paquetes",
+     "title": "Paquetes",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Apunta qué esperas, el número de seguimiento, la empresa y el día. Ese día te lo recordamos en Inicio. «Ver dónde está» abre la web de la empresa y copia el número, y «Ya ha llegado» lo pasa a recibidos."
+      },
+      {
+       "type": "p",
+       "text": "Nidaly no sigue los paquetes. A los 30 días de recibirlos, se borran solos."
+      },
+      {
+       "type": "privacy",
+       "text": "Un paquete solo lo ves tú, salvo que lo compartas."
+      }
+     ]
+    },
+    {
+     "id": "receta-web",
+     "title": "Receta de una web",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Pega el enlace de una receta y Nidaly la lee: título, raciones, ingredientes y pasos. La repasas, la cambias si quieres y la guardas en Cocina, privada y con el enlace a su página. Algunas webs no dejan leer sus recetas; la app te lo dice."
+      }
+     ]
+    },
+    {
+     "id": "traer-cosas",
+     "title": "Traer mis cosas",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Con «Traer mis cosas» pasas a Nidaly lo que tenías en otra app: un tablero de Trello, un proyecto de Todoist, una lista pegada, un archivo de calendario (.ics) o los cumpleaños de tus contactos (.vcf)."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Elige el archivo o pega la lista.",
+        "Marca lo que quieres traer. Se avisa de lo que ya tienes.",
+        "Guarda. Si no era lo que querías, se deshace todo de una vez."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "El archivo se lee en tu dispositivo y no se sube a ningún sitio."
+      }
+     ]
+    },
+    {
+     "id": "llegar",
+     "title": "Cómo llegar y videollamadas",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Si un evento tiene un sitio, «Cómo llegar» lo abre en Google Maps, Apple Maps u OpenStreetMap. Está también en Viajes y en el coche aparcado."
+      },
+      {
+       "type": "p",
+       "text": "Si un evento lleva un enlace de Google Meet, Zoom, Teams, Jitsi o Whereby, aparece «Entrar en la videollamada» y ves la dirección antes de abrirla. Otros enlaces no se ofrecen."
+      },
+      {
+       "type": "privacy",
+       "text": "El mapa que elijas verá el sitio y tu dirección IP."
+      }
+     ]
+    },
+    {
      "id": "menores",
      "title": "Menores",
      "blocks": [
       {
        "type": "p",
-       "text": "Quien no llega a la edad que marca la ley de su país (en España, 14 años) ve los calendarios que comparten con él y puede elegir sus festivos, pero no conecta calendarios ni saca el suyo."
+       "text": "Quien no llega a la edad que marca la ley de su país (en España, 14 años) ve los calendarios que comparten con él y puede elegir sus festivos, pero no conecta calendarios ni saca el suyo. Ve también el tiempo y las tarjetas y paquetes que comparten con él, pero no puede guardar los suyos ni traer nada."
       }
      ]
     }
@@ -2426,7 +2552,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Casi todo: puedes crear, cambiar y borrar en todos los apartados, y el itinerario de los viajes se consulta sin conexión. Necesitan internet el escaneo, las ubicaciones y mapas, la IA, conectar un calendario o elegir los festivos, las fotos y archivos, el mercado y lo que es en tiempo real."
+       "text": "Casi todo: puedes crear, cambiar y borrar en todos los apartados, y el itinerario de los viajes se consulta sin conexión. Necesitan internet el escaneo, las ubicaciones y mapas, la IA, conectar un calendario o elegir los festivos, las fotos y archivos, el mercado y lo que es en tiempo real. El tiempo y las gasolineras enseñan lo último que se leyó, con su hora; para traer una receta de una web hace falta internet."
       }
      ]
     },

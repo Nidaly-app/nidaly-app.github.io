@@ -506,7 +506,7 @@
   {
    "id": "conectores",
    "title": "Połączenia",
-   "summary": "Inne Twoje kalendarze w Nidaly, kalendarz Nidaly poza aplikacją i dni świąteczne.",
+   "summary": "Inne Twoje kalendarze, dni świąteczne i pogoda, a także przepisy, listy, karty i paczki przeniesione do Nidaly.",
    "sections": [
     {
      "id": "traer",
@@ -600,12 +600,138 @@
      ]
     },
     {
+     "id": "tiempo",
+     "title": "Pogoda",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dotknij „Pogoda” i wybierz swoje miasto. Prognoza pojawia się też na Starcie i w Kalendarzu, a także w podróży, jeśli jej miasto jest znane. To nic nie kosztuje, tak jak wszystko w tym rozdziale oprócz kalendarzy."
+      },
+      {
+       "type": "warn",
+       "text": "To prognoza i może się mylić. Ostrzeżenia zawsze sprawdzaj w oficjalnym źródle swojego kraju."
+      }
+     ]
+    },
+    {
+     "id": "gasolineras",
+     "title": "Tanie stacje paliw",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "W „Tanie stacje paliw”, także w Moim samochodzie, widzisz pięć najtańszych stacji w pobliżu miasta, do 5, 10 lub 20 km, z odległością i dniem ceny. Na razie są ceny z Francji i Włoch; jeśli brakuje Twojego kraju, aplikacja o tym mówi."
+      },
+      {
+       "type": "warn",
+       "text": "Cena mogła się zmienić: sprawdź na dystrybutorze."
+      },
+      {
+       "type": "privacy",
+       "text": "Do źródła trafia tylko miasto. Nigdy samochód, jego numer rejestracyjny ani miejsce parkowania."
+      }
+     ]
+    },
+    {
+     "id": "tarjetas",
+     "title": "Karty lojalnościowe",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Trzymaj karty swoich sklepów i pokazuj je przy kasie na pełnym ekranie, także bez internetu. Są też u góry w Zakupach."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Dotknij „Dodaj kartę” i wpisz numer. Na telefonie możesz użyć „Odczytaj aparatem”.",
+        "Porównaj kod z tym na karcie. Jeśli jest inny, zmień „Rodzaj kodu”.",
+        "Wpisz nazwę sklepu i wybierz, kto ją widzi."
+       ]
+      },
+      {
+       "type": "p",
+       "text": "Jeśli kasa jej nie odczytuje, zwiększ jasność ekranu."
+      },
+      {
+       "type": "warn",
+       "text": "Kart bankowych nie można tu zapisać: Nidaly je odrzuca."
+      }
+     ]
+    },
+    {
+     "id": "paquetes",
+     "title": "Paczki",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Zapisz, na co czekasz, numer przesyłki, przewoźnika i dzień. Tego dnia przypomnimy o niej na Starcie. „Zobacz, gdzie jest” otwiera stronę przewoźnika i kopiuje numer, a „Już dotarła” przenosi paczkę do odebranych."
+      },
+      {
+       "type": "p",
+       "text": "Nidaly nie śledzi paczek. Znikają same 30 dni po odebraniu."
+      },
+      {
+       "type": "privacy",
+       "text": "Paczkę widzisz tylko Ty, chyba że ją udostępnisz."
+      }
+     ]
+    },
+    {
+     "id": "receta-web",
+     "title": "Przepis ze strony",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Wklej link do przepisu, a Nidaly go odczyta: tytuł, porcje, składniki i kroki. Sprawdzasz go, zmieniasz, jeśli chcesz, i zapisujesz w Kuchni jako prywatny, z linkiem do strony. Niektóre strony nie pozwalają odczytać przepisów; aplikacja o tym mówi."
+      }
+     ]
+    },
+    {
+     "id": "traer-cosas",
+     "title": "Przenieś moje rzeczy",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Dzięki „Przenieś moje rzeczy” przeniesiesz do Nidaly to, co było w innej aplikacji: tablicę Trello, projekt Todoist, wklejoną listę, plik kalendarza (.ics) lub urodziny z kontaktów (.vcf)."
+      },
+      {
+       "type": "steps",
+       "items": [
+        "Wybierz plik lub wklej listę.",
+        "Zaznacz, co chcesz przenieść. Aplikacja wskazuje to, co już masz.",
+        "Zapisz. Jeśli to nie to, wszystko cofniesz za jednym razem."
+       ]
+      },
+      {
+       "type": "privacy",
+       "text": "Plik jest odczytywany na Twoim urządzeniu i nigdzie nie trafia."
+      }
+     ]
+    },
+    {
+     "id": "llegar",
+     "title": "Dojazd i rozmowy wideo",
+     "blocks": [
+      {
+       "type": "p",
+       "text": "Jeśli wydarzenie ma miejsce, „Jak dojechać” otwiera je w Mapach Google, Mapach Apple lub OpenStreetMap. Jest też w Podróżach i przy zaparkowanym samochodzie."
+      },
+      {
+       "type": "p",
+       "text": "Jeśli w wydarzeniu jest link do Google Meet, Zoom, Teams, Jitsi lub Whereby, pojawia się „Dołącz do rozmowy wideo”, a przed otwarciem widzisz adres. Innych linków nie proponujemy."
+      },
+      {
+       "type": "privacy",
+       "text": "Wybrana mapa zobaczy miejsce i Twój adres IP."
+      }
+     ]
+    },
+    {
      "id": "menores",
      "title": "Niepełnoletni",
      "blocks": [
       {
        "type": "p",
-       "text": "Osoba, która nie ma wieku określonego w prawie swojego kraju (w Hiszpanii 14 lat), widzi udostępnione jej kalendarze i może wybrać dni świąteczne, ale nie łączy kalendarzy ani nie udostępnia swojego na zewnątrz."
+       "text": "Osoba, która nie ma wieku określonego w prawie swojego kraju (w Hiszpanii 14 lat), widzi udostępnione jej kalendarze i może wybrać dni świąteczne, ale nie łączy kalendarzy ani nie udostępnia swojego na zewnątrz. Widzi też pogodę oraz udostępnione jej karty i paczki, ale nie może zapisywać własnych ani niczego przenosić."
       }
      ]
     }
@@ -2426,7 +2552,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Prawie wszystko: możesz tworzyć, zmieniać i usuwać w każdej sekcji, a plan podróży jest dostępny bez połączenia. Internetu wymagają skanowanie, lokalizacja i mapy, AI, łączenie kalendarza lub wybór dni świątecznych, zdjęcia i pliki, ogłoszenia oraz funkcje w czasie rzeczywistym."
+       "text": "Prawie wszystko: możesz tworzyć, zmieniać i usuwać w każdej sekcji, a plan podróży jest dostępny bez połączenia. Internetu wymagają skanowanie, lokalizacja i mapy, AI, łączenie kalendarza lub wybór dni świątecznych, zdjęcia i pliki, ogłoszenia oraz funkcje w czasie rzeczywistym. Pogoda i stacje paliw pokazują ostatni odczyt z godziną; przeniesienie przepisu ze strony wymaga internetu."
       }
      ]
     },
