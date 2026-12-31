@@ -121,10 +121,11 @@ html[data-theme=dark]{
    color-scheme: dark;}
 html, body { height: 100%; }
 body.app-shell { display: flex; flex-direction: column; height: 100vh; height: 100dvh; overflow: hidden; margin: 0; }
-.app-top { position: relative; flex: none; background: var(--bg); backdrop-filter: none; }
+.app-top { position: relative; top: 0; height: auto; margin: 0; flex: none; background: var(--bg); color: var(--ink); backdrop-filter: none; }
 .app-top .top-row { width: calc(100% - 32px); margin-inline: auto; min-height: 60px; }
 .app-top .btn-small { min-height: 40px; }
 #app-host { flex: 1 1 auto; position: relative; min-height: 0; }
+@media (max-width: 1040px) { .app-top .nav { color: #fff; z-index: 30; } }
 @media (max-width: 860px) {
   .app-top .top-row { min-height: 52px; }
   .app-top .brand { font-size: 1.05rem; }
