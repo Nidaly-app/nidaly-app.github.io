@@ -195,7 +195,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In the Abstract layout, Home starts with a house seen from inside. Each thing opens its section and carries a label with today's information: your next event on the calendar, your tasks, what's expiring in the fridge, what's missing from the basket and the days left until your trip."
+       "text": "In the Abstract layout, Home starts with a house seen from inside. Each thing opens its section and carries a label with today's information: your next event on the calendar, your tasks, what's expiring in the fridge, what's missing from the basket and the days left until your trip. In Glass, you see the background photo at the top and your cards below it, with what's next in colour."
       },
       {
        "type": "p",
@@ -984,7 +984,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In the Abstract layout, items sit on shelves by how soon you need them: \"Use first\" (three days or less, and anything expired), \"This week\", \"No rush\" and \"No date\". Tap an item to use one, add it to shopping or edit it."
+       "text": "In the Abstract layout, items sit on shelves by how soon you need them: \"Use first\" (three days or less, and anything expired), \"This week\", \"No rush\" and \"No date\". Tap an item to use one, add it to shopping or edit it. In Glass, each shelf is a panel, with whatever expires soonest at the top."
       },
       {
        "type": "p",
@@ -1403,7 +1403,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In the Abstract layout, each trip has a landscape: city, beach, mountains, snow or countryside. It's chosen from the name and destination, and you can change it inside the trip with \"Change landscape\". The change is saved only on that device."
+       "text": "In the Abstract layout, each trip has a landscape: city, beach, mountains, snow or countryside. It's chosen from the name and destination, and you can change it inside the trip with \"Change landscape\". The change is saved only on that device. In Glass, the landscape is shown small."
       },
       {
        "type": "p",
@@ -2257,7 +2257,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Under \"Layout\" you choose how screens are organised: Abstract, with artwork for each section and More in groups, or Classic, with simple icons; it is saved on this device. In Abstract, a section that's still empty shows its artwork, what it's for and a button to get started; once you add something, your list appears and the button moves to the bottom."
+       "text": "Under \"Layout\" you choose how screens are organised: Abstract, with artwork for each section and More in groups, Classic, with simple icons, or Glass, with glass panels and a photo behind them; it is saved on this device. In Glass you also choose the \"Background\": \"The house\" changes with each section, the others always show the same photo and \"Colours\" has none. Glass works with the Aurora, Light bento and Neon graphite styles. In Abstract and Glass, a section that's still empty shows its artwork, what it's for and a button to get started; once you add something, your list appears and the button moves to the bottom."
       },
       {
        "type": "p",

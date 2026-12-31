@@ -195,7 +195,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Con l'aspetto Astratto, la Home inizia con una casa vista dall'interno. Ogni oggetto apre la sua sezione e ha un'etichetta con le cose di oggi: il prossimo evento sul calendario, le attività, ciò che scade in frigo, ciò che manca nel cestino e i giorni che mancano al tuo viaggio."
+       "text": "Con l'aspetto Astratto, la Home inizia con una casa vista dall'interno. Ogni oggetto apre la sua sezione e ha un'etichetta con le cose di oggi: il prossimo evento sul calendario, le attività, ciò che scade in frigo, ciò che manca nel cestino e i giorni che mancano al tuo viaggio. In Cristallo, in alto si vede la foto di sfondo e sotto ci sono le tue schede, con il prossimo impegno a colori."
       },
       {
        "type": "p",
@@ -984,7 +984,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Con l'aspetto Astratto, i prodotti stanno sui ripiani in base all'urgenza: «Da usare prima» (tre giorni o meno, e ciò che è scaduto), «Questa settimana», «Senza fretta» e «Senza data». Tocca un prodotto per usarne uno, aggiungerlo alla spesa o modificarlo."
+       "text": "Con l'aspetto Astratto, i prodotti stanno sui ripiani in base all'urgenza: «Da usare prima» (tre giorni o meno, e ciò che è scaduto), «Questa settimana», «Senza fretta» e «Senza data». Tocca un prodotto per usarne uno, aggiungerlo alla spesa o modificarlo. In Cristallo, ogni ripiano è un pannello, con ciò che scade prima in alto."
       },
       {
        "type": "p",
@@ -1403,7 +1403,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Con l'aspetto Astratto, ogni viaggio ha un paesaggio: città, spiaggia, montagna, neve o campagna. Viene scelto in base al nome e alla destinazione, e lo cambi dentro il viaggio con «Cambia paesaggio». La modifica si salva solo su quel dispositivo."
+       "text": "Con l'aspetto Astratto, ogni viaggio ha un paesaggio: città, spiaggia, montagna, neve o campagna. Viene scelto in base al nome e alla destinazione, e lo cambi dentro il viaggio con «Cambia paesaggio». La modifica si salva solo su quel dispositivo. In Cristallo, il paesaggio appare in piccolo."
       },
       {
        "type": "p",
@@ -2257,7 +2257,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "In «Aspetto» scegli come sono organizzate le schermate: Astratto, con una figura per ogni sezione e «Altro» diviso in gruppi, o Classico, con icone semplici; si salva su questo dispositivo. In Astratto, una sezione ancora vuota mostra la sua figura, a cosa serve e un pulsante per iniziare; appena aggiungi qualcosa, compare il tuo elenco e il pulsante passa in basso."
+       "text": "In «Aspetto» scegli come sono organizzate le schermate: Astratto, con una figura per ogni sezione e «Altro» diviso in gruppi, Classico, con icone semplici, o Cristallo, con pannelli di vetro e una foto dietro; si salva su questo dispositivo. In Cristallo scegli anche lo «Sfondo»: «La casa» cambia in base alla sezione, gli altri mostrano sempre la stessa foto e «Colori» non ne ha. Cristallo funziona con gli stili Aurora, Bento chiaro e Grafite neon. In Astratto e in Cristallo, una sezione ancora vuota mostra la sua figura, a cosa serve e un pulsante per iniziare; appena aggiungi qualcosa, compare il tuo elenco e il pulsante passa in basso."
       },
       {
        "type": "p",

@@ -195,7 +195,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans la présentation « Abstrait », l'Accueil commence par une maison vue de l'intérieur. Chaque objet ouvre sa rubrique et porte une étiquette avec l'essentiel du jour : le prochain événement sur le calendrier, les tâches, ce qui périme dans le frigo, ce qui manque dans le panier et les jours restants avant votre voyage."
+       "text": "Dans la présentation « Abstrait », l'Accueil commence par une maison vue de l'intérieur. Chaque objet ouvre sa rubrique et porte une étiquette avec l'essentiel du jour : le prochain événement sur le calendrier, les tâches, ce qui périme dans le frigo, ce qui manque dans le panier et les jours restants avant votre voyage. Dans « Verre », la photo d'arrière-plan apparaît en haut, puis vos cartes, avec la suite de votre journée en couleur."
       },
       {
        "type": "p",
@@ -984,7 +984,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans la présentation « Abstrait », les articles sont rangés sur des étagères selon l'urgence : « À consommer d'abord » (trois jours ou moins, et ce qui est périmé), « Cette semaine », « Rien ne presse » et « Sans date ». Touchez un article pour en utiliser un, l'ajouter aux courses ou le modifier."
+       "text": "Dans la présentation « Abstrait », les articles sont rangés sur des étagères selon l'urgence : « À consommer d'abord » (trois jours ou moins, et ce qui est périmé), « Cette semaine », « Rien ne presse » et « Sans date ». Touchez un article pour en utiliser un, l'ajouter aux courses ou le modifier. Dans « Verre », chaque étagère est un panneau, avec ce qui périme le plus tôt en haut."
       },
       {
        "type": "p",
@@ -1403,7 +1403,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans la présentation « Abstrait », chaque voyage a un paysage : ville, plage, montagne, neige ou campagne. Il est choisi d'après le nom et la destination, et vous le changez dans le voyage avec « Changer le paysage ». Le changement est enregistré uniquement sur cet appareil."
+       "text": "Dans la présentation « Abstrait », chaque voyage a un paysage : ville, plage, montagne, neige ou campagne. Il est choisi d'après le nom et la destination, et vous le changez dans le voyage avec « Changer le paysage ». Le changement est enregistré uniquement sur cet appareil. Dans « Verre », le paysage s'affiche en petit."
       },
       {
        "type": "p",
@@ -2257,7 +2257,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Dans « Présentation », choisissez l'organisation des écrans : Abstrait, avec une illustration par section et « Plus » rangé par groupes, ou Classique, avec des icônes simples ; ce choix est enregistré sur cet appareil. Dans Abstrait, une rubrique encore vide montre son illustration, à quoi elle sert et un bouton pour commencer ; dès le premier ajout, votre liste s'affiche et le bouton passe en bas."
+       "text": "Dans « Présentation », choisissez l'organisation des écrans : Abstrait, avec une illustration par section et « Plus » rangé par groupes, Classique, avec des icônes simples, ou Verre, avec des panneaux de verre devant une photo ; ce choix est enregistré sur cet appareil. Dans Verre, vous choisissez aussi l'« Arrière-plan » : « La maison » change selon la section, les autres gardent toujours la même photo et « Couleurs » n'en a pas. Verre fonctionne avec les styles Aurora, Bento clair et Graphite néon. Dans Abstrait et dans Verre, une rubrique encore vide montre son illustration, à quoi elle sert et un bouton pour commencer ; dès le premier ajout, votre liste s'affiche et le bouton passe en bas."
       },
       {
        "type": "p",

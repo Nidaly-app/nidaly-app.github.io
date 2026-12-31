@@ -195,7 +195,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En el diseño Abstracto, Inicio empieza con una casa por dentro. Cada cosa abre su apartado y lleva una etiqueta con lo de hoy: la próxima cita en el calendario, las tareas, lo que caduca en la nevera, lo que falta en la cesta y los días que quedan para tu viaje."
+       "text": "En el diseño Abstracto, Inicio empieza con una casa por dentro. Cada cosa abre su apartado y lleva una etiqueta con lo de hoy: la próxima cita en el calendario, las tareas, lo que caduca en la nevera, lo que falta en la cesta y los días que quedan para tu viaje. En Cristal, arriba se ve la foto del fondo y debajo van tus tarjetas, con lo próximo en color."
       },
       {
        "type": "p",
@@ -984,7 +984,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En el diseño Abstracto, los productos se colocan en baldas según la prisa: «Gastar primero» (tres días o menos, y lo caducado), «Esta semana», «Sin prisa» y «Sin fecha». Toca un producto para gastar uno, añadirlo a la compra o editarlo."
+       "text": "En el diseño Abstracto, los productos se colocan en baldas según la prisa: «Gastar primero» (tres días o menos, y lo caducado), «Esta semana», «Sin prisa» y «Sin fecha». Toca un producto para gastar uno, añadirlo a la compra o editarlo. En Cristal, cada balda es un panel, con lo que caduca antes arriba."
       },
       {
        "type": "p",
@@ -1403,7 +1403,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En el diseño Abstracto, cada viaje lleva un paisaje: ciudad, playa, montaña, nieve o campo. Se elige solo por el nombre y el destino, y lo cambias dentro del viaje con «Cambiar el paisaje». El cambio se guarda solo en ese dispositivo."
+       "text": "En el diseño Abstracto, cada viaje lleva un paisaje: ciudad, playa, montaña, nieve o campo. Se elige solo por el nombre y el destino, y lo cambias dentro del viaje con «Cambiar el paisaje». El cambio se guarda solo en ese dispositivo. En Cristal, el paisaje sale en pequeño."
       },
       {
        "type": "p",
@@ -2257,7 +2257,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "En «Diseño» eliges cómo se organizan las pantallas: Abstracto, con una figura en cada sección y «Más» por grupos, o Clásico, con iconos sencillos; se guarda en este dispositivo. En Abstracto, un apartado en el que aún no hay nada enseña su figura, para qué sirve y un botón para empezar; al apuntar lo primero, sale tu lista y el botón pasa abajo."
+       "text": "En «Diseño» eliges cómo se organizan las pantallas: Abstracto, con una figura en cada sección y «Más» por grupos, Clásico, con iconos sencillos, o Cristal, con paneles de cristal y una foto detrás; se guarda en este dispositivo. En Cristal eliges también el «Fondo»: «La casa» cambia según la sección, los demás son siempre la misma foto y «Colores» no lleva ninguna. Cristal funciona con los estilos Aurora, Bento claro y Grafito neón. En Abstracto y en Cristal, un apartado en el que aún no hay nada enseña su figura, para qué sirve y un botón para empezar; al apuntar lo primero, sale tu lista y el botón pasa abajo."
       },
       {
        "type": "p",

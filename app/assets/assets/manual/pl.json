@@ -195,7 +195,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W układzie Abstrakcyjnym ekran Start zaczyna się od przekroju domu. Każda rzecz otwiera swoją sekcję i ma etykietę z dzisiejszymi informacjami: najbliższe wydarzenie w kalendarzu, zadania, to, co traci ważność w lodówce, czego brakuje w koszyku i ile dni zostało do podróży."
+       "text": "W układzie Abstrakcyjnym ekran Start zaczyna się od przekroju domu. Każda rzecz otwiera swoją sekcję i ma etykietę z dzisiejszymi informacjami: najbliższe wydarzenie w kalendarzu, zadania, to, co traci ważność w lodówce, czego brakuje w koszyku i ile dni zostało do podróży. W układzie Szkło u góry widać zdjęcie z tła, a pod nim karty, z najbliższymi sprawami w kolorze."
       },
       {
        "type": "p",
@@ -984,7 +984,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W układzie Abstrakcyjnym produkty stoją na półkach według pilności: „Zużyj najpierw” (trzy dni lub mniej oraz przeterminowane), „W tym tygodniu”, „Bez pośpiechu” i „Bez daty”. Dotknij produktu, aby zużyć jeden, dodać go do zakupów lub edytować."
+       "text": "W układzie Abstrakcyjnym produkty stoją na półkach według pilności: „Zużyj najpierw” (trzy dni lub mniej oraz przeterminowane), „W tym tygodniu”, „Bez pośpiechu” i „Bez daty”. Dotknij produktu, aby zużyć jeden, dodać go do zakupów lub edytować. W układzie Szkło każda półka to panel, a na górze jest to, co najszybciej traci ważność."
       },
       {
        "type": "p",
@@ -1403,7 +1403,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W układzie Abstrakcyjnym każda podróż ma krajobraz: miasto, plażę, góry, śnieg lub wieś. Jest dobierany na podstawie nazwy i celu podróży, a zmienisz go w podróży przyciskiem „Zmień krajobraz”. Zmiana zapisuje się tylko na tym urządzeniu."
+       "text": "W układzie Abstrakcyjnym każda podróż ma krajobraz: miasto, plażę, góry, śnieg lub wieś. Jest dobierany na podstawie nazwy i celu podróży, a zmienisz go w podróży przyciskiem „Zmień krajobraz”. Zmiana zapisuje się tylko na tym urządzeniu. W układzie Szkło krajobraz jest pokazany w małym rozmiarze."
       },
       {
        "type": "p",
@@ -2257,7 +2257,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "W „Układ” wybierasz sposób ułożenia ekranów: Abstrakcyjny, z grafiką w każdej sekcji i „Więcej” w grupach, albo Klasyczny, z prostymi ikonami; zapisuje się to na tym urządzeniu. W układzie Abstrakcyjnym pusta jeszcze sekcja pokazuje swoją grafikę, do czego służy i przycisk na początek; po dodaniu pierwszej rzeczy pojawia się lista, a przycisk przechodzi na dół."
+       "text": "W „Układ” wybierasz sposób ułożenia ekranów: Abstrakcyjny, z grafiką w każdej sekcji i „Więcej” w grupach, Klasyczny, z prostymi ikonami, albo Szkło, ze szklanymi panelami na tle zdjęcia; zapisuje się to na tym urządzeniu. W układzie Szkło wybierasz też „Tło”: „Dom” zmienia się zależnie od sekcji, pozostałe pokazują zawsze to samo zdjęcie, a „Kolory” nie mają żadnego. Szkło działa ze stylami Aurora, Jasne bento i Neonowy grafit. W układach Abstrakcyjnym i Szkło pusta jeszcze sekcja pokazuje swoją grafikę, do czego służy i przycisk na początek; po dodaniu pierwszej rzeczy pojawia się lista, a przycisk przechodzi na dół."
       },
       {
        "type": "p",
